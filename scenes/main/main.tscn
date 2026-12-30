@@ -1,3 +1,10 @@
-[gd_scene format=3]
+[gd_scene load_steps=2 format=3]
 
-[node name="AEVON" type="Node2D"]
+[ext_resource type="PackedScene" path="res://world/characters/player/player.tscn" id="1_player"]
+
+[node name="Main" type="Node2D"]
+
+[node name="WorldRoot" type="Node2D" parent="." groups=["world_root"]]
+
+[node name="Player" parent="WorldRoot" instance=ExtResource("1_player")]
+position = Vector2(320, 180)

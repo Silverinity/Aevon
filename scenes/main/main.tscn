@@ -1,10 +1,13 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene load_steps=3 format=3]
 
 [ext_resource type="PackedScene" path="res://world/characters/player/player.tscn" id="1_player"]
+[ext_resource type="PackedScene" path="res://world/maps/towns/cavallo_town.tscn" id="2_cavallo"]
 
 [node name="Main" type="Node2D"]
 
 [node name="WorldRoot" type="Node2D" parent="." groups=["world_root"]]
 
+[node name="CavalloTown" parent="WorldRoot" instance=ExtResource("2_cavallo")]
+
 [node name="Player" parent="WorldRoot" instance=ExtResource("1_player")]
-position = Vector2(320, 176)
+position = Vector2(160, 720)

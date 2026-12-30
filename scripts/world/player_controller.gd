@@ -6,7 +6,9 @@ signal facing_changed(direction: Vector2)
 signal movement_changed(is_moving: bool)
 
 @export_range(8, 64, 1) var tile_size: int = 32
-@export_range(0.05, 0.5, 0.01) var step_duration: float = 0.12
+@export_range(0.05, 0.5, 0.01) var step_duration: float = 0.2
+## A tap shorter than this turns the player without taking a step.
+@export_range(0.0, 0.3, 0.01) var turn_delay: float = 0.1
 
 var facing_direction: Vector2 = Vector2.DOWN
 
@@ -15,55 +17,81 @@ var _move_direction: Vector2 = Vector2.ZERO
 var _step_origin: Vector2 = Vector2.ZERO
 var _step_progress: float = 0.0
 var _step_speed: float = 0.0
+var _turn_timer: float = 0.0
+var _was_walking: bool = false
+var _left_foot: bool = false
+
+# Sheet layout: 4 frames per row; rows are down, left, right, up.
+const ROWS := {Vector2.DOWN: 0, Vector2.LEFT: 1, Vector2.RIGHT: 2, Vector2.UP: 3}
+
+@onready var _sprite: Sprite2D = $Sprite
 
 
 func _ready() -> void:
 	add_to_group("player")
 	_ensure_input_actions()
 	_step_speed = float(tile_size) / maxf(step_duration, 0.01)
+	snap_to_tile()
+	_update_sprite()
+
+
+func snap_to_tile() -> void:
+	var tile := Vector2(tile_size, tile_size)
+	global_position = (global_position / tile).floor() * tile + tile / 2.0
 
 
 func _physics_process(delta: float) -> void:
 	if not _is_moving:
 		var requested_direction := _get_requested_direction()
-		if requested_direction != Vector2.ZERO:
+		if requested_direction == Vector2.ZERO:
+			_was_walking = false
+			_turn_timer = 0.0
+		elif requested_direction != facing_direction and not _was_walking:
+			set_facing_direction(requested_direction)
+			_turn_timer = turn_delay
+		elif _turn_timer > 0.0:
+			_turn_timer -= delta
+		else:
 			_begin_step(requested_direction)
+		_update_sprite()
 		return
 
-	var remaining_distance := float(tile_size) - _step_progress
-	var distance_this_frame := minf(_step_speed * delta, remaining_distance)
-	var collision := move_and_collide(_move_direction * distance_this_frame)
-
-	if collision != null:
-		# Return to the last tile centre rather than leaving the player
-		# fractionally displaced against a wall.
-		global_position = _step_origin
+	_step_progress = minf(_step_progress + _step_speed * delta, float(tile_size))
+	global_position = _step_origin + _move_direction * _step_progress
+	if _step_progress >= float(tile_size):
 		_finish_step()
-		return
-
-	_step_progress += distance_this_frame
-	if _step_progress >= float(tile_size) - 0.001:
-		global_position = _step_origin + (_move_direction * float(tile_size))
-		_finish_step()
+	_update_sprite()
 
 
 func _begin_step(direction: Vector2) -> void:
+	if facing_direction != direction:
+		set_facing_direction(direction)
+
+	# Check the whole destination tile first, so the player never stops between tiles.
+	if test_move(global_transform, direction * float(tile_size)):
+		_was_walking = false
+		return
+
 	_move_direction = direction
 	_step_origin = global_position
 	_step_progress = 0.0
 	_is_moving = true
-
-	if facing_direction != direction:
-		facing_direction = direction
-		facing_changed.emit(facing_direction)
-
+	_left_foot = not _left_foot
 	movement_changed.emit(true)
+
+
+func _update_sprite() -> void:
+	var column := 0
+	if _is_moving and _step_progress < float(tile_size) * 0.6:
+		column = 1 if _left_foot else 3
+	_sprite.frame = int(ROWS[facing_direction]) * 4 + column
 
 
 func _finish_step() -> void:
 	_is_moving = false
 	_move_direction = Vector2.ZERO
 	_step_progress = 0.0
+	_was_walking = true
 	movement_changed.emit(false)
 
 
@@ -96,6 +124,8 @@ func set_facing_direction(direction: Vector2) -> void:
 
 	facing_direction = cardinal_direction
 	facing_changed.emit(facing_direction)
+	if is_node_ready():
+		_update_sprite()
 
 
 func _ensure_input_actions() -> void:

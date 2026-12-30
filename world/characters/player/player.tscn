@@ -1,25 +1,23 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=4 format=3]
 
 [ext_resource type="Script" path="res://scripts/world/player_controller.gd" id="1_controller"]
+[ext_resource type="Texture2D" path="res://assets/sprites/trainers/trainer_male.png" id="2_sprite"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_player"]
-size = Vector2(12, 12)
+size = Vector2(28, 28)
 
 [node name="Player" type="CharacterBody2D" groups=["player"]]
 collision_layer = 1
 collision_mask = 1
 script = ExtResource("1_controller")
 
-[node name="PlaceholderBody" type="Polygon2D" parent="."]
-polygon = PackedVector2Array(-6, -2, 6, -2, 6, 10, -6, 10)
-color = Color(0.18, 0.38, 0.72, 1)
-
-[node name="PlaceholderHead" type="Polygon2D" parent="."]
-polygon = PackedVector2Array(-5, -10, 5, -10, 5, 0, -5, 0)
-color = Color(0.93, 0.72, 0.55, 1)
+[node name="Sprite" type="Sprite2D" parent="."]
+position = Vector2(0, -6)
+texture = ExtResource("2_sprite")
+hframes = 4
+vframes = 4
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="."]
-position = Vector2(0, 4)
 shape = SubResource("RectangleShape2D_player")
 
 [node name="Camera2D" type="Camera2D" parent="."]

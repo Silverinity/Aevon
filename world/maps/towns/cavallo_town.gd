@@ -60,23 +60,23 @@ func _draw_terrain_cell(x: int, y: int) -> void:
 		colour = DEEP_WATER if x >= coast + 3 else SHALLOW
 	elif x >= coast - 3:
 		colour = SAND
-	_draw_rect(rect, colour)
+	draw_rect(rect, colour)
 	var seed_value := absi(hash(cell))
 	if colour == GRASS:
 		if seed_value % 7 == 0:
-			_draw_rect(Rect2(rect.position + Vector2(7, 8), Vector2(3, 2)), GRASS_LIGHT)
+			draw_rect(Rect2(rect.position + Vector2(7, 8), Vector2(3, 2)), GRASS_LIGHT)
 		if seed_value % 11 == 0:
-			_draw_rect(Rect2(rect.position + Vector2(21, 22), Vector2(2, 3)), GRASS_DARK)
+			draw_rect(Rect2(rect.position + Vector2(21, 22), Vector2(2, 3)), GRASS_DARK)
 	elif colour == SAND:
 		if seed_value % 5 == 0:
-			_draw_rect(Rect2(rect.position + Vector2(8, 10), Vector2(3, 2)), SAND_LIGHT)
+			draw_rect(Rect2(rect.position + Vector2(8, 10), Vector2(3, 2)), SAND_LIGHT)
 		if seed_value % 9 == 0:
-			_draw_rect(Rect2(rect.position + Vector2(22, 23), Vector2(2, 2)), SAND_DARK)
+			draw_rect(Rect2(rect.position + Vector2(22, 23), Vector2(2, 2)), SAND_DARK)
 	else:
 		if seed_value % 4 == 0:
-			_draw_rect(Rect2(rect.position + Vector2(5, 9), Vector2(8, 2)), SHALLOW_LIGHT if colour == SHALLOW else DEEP_LIGHT)
+			draw_rect(Rect2(rect.position + Vector2(5, 9), Vector2(8, 2)), SHALLOW_LIGHT if colour == SHALLOW else DEEP_LIGHT)
 		if seed_value % 6 == 0:
-			_draw_rect(Rect2(rect.position + Vector2(20, 23), Vector2(5, 2)), SHALLOW_LIGHT if colour == SHALLOW else DEEP_LIGHT)
+			draw_rect(Rect2(rect.position + Vector2(20, 23), Vector2(5, 2)), SHALLOW_LIGHT if colour == SHALLOW else DEEP_LIGHT)
 
 func _coast_x(y: int) -> int:
 	# A gently irregular coast with a wider sandy inlet in the south.
@@ -97,9 +97,9 @@ func _draw_paths() -> void:
 			if dirt_path or plaza:
 				var colour := STONE if plaza or harbour_walk else DIRT
 				var pos := Vector2(x, y) * TILE_SIZE
-				_draw_rect(Rect2(pos, Vector2.ONE * TILE_SIZE), colour)
-				_draw_rect(Rect2(pos + Vector2(4, 5), Vector2(10, 3)), STONE_LIGHT if colour == STONE else DIRT_LIGHT)
-				_draw_rect(Rect2(pos + Vector2(19, 20), Vector2(7, 3)), STONE_LIGHT if colour == STONE else DIRT_LIGHT)
+				draw_rect(Rect2(pos, Vector2.ONE * TILE_SIZE), colour)
+				draw_rect(Rect2(pos + Vector2(4, 5), Vector2(10, 3)), STONE_LIGHT if colour == STONE else DIRT_LIGHT)
+				draw_rect(Rect2(pos + Vector2(19, 20), Vector2(7, 3)), STONE_LIGHT if colour == STONE else DIRT_LIGHT)
 
 func _near_segment(point: Vector2, a: Vector2, b: Vector2, radius: float) -> bool:
 	var ab := b - a
@@ -112,24 +112,24 @@ func _draw_cliffs() -> void:
 	for x in range(5, 17):
 		var y := 5 + int(round(sin(float(x) * 0.55) * 1.2))
 		var pos := Vector2(x * TILE_SIZE, y * TILE_SIZE)
-		_draw_rect(Rect2(pos, Vector2(TILE_SIZE, 8)), ROCK)
-		_draw_rect(Rect2(pos + Vector2(0, 8), Vector2(TILE_SIZE, 5)), ROCK_LIGHT)
-		_draw_rect(Rect2(pos + Vector2(4, 2), Vector2(12, 3)), SAND_DARK)
+		draw_rect(Rect2(pos, Vector2(TILE_SIZE, 8)), ROCK)
+		draw_rect(Rect2(pos + Vector2(0, 8), Vector2(TILE_SIZE, 5)), ROCK_LIGHT)
+		draw_rect(Rect2(pos + Vector2(4, 2), Vector2(12, 3)), SAND_DARK)
 	# Rocks beside the beach.
 	for cell in [Vector2i(37, 13), Vector2i(39, 17), Vector2i(36, 27), Vector2i(38, 38), Vector2i(33, 40)]:
 		var p := Vector2(cell) * TILE_SIZE
-		_draw_rect(Rect2(p + Vector2(5, 13), Vector2(22, 13)), ROCK)
-		_draw_rect(Rect2(p + Vector2(9, 8), Vector2(14, 8)), ROCK_LIGHT)
+		draw_rect(Rect2(p + Vector2(5, 13), Vector2(22, 13)), ROCK)
+		draw_rect(Rect2(p + Vector2(9, 8), Vector2(14, 8)), ROCK_LIGHT)
 
 func _draw_harbour() -> void:
 	# Short wooden pier extending from the sandy inlet.
 	for x in range(38, 43):
 		var p := Vector2(x * TILE_SIZE, 33 * TILE_SIZE)
-		_draw_rect(Rect2(p, Vector2(TILE_SIZE, 20)), Color("#9b7049"))
-		_draw_rect(Rect2(p + Vector2(2, 4), Vector2(28, 2)), Color("#c39562"))
-		_draw_rect(Rect2(p + Vector2(2, 13), Vector2(28, 2)), Color("#76563e"))
+		draw_rect(Rect2(p, Vector2(TILE_SIZE, 20)), Color("#9b7049"))
+		draw_rect(Rect2(p + Vector2(2, 4), Vector2(28, 2)), Color("#c39562"))
+		draw_rect(Rect2(p + Vector2(2, 13), Vector2(28, 2)), Color("#76563e"))
 	for x in [38, 42]:
-		_draw_rect(Rect2(Vector2(x * TILE_SIZE + 4, 33 * TILE_SIZE + 18), Vector2(5, 7)), Color("#674a36"))
+		draw_rect(Rect2(Vector2(x * TILE_SIZE + 4, 33 * TILE_SIZE + 18), Vector2(5, 7)), Color("#674a36"))
 
 func _draw_vegetation() -> void:
 	# Deliberately sparse clusters keep the routes clear for walking.
@@ -140,15 +140,15 @@ func _draw_vegetation() -> void:
 	]
 	for cell in bushes:
 		var p := Vector2(cell) * TILE_SIZE
-		_draw_rect(Rect2(p + Vector2(7, 13), Vector2(18, 12)), GRASS_DARK)
-		_draw_rect(Rect2(p + Vector2(10, 7), Vector2(12, 13)), Color("#3f873e"))
-		_draw_rect(Rect2(p + Vector2(12, 9), Vector2(7, 7)), Color("#75b94b"))
+		draw_rect(Rect2(p + Vector2(7, 13), Vector2(18, 12)), GRASS_DARK)
+		draw_rect(Rect2(p + Vector2(10, 7), Vector2(12, 13)), Color("#3f873e"))
+		draw_rect(Rect2(p + Vector2(12, 9), Vector2(7, 7)), Color("#75b94b"))
 	var flowers := [Vector2i(3, 16), Vector2i(10, 18), Vector2i(22, 13), Vector2i(29, 29), Vector2i(14, 30), Vector2i(6, 37)]
 	for i in range(flowers.size()):
 		var p := Vector2(flowers[i]) * TILE_SIZE + Vector2(15, 15)
 		var petal := Color("#f5e8d0") if i % 2 == 0 else Color("#e88b83")
-		_draw_rect(Rect2(p + Vector2(-2, -2), Vector2(5, 5)), petal)
-		_draw_rect(Rect2(p, Vector2(2, 2)), Color("#e7bd55"))
+		draw_rect(Rect2(p + Vector2(-2, -2), Vector2(5, 5)), petal)
+		draw_rect(Rect2(p, Vector2(2, 2)), Color("#e7bd55"))
 
 func _build_collision() -> void:
 	var body := StaticBody2D.new()
@@ -174,5 +174,23 @@ func _build_collision() -> void:
 				run_start = -1
 
 func _is_blocked_cell(x: int, y: int) -> bool:
-	# Deep and shallow sea are blocked. The beach remains walkable.
-	return x >= _coast_x(y)
+	# The wooden pier is walkable even though it extends over the water.
+	if y == 33 and x >= 38 and x <= 42:
+		return false
+	# Sea, the northern ridge, boulders and dense bushes block movement.
+	if x >= _coast_x(y):
+		return true
+	if x >= 5 and x <= 16:
+		var ridge_y := 5 + int(round(sin(float(x) * 0.55) * 1.2))
+		if y == ridge_y or y == ridge_y + 1:
+			return true
+	var obstacles := [
+		Vector2i(4, 10), Vector2i(8, 12), Vector2i(12, 8), Vector2i(23, 8),
+		Vector2i(28, 12), Vector2i(7, 32), Vector2i(13, 35), Vector2i(25, 36),
+		Vector2i(30, 18), Vector2i(32, 23), Vector2i(5, 28), Vector2i(21, 31),
+		Vector2i(37, 13), Vector2i(39, 17), Vector2i(36, 27), Vector2i(38, 38), Vector2i(33, 40)
+	]
+	for obstacle in obstacles:
+		if x == obstacle.x and y == obstacle.y:
+			return true
+	return false

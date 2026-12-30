@@ -1,0 +1,9 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://world/maps/towns/cavallo_town.gd" id="1_map"]
+
+[node name="CavalloTown" type="Node2D"]
+script = ExtResource("1_map")
+
+[node name="Spawn_default" type="Marker2D" parent="."]
+position = Vector2(160, 720)

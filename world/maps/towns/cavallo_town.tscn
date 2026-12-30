@@ -1,9 +1,649 @@
-[gd_scene load_steps=2 format=3]
+[gd_scene format=3]
 
-[ext_resource type="Script" path="res://world/maps/towns/cavallo_town.gd" id="1_map"]
+[ext_resource type="Script" path="res://world/maps/towns/cavallo_town.gd" id="map"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/base.png" id="base"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/00.png" id="f0"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/01.png" id="f1"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/02.png" id="f2"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/03.png" id="f3"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/04.png" id="f4"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/05.png" id="f5"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/06.png" id="f6"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/07.png" id="f7"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/08.png" id="f8"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/09.png" id="f9"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/10.png" id="f10"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/11.png" id="f11"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/12.png" id="f12"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/13.png" id="f13"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/14.png" id="f14"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/15.png" id="f15"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/16.png" id="f16"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/17.png" id="f17"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/18.png" id="f18"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/19.png" id="f19"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/20.png" id="f20"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/21.png" id="f21"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/22.png" id="f22"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/23.png" id="f23"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/24.png" id="f24"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/25.png" id="f25"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/26.png" id="f26"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/27.png" id="f27"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/28.png" id="f28"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/29.png" id="f29"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/30.png" id="f30"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/31.png" id="f31"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/32.png" id="f32"]
+
+[sub_resource type="RectangleShape2D" id="r32x32"]
+size = Vector2(32, 32)
+
+[sub_resource type="RectangleShape2D" id="r32x832"]
+size = Vector2(32, 832)
+
+[sub_resource type="RectangleShape2D" id="r64x32"]
+size = Vector2(64, 32)
+
+[sub_resource type="RectangleShape2D" id="r96x32"]
+size = Vector2(96, 32)
+
+[sub_resource type="RectangleShape2D" id="r128x32"]
+size = Vector2(128, 32)
+
+[sub_resource type="RectangleShape2D" id="r160x32"]
+size = Vector2(160, 32)
+
+[sub_resource type="RectangleShape2D" id="r192x32"]
+size = Vector2(192, 32)
+
+[sub_resource type="RectangleShape2D" id="r224x32"]
+size = Vector2(224, 32)
+
+[sub_resource type="RectangleShape2D" id="r256x32"]
+size = Vector2(256, 32)
+
+[sub_resource type="RectangleShape2D" id="r352x32"]
+size = Vector2(352, 32)
+
+[sub_resource type="RectangleShape2D" id="r448x32"]
+size = Vector2(448, 32)
+
+[sub_resource type="RectangleShape2D" id="r544x32"]
+size = Vector2(544, 32)
+
+[sub_resource type="RectangleShape2D" id="r640x32"]
+size = Vector2(640, 32)
+
+[sub_resource type="RectangleShape2D" id="r672x32"]
+size = Vector2(672, 32)
+
+[sub_resource type="RectangleShape2D" id="r768x32"]
+size = Vector2(768, 32)
+
+[sub_resource type="RectangleShape2D" id="r832x32"]
+size = Vector2(832, 32)
+
+[sub_resource type="RectangleShape2D" id="r960x32"]
+size = Vector2(960, 32)
+
+[sub_resource type="RectangleShape2D" id="r1248x32"]
+size = Vector2(1248, 32)
 
 [node name="CavalloTown" type="Node2D"]
-script = ExtResource("1_map")
+y_sort_enabled = true
+script = ExtResource("map")
+camera_bounds = Rect2(0, 0, 1248, 832)
+
+[node name="Ground" type="Sprite2D" parent="."]
+z_index = -1
+texture = ExtResource("base")
+centered = false
+
+[node name="Objects" type="Node2D" parent="."]
+y_sort_enabled = true
+
+[node name="Front00" type="Sprite2D" parent="Objects"]
+position = Vector2(335, 238)
+texture = ExtResource("f0")
+centered = false
+offset = Vector2(0, -123)
+
+[node name="Front01" type="Sprite2D" parent="Objects"]
+position = Vector2(341, 467)
+texture = ExtResource("f1")
+centered = false
+offset = Vector2(0, -113)
+
+[node name="Front02" type="Sprite2D" parent="Objects"]
+position = Vector2(659, 231)
+texture = ExtResource("f2")
+centered = false
+offset = Vector2(0, -143)
+
+[node name="Front03" type="Sprite2D" parent="Objects"]
+position = Vector2(813, 436)
+texture = ExtResource("f3")
+centered = false
+offset = Vector2(0, -153)
+
+[node name="Front04" type="Sprite2D" parent="Objects"]
+position = Vector2(285, 223)
+texture = ExtResource("f4")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front05" type="Sprite2D" parent="Objects"]
+position = Vector2(282, 385)
+texture = ExtResource("f5")
+centered = false
+offset = Vector2(0, -84)
+
+[node name="Front06" type="Sprite2D" parent="Objects"]
+position = Vector2(285, 440)
+texture = ExtResource("f6")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front07" type="Sprite2D" parent="Objects"]
+position = Vector2(363, 352)
+texture = ExtResource("f7")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front08" type="Sprite2D" parent="Objects"]
+position = Vector2(413, 352)
+texture = ExtResource("f8")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front09" type="Sprite2D" parent="Objects"]
+position = Vector2(448, 370)
+texture = ExtResource("f9")
+centered = false
+offset = Vector2(0, -84)
+
+[node name="Front10" type="Sprite2D" parent="Objects"]
+position = Vector2(602, 173)
+texture = ExtResource("f10")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front11" type="Sprite2D" parent="Objects"]
+position = Vector2(604, 329)
+texture = ExtResource("f11")
+centered = false
+offset = Vector2(0, -84)
+
+[node name="Front12" type="Sprite2D" parent="Objects"]
+position = Vector2(808, 210)
+texture = ExtResource("f12")
+centered = false
+offset = Vector2(0, -84)
+
+[node name="Front13" type="Sprite2D" parent="Objects"]
+position = Vector2(886, 217)
+texture = ExtResource("f13")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front14" type="Sprite2D" parent="Objects"]
+position = Vector2(940, 179)
+texture = ExtResource("f14")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front15" type="Sprite2D" parent="Objects"]
+position = Vector2(944, 214)
+texture = ExtResource("f15")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front16" type="Sprite2D" parent="Objects"]
+position = Vector2(984, 272)
+texture = ExtResource("f16")
+centered = false
+offset = Vector2(0, -84)
+
+[node name="Front17" type="Sprite2D" parent="Objects"]
+position = Vector2(679, 493)
+texture = ExtResource("f17")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front18" type="Sprite2D" parent="Objects"]
+position = Vector2(715, 534)
+texture = ExtResource("f18")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front19" type="Sprite2D" parent="Objects"]
+position = Vector2(636, 573)
+texture = ExtResource("f19")
+centered = false
+offset = Vector2(0, -84)
+
+[node name="Front20" type="Sprite2D" parent="Objects"]
+position = Vector2(681, 593)
+texture = ExtResource("f20")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front21" type="Sprite2D" parent="Objects"]
+position = Vector2(817, 562)
+texture = ExtResource("f21")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front22" type="Sprite2D" parent="Objects"]
+position = Vector2(173, 617)
+texture = ExtResource("f22")
+centered = false
+offset = Vector2(0, -84)
+
+[node name="Front23" type="Sprite2D" parent="Objects"]
+position = Vector2(190, 587)
+texture = ExtResource("f23")
+centered = false
+offset = Vector2(0, -83)
+
+[node name="Front24" type="Sprite2D" parent="Objects"]
+position = Vector2(285, 702)
+texture = ExtResource("f24")
+centered = false
+offset = Vector2(0, -84)
+
+[node name="Front25" type="Sprite2D" parent="Objects"]
+position = Vector2(150, 808)
+texture = ExtResource("f25")
+centered = false
+offset = Vector2(0, -84)
+
+[node name="Front26" type="Sprite2D" parent="Objects"]
+position = Vector2(203, 790)
+texture = ExtResource("f26")
+centered = false
+offset = Vector2(0, -84)
+
+[node name="Front27" type="Sprite2D" parent="Objects"]
+position = Vector2(793, 76)
+texture = ExtResource("f27")
+centered = false
+offset = Vector2(0, -76)
+
+[node name="Front28" type="Sprite2D" parent="Objects"]
+position = Vector2(839, 53)
+texture = ExtResource("f28")
+centered = false
+offset = Vector2(0, -53)
+
+[node name="Front29" type="Sprite2D" parent="Objects"]
+position = Vector2(883, 70)
+texture = ExtResource("f29")
+centered = false
+offset = Vector2(0, -70)
+
+[node name="Front30" type="Sprite2D" parent="Objects"]
+position = Vector2(934, 73)
+texture = ExtResource("f30")
+centered = false
+offset = Vector2(0, -73)
+
+[node name="Front31" type="Sprite2D" parent="Objects"]
+position = Vector2(0, 335)
+texture = ExtResource("f31")
+centered = false
+offset = Vector2(0, -335)
+
+[node name="Front32" type="Sprite2D" parent="Objects"]
+position = Vector2(0, 834)
+texture = ExtResource("f32")
+centered = false
+offset = Vector2(0, -416)
+
+[node name="TerrainCollision" type="StaticBody2D" parent="."]
+collision_layer = 1
+collision_mask = 0
+
+[node name="Solid0" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(624, 16)
+shape = SubResource("r1248x32")
+
+[node name="Solid1" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(624, 48)
+shape = SubResource("r1248x32")
+
+[node name="Solid2" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(624, 80)
+shape = SubResource("r1248x32")
+
+[node name="Solid3" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(128, 112)
+shape = SubResource("r256x32")
+
+[node name="Solid4" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(912, 112)
+shape = SubResource("r672x32")
+
+[node name="Solid5" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(112, 144)
+shape = SubResource("r224x32")
+
+[node name="Solid6" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(400, 144)
+shape = SubResource("r96x32")
+
+[node name="Solid7" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(736, 144)
+shape = SubResource("r128x32")
+
+[node name="Solid8" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1136, 144)
+shape = SubResource("r224x32")
+
+[node name="Solid9" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(64, 176)
+shape = SubResource("r128x32")
+
+[node name="Solid10" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(208, 176)
+shape = SubResource("r32x32")
+
+[node name="Solid11" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(384, 176)
+shape = SubResource("r128x32")
+
+[node name="Solid12" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(736, 176)
+shape = SubResource("r128x32")
+
+[node name="Solid13" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1136, 176)
+shape = SubResource("r224x32")
+
+[node name="Solid14" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(64, 208)
+shape = SubResource("r128x32")
+
+[node name="Solid15" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(368, 208)
+shape = SubResource("r224x32")
+
+[node name="Solid16" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(736, 208)
+shape = SubResource("r128x32")
+
+[node name="Solid17" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(912, 208)
+shape = SubResource("r32x32")
+
+[node name="Solid18" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(992, 208)
+shape = SubResource("r64x32")
+
+[node name="Solid19" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1152, 208)
+shape = SubResource("r192x32")
+
+[node name="Solid20" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(64, 240)
+shape = SubResource("r128x32")
+
+[node name="Solid21" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1168, 240)
+shape = SubResource("r160x32")
+
+[node name="Solid22" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(64, 272)
+shape = SubResource("r128x32")
+
+[node name="Solid23" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1168, 272)
+shape = SubResource("r160x32")
+
+[node name="Solid24" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(64, 304)
+shape = SubResource("r128x32")
+
+[node name="Solid25" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1168, 304)
+shape = SubResource("r160x32")
+
+[node name="Solid26" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(416, 336)
+shape = SubResource("r64x32")
+
+[node name="Solid27" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1168, 336)
+shape = SubResource("r160x32")
+
+[node name="Solid28" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(304, 368)
+shape = SubResource("r32x32")
+
+[node name="Solid29" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(656, 368)
+shape = SubResource("r32x32")
+
+[node name="Solid30" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(864, 368)
+shape = SubResource("r192x32")
+
+[node name="Solid31" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1152, 368)
+shape = SubResource("r192x32")
+
+[node name="Solid32" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(240, 400)
+shape = SubResource("r32x32")
+
+[node name="Solid33" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(416, 400)
+shape = SubResource("r128x32")
+
+[node name="Solid34" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(864, 400)
+shape = SubResource("r192x32")
+
+[node name="Solid35" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1200, 400)
+shape = SubResource("r96x32")
+
+[node name="Solid36" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(96, 432)
+shape = SubResource("r192x32")
+
+[node name="Solid37" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(304, 432)
+shape = SubResource("r32x32")
+
+[node name="Solid38" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(432, 432)
+shape = SubResource("r160x32")
+
+[node name="Solid39" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(784, 432)
+shape = SubResource("r32x32")
+
+[node name="Solid40" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1216, 432)
+shape = SubResource("r64x32")
+
+[node name="Solid41" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(96, 464)
+shape = SubResource("r192x32")
+
+[node name="Solid42" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(432, 464)
+shape = SubResource("r160x32")
+
+[node name="Solid43" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1136, 464)
+shape = SubResource("r224x32")
+
+[node name="Solid44" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(96, 496)
+shape = SubResource("r192x32")
+
+[node name="Solid45" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(880, 496)
+shape = SubResource("r32x32")
+
+[node name="Solid46" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1136, 496)
+shape = SubResource("r224x32")
+
+[node name="Solid47" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(96, 528)
+shape = SubResource("r192x32")
+
+[node name="Solid48" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(752, 528)
+shape = SubResource("r32x32")
+
+[node name="Solid49" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(880, 528)
+shape = SubResource("r32x32")
+
+[node name="Solid50" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1136, 528)
+shape = SubResource("r224x32")
+
+[node name="Solid51" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(112, 560)
+shape = SubResource("r224x32")
+
+[node name="Solid52" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(656, 560)
+shape = SubResource("r32x32")
+
+[node name="Solid53" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(864, 560)
+shape = SubResource("r64x32")
+
+[node name="Solid54" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1136, 560)
+shape = SubResource("r224x32")
+
+[node name="Solid55" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(176, 592)
+shape = SubResource("r352x32")
+
+[node name="Solid56" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(544, 592)
+shape = SubResource("r256x32")
+
+[node name="Solid57" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(928, 592)
+shape = SubResource("r64x32")
+
+[node name="Solid58" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1184, 592)
+shape = SubResource("r128x32")
+
+[node name="Solid59" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(176, 624)
+shape = SubResource("r352x32")
+
+[node name="Solid60" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(832, 624)
+shape = SubResource("r832x32")
+
+[node name="Solid61" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(112, 656)
+shape = SubResource("r224x32")
+
+[node name="Solid62" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(832, 656)
+shape = SubResource("r832x32")
+
+[node name="Solid63" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(64, 688)
+shape = SubResource("r128x32")
+
+[node name="Solid64" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(240, 688)
+shape = SubResource("r160x32")
+
+[node name="Solid65" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(624, 688)
+shape = SubResource("r96x32")
+
+[node name="Solid66" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1024, 688)
+shape = SubResource("r448x32")
+
+[node name="Solid67" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(64, 720)
+shape = SubResource("r128x32")
+
+[node name="Solid68" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(224, 720)
+shape = SubResource("r128x32")
+
+[node name="Solid69" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(400, 720)
+shape = SubResource("r32x32")
+
+[node name="Solid70" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(560, 720)
+shape = SubResource("r32x32")
+
+[node name="Solid71" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(976, 720)
+shape = SubResource("r544x32")
+
+[node name="Solid72" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(64, 752)
+shape = SubResource("r128x32")
+
+[node name="Solid73" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(288, 752)
+shape = SubResource("r192x32")
+
+[node name="Solid74" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(928, 752)
+shape = SubResource("r640x32")
+
+[node name="Solid75" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(64, 784)
+shape = SubResource("r128x32")
+
+[node name="Solid76" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(224, 784)
+shape = SubResource("r64x32")
+
+[node name="Solid77" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(864, 784)
+shape = SubResource("r768x32")
+
+[node name="Solid78" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(64, 816)
+shape = SubResource("r128x32")
+
+[node name="Solid79" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(224, 816)
+shape = SubResource("r64x32")
+
+[node name="Solid80" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(768, 816)
+shape = SubResource("r960x32")
+
+[node name="Solid81" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(-16, 416)
+shape = SubResource("r32x832")
+
+[node name="Solid82" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(1264, 416)
+shape = SubResource("r32x832")
+
+[node name="Solid83" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(624, -16)
+shape = SubResource("r1248x32")
+
+[node name="Solid84" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(624, 848)
+shape = SubResource("r1248x32")
 
 [node name="Spawn_default" type="Marker2D" parent="."]
-position = Vector2(160, 720)
+position = Vector2(528, 272)

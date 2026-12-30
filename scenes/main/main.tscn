@@ -6,8 +6,9 @@
 [node name="Main" type="Node2D"]
 
 [node name="WorldRoot" type="Node2D" parent="." groups=["world_root"]]
+y_sort_enabled = true
 
 [node name="CavalloTown" parent="WorldRoot" instance=ExtResource("2_cavallo")]
 
 [node name="Player" parent="WorldRoot" instance=ExtResource("1_player")]
-position = Vector2(160, 720)
+position = Vector2(528, 272)

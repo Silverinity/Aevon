@@ -7,4 +7,4 @@
 [node name="WorldRoot" type="Node2D" parent="." groups=["world_root"]]
 
 [node name="Player" parent="WorldRoot" instance=ExtResource("1_player")]
-position = Vector2(320, 180)
+position = Vector2(320, 176)

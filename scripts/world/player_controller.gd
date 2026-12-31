@@ -6,7 +6,7 @@ signal facing_changed(direction: Vector2)
 signal movement_changed(is_moving: bool)
 
 @export_range(8, 64, 1) var tile_size: int = 32
-@export_range(0.05, 0.5, 0.01) var step_duration: float = 0.2
+@export_range(0.05, 0.5, 0.01) var step_duration: float = 16.0 / 60.0 # exactly 2 px per physics tick
 ## A tap shorter than this turns the player without taking a step.
 @export_range(0.0, 0.3, 0.01) var turn_delay: float = 0.1
 
@@ -72,12 +72,14 @@ func _physics_process(delta: float) -> void:
 			_turn_timer -= delta
 		else:
 			_begin_step(requested_direction)
-		_update_sprite()
-		return
+		if not _is_moving:
+			_update_sprite()
+			return
 
 	_step_progress = minf(_step_progress + _step_speed * delta, float(tile_size))
 	global_position = _step_origin + _move_direction * _step_progress
-	if _step_progress >= float(tile_size):
+	if _step_progress >= float(tile_size) - 0.001:
+		global_position = _step_origin + _move_direction * float(tile_size)
 		_finish_step()
 	_update_sprite()
 

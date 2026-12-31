@@ -1,13 +1,13 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://world/maps/interiors/placeholder_room.gd" id="room"]
+[ext_resource type="Script" path="res://world/maps/interiors/professor_lab.gd" id="room"]
 [ext_resource type="PackedScene" path="res://world/objects/doors/map_transition.tscn" id="door"]
 
 [node name="DarkHouse" type="Node2D"]
-y_sort_enabled = false
+y_sort_enabled = true
 script = ExtResource("room")
 camera_bounds = Rect2(-176, -68, 640, 360)
-title = "Dark house"
+title = "Professor's lab"
 
 [node name="Spawn_default" type="Marker2D" parent="."]
 position = Vector2(144, 176)

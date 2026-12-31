@@ -92,6 +92,18 @@ func _physics_process(delta: float) -> void:
 	_update_sprite()
 
 
+func _unhandled_input(event: InputEvent) -> void:
+	# Physics is switched off in menus, dialogue and map changes.
+	if _is_moving or not is_physics_processing() or not event.is_action_pressed("interact"):
+		return
+	var faced := global_position + facing_direction * float(tile_size)
+	for object: Node2D in get_tree().get_nodes_in_group("interactable"):
+		if object.global_position.distance_to(faced) < 4.0:
+			get_viewport().set_input_as_handled()
+			object.call("interact")
+			return
+
+
 func _begin_step(direction: Vector2) -> void:
 	if facing_direction != direction:
 		set_facing_direction(direction)
@@ -162,7 +174,8 @@ func _ensure_input_actions() -> void:
 		"move_up": [KEY_W, KEY_UP],
 		"move_down": [KEY_S, KEY_DOWN],
 		"move_left": [KEY_A, KEY_LEFT],
-		"move_right": [KEY_D, KEY_RIGHT]
+		"move_right": [KEY_D, KEY_RIGHT],
+		"interact": [KEY_E, KEY_Z, KEY_SPACE, KEY_ENTER]
 	}
 
 	for action_name in bindings:

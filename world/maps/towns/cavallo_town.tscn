@@ -776,3 +776,19 @@ position = Vector2(880, 464)
 position = Vector2(880, 432)
 destination_path = "res://world/maps/interiors/port_office.tscn"
 door_sprite = NodePath("../DoorArt_port_office")
+
+[node name="Spawn_route1_0" type="Marker2D" parent="."]
+position = Vector2(48, 368)
+
+[node name="ToRoute1_0" parent="." instance=ExtResource("door")]
+position = Vector2(16, 368)
+destination_path = "res://world/maps/routes/route_1.tscn"
+destination_spawn = &"town_0"
+
+[node name="Spawn_route1_1" type="Marker2D" parent="."]
+position = Vector2(48, 400)
+
+[node name="ToRoute1_1" parent="." instance=ExtResource("door")]
+position = Vector2(16, 400)
+destination_path = "res://world/maps/routes/route_1.tscn"
+destination_spawn = &"town_1"

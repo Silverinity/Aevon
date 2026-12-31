@@ -5,11 +5,10 @@ const Interactable := preload("res://world/objects/interaction/interactable.gd")
 const DialogueBox := preload("res://scripts/ui/dialogue_box.gd")
 
 const FLAG := "starter_aevon"
-## Placeholder starters until the real Aevons are designed.
 const STARTERS: Array[Dictionary] = [
-	{"name": "Leafling", "type": "grass", "sprite": preload("res://assets/sprites/aevons/placeholder_leafling.png")},
-	{"name": "Emberling", "type": "fire", "sprite": preload("res://assets/sprites/aevons/placeholder_emberling.png")},
-	{"name": "Splashling", "type": "water", "sprite": preload("res://assets/sprites/aevons/placeholder_splashling.png")},
+	{"name": "Sprigkit", "type": "grass", "sprite": preload("res://assets/sprites/aevons/sprigkit_front.png")},
+	{"name": "Embercub", "type": "fire", "sprite": preload("res://assets/sprites/aevons/embercub_front.png")},
+	{"name": "Nereli", "type": "water", "sprite": preload("res://assets/sprites/aevons/nereli_front.png")},
 ]
 const PROFESSOR := preload("res://assets/sprites/npcs/professor_placeholder.png")
 const TABLE := preload("res://assets/sprites/npcs/lab_table.png")
@@ -27,7 +26,8 @@ func _ready() -> void:
 	for i in STARTERS.size():
 		var table := _add_object(Vector2i(4 + i, 2), _inspect_table.bind(i))
 		_add_sprite(table, TABLE, Vector2(0, 4))
-		var creature := _add_sprite(table, STARTERS[i]["sprite"], Vector2(0, -12))
+		var creature := _add_sprite(table, STARTERS[i]["sprite"], Vector2(0, -10))
+		creature.scale = Vector2(0.5, 0.5) # battle sprites are larger than a tile
 		creature.visible = STARTERS[i]["name"] != chosen
 		_starter_sprites.append(creature)
 

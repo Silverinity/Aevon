@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://world/systems/map_controller.gd" id="map"]
+[ext_resource type="Script" path="res://world/maps/routes/encounter_route.gd" id="map"]
 [ext_resource type="TileSet" path="res://world/tilesets/route_basic.tres" id="tiles"]
 [ext_resource type="PackedScene" path="res://world/objects/doors/map_transition.tscn" id="door"]
 

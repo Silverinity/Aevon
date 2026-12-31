@@ -104,6 +104,7 @@ camera_bounds = Rect2(0, 0, 1248, 832)
 [node name="Ground" type="Sprite2D" parent="."]
 z_index = -1
 texture = ExtResource("base")
+scale = Vector2(0.5, 0.5)
 centered = false
 
 [node name="Objects" type="Node2D" parent="."]
@@ -113,199 +114,232 @@ y_sort_enabled = true
 position = Vector2(324, 251)
 texture = ExtResource("f0")
 centered = false
-offset = Vector2(0, -131)
+offset = Vector2(0, -262)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front01" type="Sprite2D" parent="Objects"]
 position = Vector2(330, 473)
 texture = ExtResource("f1")
 centered = false
-offset = Vector2(0, -111)
+offset = Vector2(0, -222)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front02" type="Sprite2D" parent="Objects"]
 position = Vector2(656, 243)
 texture = ExtResource("f2")
 centered = false
-offset = Vector2(0, -151)
+offset = Vector2(0, -302)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front03" type="Sprite2D" parent="Objects"]
 position = Vector2(807, 438)
 texture = ExtResource("f3")
 centered = false
-offset = Vector2(0, -137)
+offset = Vector2(0, -274)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front04" type="Sprite2D" parent="Objects"]
 position = Vector2(274, 235)
 texture = ExtResource("f4")
 centered = false
-offset = Vector2(0, -88)
+offset = Vector2(0, -176)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front05" type="Sprite2D" parent="Objects"]
 position = Vector2(271, 388)
 texture = ExtResource("f5")
 centered = false
-offset = Vector2(0, -68)
+offset = Vector2(0, -136)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front06" type="Sprite2D" parent="Objects"]
 position = Vector2(274, 443)
 texture = ExtResource("f6")
 centered = false
-offset = Vector2(0, -79)
+offset = Vector2(0, -158)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front07" type="Sprite2D" parent="Objects"]
 position = Vector2(352, 361)
 texture = ExtResource("f7")
 centered = false
-offset = Vector2(0, -77)
+offset = Vector2(0, -154)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front08" type="Sprite2D" parent="Objects"]
 position = Vector2(407, 361)
 texture = ExtResource("f8")
 centered = false
-offset = Vector2(0, -77)
+offset = Vector2(0, -154)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front09" type="Sprite2D" parent="Objects"]
 position = Vector2(444, 375)
 texture = ExtResource("f9")
 centered = false
-offset = Vector2(0, -71)
+offset = Vector2(0, -142)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front10" type="Sprite2D" parent="Objects"]
 position = Vector2(593, 183)
 texture = ExtResource("f10")
 centered = false
-offset = Vector2(0, -89)
+offset = Vector2(0, -178)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front11" type="Sprite2D" parent="Objects"]
 position = Vector2(595, 343)
 texture = ExtResource("f11")
 centered = false
-offset = Vector2(0, -85)
+offset = Vector2(0, -170)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front12" type="Sprite2D" parent="Objects"]
 position = Vector2(801, 221)
 texture = ExtResource("f12")
 centered = false
-offset = Vector2(0, -88)
+offset = Vector2(0, -176)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front13" type="Sprite2D" parent="Objects"]
 position = Vector2(888, 229)
 texture = ExtResource("f13")
 centered = false
-offset = Vector2(0, -89)
+offset = Vector2(0, -178)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front14" type="Sprite2D" parent="Objects"]
 position = Vector2(949, 189)
 texture = ExtResource("f14")
 centered = false
-offset = Vector2(0, -89)
+offset = Vector2(0, -178)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front15" type="Sprite2D" parent="Objects"]
 position = Vector2(954, 226)
 texture = ExtResource("f15")
 centered = false
-offset = Vector2(0, -89)
+offset = Vector2(0, -178)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front16" type="Sprite2D" parent="Objects"]
 position = Vector2(990, 288)
 texture = ExtResource("f16")
 centered = false
-offset = Vector2(0, -90)
+offset = Vector2(0, -180)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front17" type="Sprite2D" parent="Objects"]
 position = Vector2(677, 502)
 texture = ExtResource("f17")
 centered = false
-offset = Vector2(0, -90)
+offset = Vector2(0, -180)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front18" type="Sprite2D" parent="Objects"]
 position = Vector2(714, 547)
 texture = ExtResource("f18")
 centered = false
-offset = Vector2(0, -94)
+offset = Vector2(0, -188)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front19" type="Sprite2D" parent="Objects"]
 position = Vector2(630, 584)
 texture = ExtResource("f19")
 centered = false
-offset = Vector2(0, -87)
+offset = Vector2(0, -174)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front20" type="Sprite2D" parent="Objects"]
 position = Vector2(680, 603)
 texture = ExtResource("f20")
 centered = false
-offset = Vector2(0, -83)
+offset = Vector2(0, -166)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front21" type="Sprite2D" parent="Objects"]
 position = Vector2(811, 574)
 texture = ExtResource("f21")
 centered = false
-offset = Vector2(0, -88)
+offset = Vector2(0, -176)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front22" type="Sprite2D" parent="Objects"]
 position = Vector2(164, 626)
 texture = ExtResource("f22")
 centered = false
-offset = Vector2(0, -81)
+offset = Vector2(0, -162)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front23" type="Sprite2D" parent="Objects"]
 position = Vector2(179, 598)
 texture = ExtResource("f23")
 centered = false
-offset = Vector2(0, -85)
+offset = Vector2(0, -170)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front24" type="Sprite2D" parent="Objects"]
 position = Vector2(274, 707)
 texture = ExtResource("f24")
 centered = false
-offset = Vector2(0, -80)
+offset = Vector2(0, -160)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front25" type="Sprite2D" parent="Objects"]
 position = Vector2(141, 809)
 texture = ExtResource("f25")
 centered = false
-offset = Vector2(0, -81)
+offset = Vector2(0, -162)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front26" type="Sprite2D" parent="Objects"]
 position = Vector2(191, 792)
 texture = ExtResource("f26")
 centered = false
-offset = Vector2(0, -81)
+offset = Vector2(0, -162)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front27" type="Sprite2D" parent="Objects"]
 position = Vector2(784, 80)
 texture = ExtResource("f27")
 centered = false
-offset = Vector2(0, -80)
+offset = Vector2(0, -160)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front28" type="Sprite2D" parent="Objects"]
 position = Vector2(836, 56)
 texture = ExtResource("f28")
 centered = false
-offset = Vector2(0, -56)
+offset = Vector2(0, -112)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front29" type="Sprite2D" parent="Objects"]
 position = Vector2(885, 74)
 texture = ExtResource("f29")
 centered = false
-offset = Vector2(0, -74)
+offset = Vector2(0, -148)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front30" type="Sprite2D" parent="Objects"]
 position = Vector2(943, 77)
 texture = ExtResource("f30")
 centered = false
-offset = Vector2(0, -77)
+offset = Vector2(0, -154)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front31" type="Sprite2D" parent="Objects"]
 position = Vector2(0, 347)
 texture = ExtResource("f31")
 centered = false
-offset = Vector2(0, -347)
+offset = Vector2(0, -694)
+scale = Vector2(0.5, 0.5)
 
 [node name="Front32" type="Sprite2D" parent="Objects"]
 position = Vector2(0, 832)
 texture = ExtResource("f32")
 centered = false
-offset = Vector2(0, -412)
+offset = Vector2(0, -824)
+scale = Vector2(0.5, 0.5)
 
 [node name="TerrainCollision" type="StaticBody2D" parent="."]
 collision_layer = 1

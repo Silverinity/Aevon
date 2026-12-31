@@ -1,0 +1,18 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://world/maps/interiors/placeholder_room.gd" id="room"]
+[ext_resource type="PackedScene" path="res://world/objects/doors/map_transition.tscn" id="door"]
+
+[node name="HealingCenter" type="Node2D"]
+y_sort_enabled = false
+script = ExtResource("room")
+camera_bounds = Rect2(-176, -68, 640, 360)
+title = "Healing center"
+
+[node name="Spawn_default" type="Marker2D" parent="."]
+position = Vector2(144, 176)
+
+[node name="Exit" parent="." instance=ExtResource("door")]
+position = Vector2(144, 208)
+destination_path = "res://world/maps/towns/cavallo_town.tscn"
+destination_spawn = &"healing_center"

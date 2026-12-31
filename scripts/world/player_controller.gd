@@ -40,6 +40,16 @@ func snap_to_tile() -> void:
 	global_position = (global_position / tile).floor() * tile + tile / 2.0
 
 
+## Cancels any step in progress, for example after changing map.
+func halt() -> void:
+	_is_moving = false
+	_was_walking = false
+	_move_direction = Vector2.ZERO
+	_step_progress = 0.0
+	_turn_timer = 0.0
+	_update_sprite()
+
+
 func _physics_process(delta: float) -> void:
 	if not _is_moving:
 		var requested_direction := _get_requested_direction()

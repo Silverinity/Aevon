@@ -30,6 +30,9 @@ func transition_to_map(map_scene: PackedScene, spawn_id: StringName = &"default"
 		return
 
 	_is_transitioning = true
+	var walker := get_tree().get_first_node_in_group("player")
+	if walker != null:
+		walker.set_physics_process(false)
 	await _fade_to(1.0)
 
 	var world_root := get_tree().get_first_node_in_group("world_root") as Node2D
@@ -46,12 +49,16 @@ func transition_to_map(map_scene: PackedScene, spawn_id: StringName = &"default"
 	if next_map == null:
 		instance.free()
 		push_error("SceneManager: Destination map root must inherit Node2D.")
+		player.set_physics_process(true)
 		await _fade_to(0.0)
 		_is_transitioning = false
 		return
 
-	if is_instance_valid(_current_map):
-		_current_map.queue_free()
+	# The first map is placed in main.tscn, so clear everything except the player.
+	for child in world_root.get_children():
+		if child != player:
+			world_root.remove_child(child)
+			child.queue_free()
 
 	world_root.add_child(next_map)
 	world_root.move_child(next_map, 0)
@@ -69,11 +76,14 @@ func transition_to_map(map_scene: PackedScene, spawn_id: StringName = &"default"
 	if camera != null and next_map.has_method("apply_camera_limits"):
 		next_map.call("apply_camera_limits", camera)
 
+	player.call("halt")
+
 	var game_state := get_node_or_null("/root/GameState")
 	if game_state != null:
 		game_state.set_current_map(map_scene.resource_path)
 
 	await _fade_to(0.0)
+	player.set_physics_process(true)
 	_is_transitioning = false
 
 

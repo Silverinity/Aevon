@@ -77,6 +77,7 @@ func transition_to_map(map_scene: PackedScene, spawn_id: StringName = &"default"
 		next_map.call("apply_camera_limits", camera)
 
 	player.call("halt")
+	player.visible = true
 
 	var game_state := get_node_or_null("/root/GameState")
 	if game_state != null:

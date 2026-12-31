@@ -40,6 +40,15 @@ func snap_to_tile() -> void:
 	global_position = (global_position / tile).floor() * tile + tile / 2.0
 
 
+## Scripted walk used by doors; the player disappears once inside.
+func walk_into(target: Vector2) -> void:
+	_sprite.frame = int(ROWS[facing_direction]) * 4 + 1
+	var walk := create_tween()
+	walk.tween_property(self, "global_position", target, step_duration)
+	await walk.finished
+	visible = false
+
+
 ## Cancels any step in progress, for example after changing map.
 func halt() -> void:
 	_is_moving = false

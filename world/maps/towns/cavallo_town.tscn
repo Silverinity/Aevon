@@ -36,6 +36,10 @@
 [ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/31.png" id="f31"]
 [ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/front/32.png" id="f32"]
 [ext_resource type="PackedScene" path="res://world/objects/doors/map_transition.tscn" id="door"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/doors/blue_house.png" id="door_blue_house"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/doors/dark_house.png" id="door_dark_house"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/doors/healing_center.png" id="door_healing_center"]
+[ext_resource type="Texture2D" path="res://assets/maps/regions/toria/towns/cavallo_town/doors/port_office.png" id="door_port_office"]
 
 [sub_resource type="RectangleShape2D" id="r32x32"]
 size = Vector2(32, 32)
@@ -107,6 +111,38 @@ z_index = -1
 texture = ExtResource("base")
 scale = Vector2(0.5, 0.5)
 centered = false
+
+[node name="DoorArt_blue_house" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(353.5, 212.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("door_blue_house")
+centered = false
+hframes = 4
+
+[node name="DoorArt_dark_house" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(364.5, 430.5)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("door_dark_house")
+centered = false
+hframes = 4
+
+[node name="DoorArt_healing_center" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(711.5, 209.0)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("door_healing_center")
+centered = false
+hframes = 4
+
+[node name="DoorArt_port_office" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(856.0, 400.0)
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("door_port_office")
+centered = false
+hframes = 4
 
 [node name="Objects" type="Node2D" parent="."]
 y_sort_enabled = true
@@ -715,6 +751,7 @@ position = Vector2(368, 272)
 [node name="Door_blue_house" parent="." instance=ExtResource("door")]
 position = Vector2(368, 240)
 destination_path = "res://world/maps/interiors/blue_house.tscn"
+door_sprite = NodePath("../DoorArt_blue_house")
 
 [node name="Spawn_dark_house" type="Marker2D" parent="."]
 position = Vector2(368, 496)
@@ -722,6 +759,7 @@ position = Vector2(368, 496)
 [node name="Door_dark_house" parent="." instance=ExtResource("door")]
 position = Vector2(368, 464)
 destination_path = "res://world/maps/interiors/dark_house.tscn"
+door_sprite = NodePath("../DoorArt_dark_house")
 
 [node name="Spawn_healing_center" type="Marker2D" parent="."]
 position = Vector2(720, 272)
@@ -729,6 +767,7 @@ position = Vector2(720, 272)
 [node name="Door_healing_center" parent="." instance=ExtResource("door")]
 position = Vector2(720, 240)
 destination_path = "res://world/maps/interiors/healing_center.tscn"
+door_sprite = NodePath("../DoorArt_healing_center")
 
 [node name="Spawn_port_office" type="Marker2D" parent="."]
 position = Vector2(880, 464)
@@ -736,3 +775,4 @@ position = Vector2(880, 464)
 [node name="Door_port_office" parent="." instance=ExtResource("door")]
 position = Vector2(880, 432)
 destination_path = "res://world/maps/interiors/port_office.tscn"
+door_sprite = NodePath("../DoorArt_port_office")

@@ -3,6 +3,8 @@ extends CanvasLayer
 
 const BACKGROUND := preload("res://assets/maps/regions/toria/towns/cavallo_town/base.png")
 
+const CharacterCreator := preload("res://scripts/ui/character_creator.gd")
+
 @export var color_swap_path: NodePath
 
 var _swap_button: Button
@@ -40,6 +42,9 @@ func _ready() -> void:
 	var play := _make_button("Play", column)
 	play.pressed.connect(_on_play)
 
+	var customise := _make_button("Customise character", column)
+	customise.pressed.connect(_on_customise.bind(customise, centre))
+
 	_swap_button = _make_button("", column)
 	_swap_button.pressed.connect(_on_swap)
 	_update_swap_text()
@@ -63,6 +68,17 @@ func _make_button(text: String, parent: Control) -> Button:
 func _on_play() -> void:
 	_set_player_active(true)
 	queue_free()
+
+
+func _on_customise(opener: Button, menu: Control) -> void:
+	# Hide the menu so keyboard focus stays inside the picker.
+	menu.visible = false
+	var creator := CharacterCreator.new()
+	_add_full_screen(creator)
+	creator.closed.connect(func() -> void:
+		menu.visible = true
+		opener.grab_focus()
+	)
 
 
 func _on_swap() -> void:

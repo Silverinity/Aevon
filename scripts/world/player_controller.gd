@@ -2,6 +2,8 @@ extends CharacterBody2D
 ## Four-direction, tile-step overworld controller.
 ## Movement is deliberately cardinal: diagonal input is ignored.
 
+const Appearance := preload("res://scripts/systems/appearance.gd")
+
 signal facing_changed(direction: Vector2)
 signal movement_changed(is_moving: bool)
 
@@ -32,7 +34,13 @@ func _ready() -> void:
 	_ensure_input_actions()
 	_step_speed = float(tile_size) / maxf(step_duration, 0.01)
 	snap_to_tile()
+	load_appearance()
 	_update_sprite()
+
+
+## Applies the character and outfit chosen in the menu.
+func load_appearance() -> void:
+	_sprite.texture = load(Appearance.sheet_path(Appearance.load_character(), Appearance.load_outfit()))
 
 
 func snap_to_tile() -> void:

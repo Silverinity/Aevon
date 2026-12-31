@@ -101,9 +101,6 @@ size = Vector2(960, 32)
 [sub_resource type="RectangleShape2D" id="r1248x32"]
 size = Vector2(1248, 32)
 
-[sub_resource type="RectangleShape2D" id="r288x32"]
-size = Vector2(288, 32)
-
 [sub_resource type="RectangleShape2D" id="r320x32"]
 size = Vector2(320, 32)
 
@@ -417,24 +414,24 @@ position = Vector2(912, 144)
 shape = SubResource("r672x32")
 
 [node name="Solid7" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(64, 176)
-shape = SubResource("r128x32")
+position = Vector2(48, 176)
+shape = SubResource("r96x32")
 
 [node name="Solid8" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(176, 176)
 shape = SubResource("r32x32")
 
 [node name="Solid9" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(368, 176)
-shape = SubResource("r160x32")
+position = Vector2(384, 176)
+shape = SubResource("r128x32")
 
 [node name="Solid10" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(720, 176)
-shape = SubResource("r288x32")
+position = Vector2(704, 176)
+shape = SubResource("r192x32")
 
 [node name="Solid11" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(944, 176)
-shape = SubResource("r96x32")
+position = Vector2(976, 176)
+shape = SubResource("r32x32")
 
 [node name="Solid12" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1136, 176)
@@ -445,48 +442,48 @@ position = Vector2(48, 208)
 shape = SubResource("r96x32")
 
 [node name="Solid14" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(368, 208)
-shape = SubResource("r224x32")
+position = Vector2(384, 208)
+shape = SubResource("r192x32")
 
 [node name="Solid15" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(752, 208)
 shape = SubResource("r224x32")
 
 [node name="Solid16" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(960, 208)
-shape = SubResource("r128x32")
+position = Vector2(912, 208)
+shape = SubResource("r32x32")
 
 [node name="Solid17" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(992, 208)
+shape = SubResource("r64x32")
+
+[node name="Solid18" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1152, 208)
 shape = SubResource("r192x32")
 
-[node name="Solid18" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid19" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(48, 240)
 shape = SubResource("r96x32")
 
-[node name="Solid19" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(240, 240)
-shape = SubResource("r224x32")
-
 [node name="Solid20" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(416, 240)
-shape = SubResource("r64x32")
+position = Vector2(208, 240)
+shape = SubResource("r160x32")
 
 [node name="Solid21" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(688, 240)
+position = Vector2(336, 240)
 shape = SubResource("r32x32")
 
 [node name="Solid22" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(768, 240)
+position = Vector2(416, 240)
 shape = SubResource("r64x32")
 
 [node name="Solid23" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(912, 240)
+position = Vector2(688, 240)
 shape = SubResource("r32x32")
 
 [node name="Solid24" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(1008, 240)
-shape = SubResource("r32x32")
+position = Vector2(768, 240)
+shape = SubResource("r64x32")
 
 [node name="Solid25" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1152, 240)
@@ -497,8 +494,8 @@ position = Vector2(48, 272)
 shape = SubResource("r96x32")
 
 [node name="Solid27" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(1024, 272)
-shape = SubResource("r64x32")
+position = Vector2(1008, 272)
+shape = SubResource("r32x32")
 
 [node name="Solid28" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1168, 272)
@@ -509,7 +506,7 @@ position = Vector2(48, 304)
 shape = SubResource("r96x32")
 
 [node name="Solid30" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(624, 304)
+position = Vector2(1008, 304)
 shape = SubResource("r32x32")
 
 [node name="Solid31" type="CollisionShape2D" parent="TerrainCollision"]
@@ -521,274 +518,258 @@ position = Vector2(48, 336)
 shape = SubResource("r96x32")
 
 [node name="Solid33" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(304, 336)
+position = Vector2(624, 336)
 shape = SubResource("r32x32")
 
 [node name="Solid34" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(480, 336)
-shape = SubResource("r64x32")
-
-[node name="Solid35" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(608, 336)
-shape = SubResource("r64x32")
-
-[node name="Solid36" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1168, 336)
 shape = SubResource("r160x32")
 
+[node name="Solid35" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(304, 368)
+shape = SubResource("r32x32")
+
+[node name="Solid36" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(464, 368)
+shape = SubResource("r32x32")
+
 [node name="Solid37" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(288, 368)
-shape = SubResource("r64x32")
-
-[node name="Solid38" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(480, 368)
-shape = SubResource("r64x32")
-
-[node name="Solid39" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(656, 368)
 shape = SubResource("r32x32")
 
-[node name="Solid40" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid38" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(864, 368)
 shape = SubResource("r192x32")
 
-[node name="Solid41" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid39" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1152, 368)
 shape = SubResource("r192x32")
 
-[node name="Solid42" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(352, 400)
-shape = SubResource("r256x32")
+[node name="Solid40" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(240, 400)
+shape = SubResource("r32x32")
 
-[node name="Solid43" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid41" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(400, 400)
+shape = SubResource("r160x32")
+
+[node name="Solid42" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(864, 400)
 shape = SubResource("r192x32")
 
-[node name="Solid44" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid43" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1120, 400)
 shape = SubResource("r256x32")
 
-[node name="Solid45" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid44" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(96, 432)
 shape = SubResource("r192x32")
 
-[node name="Solid46" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(384, 432)
-shape = SubResource("r256x32")
+[node name="Solid45" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(400, 432)
+shape = SubResource("r224x32")
 
-[node name="Solid47" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid46" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(816, 432)
 shape = SubResource("r96x32")
 
-[node name="Solid48" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid47" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(928, 432)
 shape = SubResource("r64x32")
 
-[node name="Solid49" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid48" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1200, 432)
 shape = SubResource("r96x32")
 
-[node name="Solid50" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid49" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(96, 464)
 shape = SubResource("r192x32")
 
-[node name="Solid51" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid50" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(336, 464)
 shape = SubResource("r32x32")
 
-[node name="Solid52" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid51" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(448, 464)
 shape = SubResource("r128x32")
 
-[node name="Solid53" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(704, 464)
-shape = SubResource("r64x32")
-
-[node name="Solid54" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid52" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1136, 464)
 shape = SubResource("r224x32")
 
-[node name="Solid55" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid53" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(96, 496)
 shape = SubResource("r192x32")
 
-[node name="Solid56" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid54" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(304, 496)
 shape = SubResource("r96x32")
 
-[node name="Solid57" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid55" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(464, 496)
 shape = SubResource("r96x32")
 
-[node name="Solid58" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(720, 496)
-shape = SubResource("r96x32")
+[node name="Solid56" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(704, 496)
+shape = SubResource("r64x32")
 
-[node name="Solid59" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid57" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1136, 496)
 shape = SubResource("r224x32")
 
-[node name="Solid60" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid58" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(96, 528)
 shape = SubResource("r192x32")
 
-[node name="Solid61" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(656, 528)
-shape = SubResource("r32x32")
-
-[node name="Solid62" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid59" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(736, 528)
 shape = SubResource("r64x32")
 
-[node name="Solid63" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(848, 528)
-shape = SubResource("r96x32")
+[node name="Solid60" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(880, 528)
+shape = SubResource("r32x32")
 
-[node name="Solid64" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid61" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1136, 528)
 shape = SubResource("r224x32")
 
-[node name="Solid65" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid62" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(96, 560)
 shape = SubResource("r192x32")
 
-[node name="Solid66" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(688, 560)
-shape = SubResource("r96x32")
+[node name="Solid63" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(864, 560)
+shape = SubResource("r64x32")
 
-[node name="Solid67" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(848, 560)
-shape = SubResource("r96x32")
-
-[node name="Solid68" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid64" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1136, 560)
 shape = SubResource("r224x32")
 
-[node name="Solid69" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid65" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(176, 592)
 shape = SubResource("r352x32")
 
-[node name="Solid70" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid66" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(576, 592)
 shape = SubResource("r320x32")
 
-[node name="Solid71" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid67" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(944, 592)
 shape = SubResource("r32x32")
 
-[node name="Solid72" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid68" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1184, 592)
 shape = SubResource("r128x32")
 
-[node name="Solid73" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid69" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(176, 624)
 shape = SubResource("r352x32")
 
-[node name="Solid74" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid70" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(704, 624)
 shape = SubResource("r576x32")
 
-[node name="Solid75" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid71" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1136, 624)
 shape = SubResource("r224x32")
 
-[node name="Solid76" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid72" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(112, 656)
 shape = SubResource("r224x32")
 
-[node name="Solid77" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(304, 656)
-shape = SubResource("r32x32")
-
-[node name="Solid78" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid73" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(832, 656)
 shape = SubResource("r832x32")
 
-[node name="Solid79" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(80, 688)
-shape = SubResource("r160x32")
+[node name="Solid74" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(48, 688)
+shape = SubResource("r96x32")
 
-[node name="Solid80" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(288, 688)
-shape = SubResource("r64x32")
+[node name="Solid75" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(304, 688)
+shape = SubResource("r32x32")
 
-[node name="Solid81" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid76" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(560, 688)
 shape = SubResource("r224x32")
 
-[node name="Solid82" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid77" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1040, 688)
 shape = SubResource("r416x32")
 
-[node name="Solid83" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(160, 720)
-shape = SubResource("r320x32")
+[node name="Solid78" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(48, 720)
+shape = SubResource("r96x32")
 
-[node name="Solid84" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid79" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(208, 720)
+shape = SubResource("r160x32")
+
+[node name="Solid80" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(368, 720)
 shape = SubResource("r32x32")
 
-[node name="Solid85" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid81" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(560, 720)
 shape = SubResource("r32x32")
 
-[node name="Solid86" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid82" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(976, 720)
 shape = SubResource("r544x32")
 
-[node name="Solid87" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(80, 752)
-shape = SubResource("r160x32")
+[node name="Solid83" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(48, 752)
+shape = SubResource("r96x32")
 
-[node name="Solid88" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid84" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(288, 752)
 shape = SubResource("r192x32")
 
-[node name="Solid89" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid85" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(928, 752)
 shape = SubResource("r640x32")
 
-[node name="Solid90" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid86" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(48, 784)
 shape = SubResource("r96x32")
 
-[node name="Solid91" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(192, 784)
-shape = SubResource("r128x32")
+[node name="Solid87" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(208, 784)
+shape = SubResource("r96x32")
 
-[node name="Solid92" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid88" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(352, 784)
 shape = SubResource("r64x32")
 
-[node name="Solid93" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid89" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(864, 784)
 shape = SubResource("r768x32")
 
-[node name="Solid94" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid90" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(48, 816)
 shape = SubResource("r96x32")
 
-[node name="Solid95" type="CollisionShape2D" parent="TerrainCollision"]
-position = Vector2(192, 816)
-shape = SubResource("r128x32")
+[node name="Solid91" type="CollisionShape2D" parent="TerrainCollision"]
+position = Vector2(224, 816)
+shape = SubResource("r64x32")
 
-[node name="Solid96" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid92" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(768, 816)
 shape = SubResource("r960x32")
 
-[node name="Solid97" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid93" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(-16, 416)
 shape = SubResource("r32x832")
 
-[node name="Solid98" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid94" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(1264, 416)
 shape = SubResource("r32x832")
 
-[node name="Solid99" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid95" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(624, -16)
 shape = SubResource("r1248x32")
 
-[node name="Solid100" type="CollisionShape2D" parent="TerrainCollision"]
+[node name="Solid96" type="CollisionShape2D" parent="TerrainCollision"]
 position = Vector2(624, 848)
 shape = SubResource("r1248x32")
 

@@ -1,7 +1,9 @@
-[gd_scene load_steps=3 format=3]
+[gd_scene load_steps=5 format=3]
 
 [ext_resource type="PackedScene" path="res://world/characters/player/player.tscn" id="1_player"]
 [ext_resource type="PackedScene" path="res://world/maps/towns/cavallo_town.tscn" id="2_cavallo"]
+[ext_resource type="Script" path="res://scripts/ui/color_swap.gd" id="3_swap"]
+[ext_resource type="Script" path="res://scripts/ui/main_menu.gd" id="4_menu"]
 
 [node name="Main" type="Node2D"]
 
@@ -12,3 +14,10 @@ y_sort_enabled = true
 
 [node name="Player" parent="WorldRoot" instance=ExtResource("1_player")]
 position = Vector2(528, 272)
+
+[node name="ColorSwap" type="CanvasLayer" parent="."]
+script = ExtResource("3_swap")
+
+[node name="MainMenu" type="CanvasLayer" parent="."]
+script = ExtResource("4_menu")
+color_swap_path = NodePath("../ColorSwap")

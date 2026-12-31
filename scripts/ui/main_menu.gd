@@ -1,0 +1,80 @@
+extends CanvasLayer
+## Title screen shown over the game until Play is pressed.
+
+const BACKGROUND := preload("res://assets/maps/regions/toria/towns/cavallo_town/base.png")
+
+@export var color_swap_path: NodePath
+
+var _swap_button: Button
+
+@onready var _color_swap: CanvasLayer = get_node(color_swap_path)
+
+
+func _ready() -> void:
+	layer = 50
+	_set_player_active(false)
+
+	var picture := TextureRect.new()
+	picture.texture = BACKGROUND
+	picture.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	picture.stretch_mode = TextureRect.STRETCH_KEEP_ASPECT_COVERED
+	_add_full_screen(picture)
+
+	var shade := ColorRect.new()
+	shade.color = Color(0.02, 0.04, 0.1, 0.55)
+	_add_full_screen(shade)
+
+	var centre := CenterContainer.new()
+	_add_full_screen(centre)
+
+	var column := VBoxContainer.new()
+	column.add_theme_constant_override("separation", 12)
+	centre.add_child(column)
+
+	var title := Label.new()
+	title.text = "AEVON"
+	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	title.add_theme_font_size_override("font_size", 56)
+	column.add_child(title)
+
+	var play := _make_button("Play", column)
+	play.pressed.connect(_on_play)
+
+	_swap_button = _make_button("", column)
+	_swap_button.pressed.connect(_on_swap)
+	_update_swap_text()
+
+	play.grab_focus()
+
+
+func _add_full_screen(control: Control) -> void:
+	add_child(control)
+	control.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
+
+
+func _make_button(text: String, parent: Control) -> Button:
+	var button := Button.new()
+	button.text = text
+	button.custom_minimum_size = Vector2(220, 40)
+	parent.add_child(button)
+	return button
+
+
+func _on_play() -> void:
+	_set_player_active(true)
+	queue_free()
+
+
+func _on_swap() -> void:
+	_color_swap.toggle()
+	_update_swap_text()
+
+
+func _update_swap_text() -> void:
+	_swap_button.text = "Swap red/blue: %s" % ("On" if _color_swap.is_swapped() else "Off")
+
+
+func _set_player_active(active: bool) -> void:
+	var player := get_tree().get_first_node_in_group("player")
+	if player != null:
+		player.set_physics_process(active)

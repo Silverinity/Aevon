@@ -4,6 +4,7 @@ extends CanvasLayer
 const BACKGROUND := preload("res://assets/maps/regions/toria/towns/cavallo_town/base.png")
 
 const CharacterCreator := preload("res://scripts/ui/character_creator.gd")
+const Style := preload("res://scripts/ui/ui_style.gd")
 const PauseMenu := preload("res://scripts/ui/pause_menu.gd")
 
 @export var color_swap_path: NodePath
@@ -30,14 +31,23 @@ func _ready() -> void:
 	var centre := CenterContainer.new()
 	_add_full_screen(centre)
 
+	var card := PanelContainer.new()
+	var card_style := Style.box(Style.PANEL, Color.TRANSPARENT, 0, 2)
+	card_style.border_width_top = 6
+	card_style.border_color = Style.BLUE
+	card_style.set_content_margin_all(18)
+	card.add_theme_stylebox_override("panel", card_style)
+	centre.add_child(card)
+
 	var column := VBoxContainer.new()
-	column.add_theme_constant_override("separation", 12)
-	centre.add_child(column)
+	column.add_theme_constant_override("separation", 8)
+	card.add_child(column)
 
 	var title := Label.new()
 	title.text = "AEVON"
 	title.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	title.add_theme_font_size_override("font_size", 56)
+	title.add_theme_font_override("font", Style.font())
+	title.add_theme_font_size_override("font_size", 44)
 	column.add_child(title)
 
 	var play := _make_button("Play", column)
@@ -61,7 +71,8 @@ func _add_full_screen(control: Control) -> void:
 func _make_button(text: String, parent: Control) -> Button:
 	var button := Button.new()
 	button.text = text
-	button.custom_minimum_size = Vector2(220, 40)
+	button.custom_minimum_size = Vector2(220, 32)
+	Style.style_button(button, 11)
 	parent.add_child(button)
 	return button
 

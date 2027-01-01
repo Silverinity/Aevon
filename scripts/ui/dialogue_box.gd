@@ -4,44 +4,65 @@ extends CanvasLayer
 signal _advanced
 signal _answered(yes: bool)
 
+const Style := preload("res://scripts/ui/ui_style.gd")
+
 var _label := Label.new()
 var _choices := HBoxContainer.new()
 var _yes := Button.new()
 var _no := Button.new()
 var _picture := TextureRect.new()
+var _tag: Panel
+var _speaker: Label
 
 
 func _ready() -> void:
 	layer = 60
-	var panel := PanelContainer.new()
-	panel.position = Vector2(16, 250)
-	panel.size = Vector2(608, 96)
-	add_child(panel)
+	_tag = Style.panel(self, Rect2(96, 258, 150, 16), Style.BLUE)
+	_speaker = Style.label(self, "", Rect2(104, 258, 138, 16), 8, Color.WHITE)
+	Style.panel(self, Rect2(96, 274, 448, 70), Style.PANEL, 2)
 
-	var column := VBoxContainer.new()
-	panel.add_child(column)
-
+	_label.position = Vector2(108, 282)
+	_label.size = Vector2(424, 56)
 	_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	_label.custom_minimum_size = Vector2(590, 48)
-	column.add_child(_label)
+	_label.add_theme_font_override("font", Style.font())
+	_label.add_theme_font_size_override("font_size", 11)
+	_label.add_theme_color_override("font_color", Style.TEXT)
+	add_child(_label)
 
-	column.add_child(_choices)
-	_yes.text = "Yes"
-	_no.text = "No"
+	_choices.position = Vector2(404, 244)
+	_choices.add_theme_constant_override("separation", 4)
+	add_child(_choices)
+	_yes.text = "YES"
+	_no.text = "NO"
 	for button: Button in [_yes, _no]:
-		button.custom_minimum_size = Vector2(90, 28)
+		Style.style_button(button)
+		button.custom_minimum_size = Vector2(68, 24)
 		_choices.add_child(button)
 	_yes.pressed.connect(func() -> void: _answered.emit(true))
 	_no.pressed.connect(func() -> void: _answered.emit(false))
 	_choices.visible = false
 
-	_picture.position = Vector2(256, 90)
+	_picture.position = Vector2(256, 100)
 	_picture.size = Vector2(128, 128)
 	_picture.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
 	_picture.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	add_child(_picture)
 
 	_set_player_active(false)
+
+
+## "Nurse Anna: Hello" puts the name on the blue tag.
+func _show_line(line: String) -> void:
+	var speaker := ""
+	var text := line
+	var split := line.find(": ")
+	if split > 0 and split < 24:
+		speaker = line.substr(0, split)
+		text = line.substr(split + 2)
+	_speaker.text = speaker.to_upper()
+	_speaker.visible = not speaker.is_empty()
+	_tag.visible = not speaker.is_empty()
+	_label.text = text
 
 
 func _exit_tree() -> void:
@@ -52,12 +73,12 @@ func _exit_tree() -> void:
 func say(lines: Array[String]) -> void:
 	_choices.visible = false
 	for line in lines:
-		_label.text = line
+		_show_line(line)
 		await _advanced
 
 
 func ask(question: String, picture: Texture2D = null) -> bool:
-	_label.text = question
+	_show_line(question)
 	_picture.texture = picture
 	_choices.visible = true
 	_yes.grab_focus()

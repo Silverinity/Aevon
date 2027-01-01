@@ -3,6 +3,7 @@ extends Control
 
 signal closed
 
+const Style := preload("res://scripts/ui/ui_style.gd")
 const Appearance := preload("res://scripts/systems/appearance.gd")
 
 var _character: String
@@ -18,7 +19,7 @@ func _ready() -> void:
 	_outfit = Appearance.load_outfit()
 
 	var backdrop := ColorRect.new()
-	backdrop.color = Color(0.07, 0.09, 0.17, 0.97)
+	backdrop.color = Color(Style.PANEL, 0.98)
 	add_child(backdrop)
 	backdrop.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 
@@ -46,6 +47,8 @@ func _ready() -> void:
 	_outfit_label = Label.new()
 	_outfit_label.custom_minimum_size = Vector2(172, 0)
 	_outfit_label.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
+	_outfit_label.add_theme_font_override("font", Style.font())
+	_outfit_label.add_theme_font_size_override("font_size", 10)
 	row.add_child(_outfit_label)
 	_button(">", row, 40).pressed.connect(_step_outfit.bind(1))
 
@@ -68,7 +71,8 @@ func _process(delta: float) -> void:
 func _button(text: String, parent: Control, width: float = 220.0) -> Button:
 	var button := Button.new()
 	button.text = text
-	button.custom_minimum_size = Vector2(width, 32)
+	button.custom_minimum_size = Vector2(width, 28)
+	Style.style_button(button, 10)
 	parent.add_child(button)
 	return button
 

@@ -4,6 +4,8 @@ extends CanvasLayer
 
 signal _picked(index: int)
 
+const Style := preload("res://scripts/ui/ui_style.gd")
+
 var _buttons: Array[Button] = []
 
 
@@ -14,22 +16,25 @@ func choose(title: String, options: Array, disabled: Array = []) -> int:
 	centre.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 
 	var panel := PanelContainer.new()
-	var style := StyleBoxFlat.new()
-	style.bg_color = Color(0.07, 0.1, 0.13, 0.97)
-	style.border_color = Color("#2fa8e6")
-	style.set_border_width_all(2)
+	var style := Style.box(Style.PANEL, Color.TRANSPARENT, 0, 2)
+	style.border_width_top = 14
+	style.border_color = Style.BLUE
 	style.set_content_margin_all(10)
+	style.content_margin_top = 20
 	panel.add_theme_stylebox_override("panel", style)
 	centre.add_child(panel)
 
 	var column := VBoxContainer.new()
+	column.add_theme_constant_override("separation", 6)
 	panel.add_child(column)
 
 	var heading := Label.new()
 	heading.text = title
 	heading.custom_minimum_size = Vector2(360, 0)
 	heading.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
-	heading.add_theme_font_size_override("font_size", 11)
+	heading.add_theme_font_override("font", Style.font())
+	heading.add_theme_font_size_override("font_size", 10)
+	heading.add_theme_color_override("font_color", Style.TEXT)
 	column.add_child(heading)
 
 	var scroll := ScrollContainer.new()
@@ -48,7 +53,7 @@ func choose(title: String, options: Array, disabled: Array = []) -> int:
 		var button := Button.new()
 		button.text = str(texts[i])
 		button.custom_minimum_size = Vector2(0, 24)
-		button.add_theme_font_size_override("font_size", 11)
+		Style.style_button(button)
 		button.disabled = i < disabled.size() and bool(disabled[i])
 		button.pressed.connect(_emit.bind(i if i < options.size() else -1))
 		rows.add_child(button)

@@ -1,55 +1,160 @@
 extends Node
-## Press M or Escape while walking to see your Aevons, bag, box and Codex.
+## Owns the HUD and opens the menu windows, from their keys or the HUD buttons.
 
+const UiWindow := preload("res://scripts/ui/window.gd")
+const Hud := preload("res://scripts/ui/hud.gd")
 const ChoiceList := preload("res://scripts/ui/choice_list.gd")
+const TeamWindow := preload("res://scripts/ui/windows/team_window.gd")
+const BagWindow := preload("res://scripts/ui/windows/bag_window.gd")
+const BoxWindow := preload("res://scripts/ui/windows/box_window.gd")
+const CodexWindow := preload("res://scripts/ui/windows/codex_window.gd")
+const CardWindow := preload("res://scripts/ui/windows/card_window.gd")
+const MenuWindow := preload("res://scripts/ui/windows/menu_window.gd")
 const Database := preload("res://scripts/data/database.gd")
 const Aevon := preload("res://scripts/data/aevon.gd")
 const Party := preload("res://scripts/data/party.gd")
 const Items := preload("res://scripts/data/items.gd")
 
+const KEYS := {KEY_M: "menu", KEY_ESCAPE: "menu", KEY_B: "bag", KEY_P: "team", KEY_X: "box", KEY_N: "codex", KEY_C: "card"}
+
 var _open := false
 
 
+func _ready() -> void:
+	var hud := Hud.new()
+	add_child(hud)
+	hud.requested.connect(_run)
+	hud.item_requested.connect(_run_item)
+
+
 func _unhandled_input(event: InputEvent) -> void:
-	if _open or not event is InputEventKey or not event.pressed or event.echo:
+	if not event is InputEventKey or not event.pressed or event.echo:
 		return
-	if event.physical_keycode != KEY_M and event.physical_keycode != KEY_ESCAPE:
-		return
+	var key: int = event.physical_keycode
+	if KEYS.has(key):
+		get_viewport().set_input_as_handled()
+		_run(str(KEYS[key]))
+	elif key >= KEY_1 and key < KEY_1 + Hud.HOTBAR_SIZE:
+		var names := Hud.hotbar_items()
+		if key - KEY_1 < names.size():
+			get_viewport().set_input_as_handled()
+			_run_item(str(names[key - KEY_1]))
+
+
+## Stops the player while a window is open. False if something else is going on.
+func _begin() -> bool:
 	var player := get_tree().get_first_node_in_group("player")
-	# Physics is off in battles, dialogue and map changes; wait for the step to end.
-	if player == null or not player.is_physics_processing() or player.get("_is_moving"):
-		return
-	get_viewport().set_input_as_handled()
+	# Physics is off in battles, dialogue and map changes; wait for a step to end.
+	if _open or player == null or not player.is_physics_processing() or player.get("_is_moving"):
+		return false
 	_open = true
 	player.set_physics_process(false)
-	await _main_menu()
-	player.set_physics_process(true)
+	return true
+
+
+func _end() -> void:
+	var player := get_tree().get_first_node_in_group("player")
+	if player != null:
+		player.set_physics_process(true)
 	_open = false
+
+
+## what is "menu", "team", "team:2", "bag", "box", "codex" or "card".
+func _run(what: String) -> void:
+	if not _begin():
+		return
+	if what == "menu":
+		# Closing a screen returns to the menu; closing the menu ends.
+		while true:
+			var entry: Variant = await _show(MenuWindow.new())
+			if entry == null:
+				break
+			if str(entry) == "save":
+				var saved: bool = SaveManager.save_game() == OK
+				await _choose("Game saved." if saved else "Saving failed.", [])
+			else:
+				await _screen(str(entry))
+	else:
+		await _screen(what)
+	_end()
+
+
+func _run_item(item_name: String) -> void:
+	if not _begin():
+		return
+	await _use_item(item_name)
+	_end()
+
+
+func _show(window: UiWindow) -> Variant:
+	add_child(window)
+	window.call("open")
+	var result: Variant = await window.done
+	return result
+
+
+func _screen(what: String) -> void:
+	if what.begins_with("team"):
+		await _team(int(what.get_slice(":", 1)) if ":" in what else 0)
+	elif what == "bag":
+		await _bag()
+	elif what == "box":
+		await _box()
+	elif what == "codex":
+		await _show(CodexWindow.new())
+	elif what == "card":
+		await _show(CardWindow.new())
+
+
+func _team(selected: int) -> void:
+	var tab := 0
+	while true:
+		var window := TeamWindow.new()
+		window.selected = selected
+		window.tab = tab
+		var result: Variant = await _show(window)
+		if result == null:
+			return
+		var list := Party.members()
+		list.push_front(list.pop_at(int(result["front"])))
+		selected = 0
+		tab = int(result["tab"])
+
+
+func _bag() -> void:
+	var tab := 0
+	while true:
+		var window := BagWindow.new()
+		window.tab = tab
+		var result: Variant = await _show(window)
+		if result == null:
+			return
+		tab = int(result["tab"])
+		await _use_item(str(result["item"]))
+
+
+func _box() -> void:
+	while true:
+		var result: Variant = await _show(BoxWindow.new())
+		if result == null:
+			return
+		var picked := int(result)
+		var stored := Party.box()
+		var list := Party.members()
+		if list.size() < Party.MAX_PARTY:
+			list.append(stored.pop_at(picked))
+			continue
+		var swap: int = await _choose("Your team is full. Swap with which Aevon?", _member_texts())
+		if swap >= 0:
+			var incoming: Dictionary = stored[picked]
+			stored[picked] = list[swap]
+			list[swap] = incoming
 
 
 func _choose(title: String, options: Array, disabled: Array = []) -> int:
 	var list := ChoiceList.new()
 	add_child(list)
 	return await list.choose(title, options, disabled)
-
-
-func _main_menu() -> void:
-	while true:
-		var choice: int = await _choose("Menu", ["Aevons", "Bag", "Box", "Aevon Codex", "Save"])
-		match choice:
-			0:
-				await _party_menu()
-			1:
-				await _bag_menu()
-			2:
-				await _box_menu()
-			3:
-				await _codex()
-			4:
-				var saved: bool = SaveManager.save_game() == OK
-				await _choose("Game saved." if saved else "Saving failed.", [])
-			_:
-				return
 
 
 func _member_texts() -> Array:
@@ -59,35 +164,8 @@ func _member_texts() -> Array:
 	return texts
 
 
-func _party_menu() -> void:
-	while true:
-		var list := Party.members()
-		var picked: int = await _choose("Your Aevons" if not list.is_empty() else "You have no Aevon yet.", _member_texts())
-		if picked < 0:
-			return
-		var action: int = await _choose(Party.summary(list[picked]), ["Move to the front"])
-		if action == 0:
-			var aevon: Dictionary = list.pop_at(picked)
-			list.push_front(aevon)
-
-
-func _bag_menu() -> void:
-	while true:
-		var names: Array = Party.bag().keys()
-		var texts: Array = []
-		for item_name in names:
-			texts.append("%s  x%d" % [item_name, int(Party.bag()[item_name])])
-		var picked: int = await _choose("Bag" if not names.is_empty() else "Your bag is empty.", texts)
-		if picked < 0:
-			return
-		await _use_item(str(names[picked]))
-
-
 func _use_item(item_name: String) -> void:
 	var description := "%s: %s" % [item_name, Database.item(item_name).get("description", "")]
-	if not Items.usable(item_name, false):
-		await _choose(description + "\nIt can only be used in battle.", [])
-		return
 	var target: int = await _choose(description + "\nUse on which Aevon?", _member_texts())
 	if target < 0:
 		return
@@ -146,44 +224,3 @@ func _offer_move(aevon: Dictionary, move_name: String) -> void:
 	var slot: int = await _choose("%s wants to learn %s. Back keeps the old moves." % [Aevon.display_name(aevon), move_name], options)
 	if slot >= 0:
 		aevon["moves"][slot] = Aevon.new_move(move_name)
-
-
-func _box_menu() -> void:
-	while true:
-		var stored := Party.box()
-		var texts: Array = []
-		for aevon in stored:
-			texts.append(Party.describe(aevon))
-		var picked: int = await _choose("Box" if not stored.is_empty() else "The box is empty.", texts)
-		if picked < 0:
-			return
-		var list := Party.members()
-		if list.size() < Party.MAX_PARTY:
-			list.append(stored.pop_at(picked))
-			continue
-		var swap: int = await _choose("Your party is full. Swap with which Aevon?", _member_texts())
-		if swap >= 0:
-			var incoming: Dictionary = stored[picked]
-			stored[picked] = list[swap]
-			list[swap] = incoming
-
-
-func _codex() -> void:
-	var seen: Array[int] = []
-	var caught := 0
-	for key in Party.codex():
-		seen.append(int(key))
-		if int(Party.codex()[key]) == 2:
-			caught += 1
-	seen.sort()
-	var lines: Array = []
-	for dex in seen:
-		var data := Database.species(dex)
-		var mark := "caught" if Party.is_caught(dex) else "seen"
-		lines.append("No. %03d  %s  (%s)  %s" % [dex, data["name"], "/".join(PackedStringArray(data["types"])), mark])
-	while true:
-		var picked: int = await _choose("Aevon Codex: %d seen, %d caught" % [seen.size(), caught], lines)
-		if picked < 0:
-			return
-		var data := Database.species(seen[picked])
-		await _choose("%s, %s\n%s" % [data["name"], data["classification"], data["description"]], [])

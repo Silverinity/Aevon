@@ -81,11 +81,15 @@ func _refresh() -> void:
 
 
 func _area_box(clock: String, count: int) -> void:
-	Style.panel(_root, Rect2(4, 4, 108, 15), Style.BLUE)
-	Style.label(_root, _area().to_upper(), Rect2(9, 4, 102, 15), 8, Color.WHITE)
-	Style.panel(_root, Rect2(4, 19, 108, 32), Color(Style.PANEL, 0.85), 2)
-	Style.label(_root, "Time  " + clock, Rect2(9, 21, 100, 13), 8)
-	Style.label(_root, "Team  %d/%d" % [count, Party.MAX_PARTY], Rect2(9, 34, 100, 13), 8)
+	Style.panel(_root, Rect2(4, 19, 108, 33), Color(Style.PANEL, 0.88), 2)
+	Style.emblem(_root, Rect2(76, 18, 34, 34))
+	Style.header(_root, Rect2(4, 4, 108, 15))
+	Icon.add(_root, "pin", Rect2(8, 6, 11, 11), Color.WHITE)
+	Style.label(_root, _area().to_upper(), Rect2(22, 4, 90, 15), 8, Color.WHITE)
+	Icon.add(_root, "clock", Rect2(9, 23, 10, 10), Style.MUTED)
+	Style.label(_root, clock, Rect2(23, 21, 80, 13), 8)
+	Icon.add(_root, "aevon", Rect2(9, 37, 10, 10), Style.MUTED)
+	Style.label(_root, "%d/%d" % [count, Party.MAX_PARTY], Rect2(23, 35, 80, 13), 8)
 
 
 func _hotbar() -> void:
@@ -111,7 +115,7 @@ func _hotbar_pressed(index: int) -> void:
 func _team_strip(team: Array) -> void:
 	if team.is_empty():
 		return
-	Style.panel(_root, Rect2(598, 60, 38, 14), Style.BLUE)
+	Style.header(_root, Rect2(598, 60, 38, 14))
 	Style.label(_root, "TEAM", Rect2(598, 60, 38, 14), 7, Color.WHITE, HORIZONTAL_ALIGNMENT_CENTER)
 	for i in team.size():
 		var aevon: Dictionary = team[i]
@@ -121,7 +125,9 @@ func _team_strip(team: Array) -> void:
 		if int(aevon["hp"]) <= 0:
 			face.modulate = Color(0.4, 0.4, 0.4)
 		Style.label(slot, str(int(aevon["level"])), Rect2(2, 19, 30, 10), 6, Style.MUTED, HORIZONTAL_ALIGNMENT_RIGHT)
-		Style.bar(slot, Rect2(2, 28, 30, 2), float(int(aevon["hp"])) / float(Aevon.max_hp(aevon)))
+		Style.hp_bar(slot, Rect2(2, 28, 30, 2), float(int(aevon["hp"])) / float(Aevon.max_hp(aevon)))
+		if i == 0:
+			Style.panel(slot, Rect2(0, 0, 2, 32), Style.BLUE)
 
 
 func _button_bar() -> void:

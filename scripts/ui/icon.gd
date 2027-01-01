@@ -43,6 +43,16 @@ func _draw() -> void:
 			draw_rect(Rect2(3, 5, 4, 5), dark)
 			draw_rect(Rect2(9, 6, 4, 1.4), dark)
 			draw_rect(Rect2(9, 9, 4, 1.4), dark)
+		"pin":
+			draw_circle(Vector2(8, 6), 4.5, c)
+			draw_colored_polygon(PackedVector2Array([Vector2(4, 8), Vector2(12, 8), Vector2(8, 15)]), c)
+			draw_circle(Vector2(8, 6), 1.8, dark)
+		"clock":
+			draw_arc(Vector2(8, 8), 6.0, 0.0, TAU, 24, c, 1.6)
+			draw_line(Vector2(8, 8), Vector2(8, 4), c, 1.6)
+			draw_line(Vector2(8, 8), Vector2(11, 9.5), c, 1.6)
+		"arrow":
+			draw_colored_polygon(PackedVector2Array([Vector2(5, 3), Vector2(12, 8), Vector2(5, 13)]), c)
 		"menu":
 			for y: int in [3, 7, 11]:
 				draw_rect(Rect2(3, y, 10, 2), c)

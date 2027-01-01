@@ -14,6 +14,7 @@ var frame: Control
 var body: Control
 
 var _header: Control
+var _tabs := Control.new()
 
 
 func build(title: String, window_size: Vector2) -> void:
@@ -28,7 +29,11 @@ func build(title: String, window_size: Vector2) -> void:
 	frame.size = window_size
 	dim.add_child(frame)
 	Style.panel(frame, Rect2(Vector2.ZERO, window_size), Style.PANEL, 2)
-	_header = Style.panel(frame, Rect2(0, 0, window_size.x, HEADER), Style.BLUE)
+	var side := minf(window_size.y - HEADER, 190.0)
+	Style.emblem(frame, Rect2(window_size - Vector2(side, side), Vector2(side, side)))
+	_header = Style.header(frame, Rect2(0, 0, window_size.x, HEADER))
+	_tabs.size = _header.size
+	_header.add_child(_tabs)
 	Style.label(frame, title.to_upper(), Rect2(window_size.x - 190, 0, 162, HEADER), 9, Color.WHITE, HORIZONTAL_ALIGNMENT_RIGHT)
 	var close := Style.button(frame, "", Rect2(window_size.x - 21, 2, 18, 18), finish.bind(null))
 	Icon.add(close, "close", Rect2(3, 3, 12, 12))
@@ -37,16 +42,26 @@ func build(title: String, window_size: Vector2) -> void:
 	body.position = Vector2(0, HEADER)
 	body.size = window_size - Vector2(0, HEADER)
 	frame.add_child(body)
+	_animate_in()
+
+
+## A quick fade and rise when the window appears.
+func _animate_in() -> void:
+	var rest := frame.position.y
+	frame.position.y = rest + 10.0
+	frame.modulate.a = 0.0
+	var tween := create_tween()
+	tween.tween_property(frame, "position:y", rest, 0.14).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+	tween.parallel().tween_property(frame, "modulate:a", 1.0, 0.12)
 
 
 ## tabs: [text, ...]. The chosen one is drawn darker, joined to the body.
 func set_tabs(tabs: Array, current: int, action: Callable) -> void:
-	for child in _header.get_children():
-		_header.remove_child(child)
+	for child in _tabs.get_children():
+		_tabs.remove_child(child)
 		child.queue_free()
-	_header.mouse_filter = Control.MOUSE_FILTER_PASS
 	for i in tabs.size():
-		var tab := Style.button(_header, str(tabs[i]).to_upper(), Rect2(2 + i * 54, 3, 52, 19), action.bind(i), 8)
+		var tab := Style.button(_tabs, str(tabs[i]).to_upper(), Rect2(2 + i * 54, 3, 52, 19), action.bind(i), 8)
 		var idle := Color(Style.PANEL, 1.0) if i == current else Color(0, 0, 0, 0)
 		tab.add_theme_stylebox_override("normal", Style.box(idle))
 

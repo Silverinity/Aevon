@@ -15,6 +15,8 @@ const TYPE_COLOURS := {
 	"Spirit": Color("#685098"), "Dragon": Color("#5840c0"), "Stone": Color("#887858"),
 }
 
+const Emblem := preload("res://scripts/ui/emblem.gd")
+
 static var _font: FontVariation
 
 
@@ -32,6 +34,7 @@ static func box(colour: Color, edge: Color = Color.TRANSPARENT, edge_width: int 
 	style.bg_color = colour
 	style.border_color = edge
 	style.set_border_width_all(edge_width)
+	style.set_corner_radius_all(2)
 	if bottom > 0:
 		style.border_width_bottom = bottom
 		if edge_width == 0:
@@ -45,9 +48,53 @@ static func panel(parent: Node, rect: Rect2, colour: Color = PANEL, bottom: int 
 	node.position = rect.position
 	node.size = rect.size
 	node.mouse_filter = Control.MOUSE_FILTER_IGNORE
-	node.add_theme_stylebox_override("panel", box(colour, Color.TRANSPARENT, 0, bottom))
+	var style := box(colour, Color.TRANSPARENT, 0, bottom)
+	# Panels with the blue underline float above the game.
+	if bottom > 0:
+		style.shadow_color = Color(0, 0, 0, 0.35)
+		style.shadow_size = 4
+		style.shadow_offset = Vector2(0, 2)
+	node.add_theme_stylebox_override("panel", style)
 	parent.add_child(node)
 	return node
+
+
+## The blue title strip, darker on the left and brighter on the right.
+static func header(parent: Node, rect: Rect2) -> TextureRect:
+	var gradient := Gradient.new()
+	gradient.set_color(0, BLUE_DARK)
+	gradient.set_color(1, Color("#35b4ee"))
+	var texture := GradientTexture2D.new()
+	texture.gradient = gradient
+	texture.width = 64
+	texture.height = 4
+	var node := TextureRect.new()
+	node.texture = texture
+	node.expand_mode = TextureRect.EXPAND_IGNORE_SIZE
+	node.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	node.position = rect.position
+	node.size = rect.size
+	parent.add_child(node)
+	panel(node, Rect2(0, 0, rect.size.x, 1), Color(1, 1, 1, 0.25))
+	return node
+
+
+static func emblem(parent: Node, rect: Rect2) -> void:
+	var node := Emblem.new()
+	node.mouse_filter = Control.MOUSE_FILTER_IGNORE
+	node.position = rect.position
+	node.size = rect.size
+	parent.add_child(node)
+
+
+## Blue while healthy, amber below half and red when nearly down.
+static func hp_bar(parent: Node, rect: Rect2, ratio: float) -> void:
+	var colour := BLUE
+	if ratio <= 0.2:
+		colour = Color("#e8483c")
+	elif ratio <= 0.5:
+		colour = Color("#f0b429")
+	bar(parent, rect, ratio, colour)
 
 
 static func label(parent: Node, text: String, rect: Rect2, font_size: int = 9, colour: Color = TEXT,

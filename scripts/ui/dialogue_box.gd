@@ -5,6 +5,7 @@ signal _advanced
 signal _answered(yes: bool)
 
 const Style := preload("res://scripts/ui/ui_style.gd")
+const Icon := preload("res://scripts/ui/icon.gd")
 
 var _label := Label.new()
 var _choices := HBoxContainer.new()
@@ -13,6 +14,8 @@ var _no := Button.new()
 var _picture := TextureRect.new()
 var _tag: Panel
 var _speaker: Label
+var _next: Control
+var _typing: Tween
 
 
 func _ready() -> void:
@@ -28,6 +31,14 @@ func _ready() -> void:
 	_label.add_theme_font_size_override("font_size", 11)
 	_label.add_theme_color_override("font_color", Style.TEXT)
 	add_child(_label)
+
+	# A small marker bobs while the box waits for a key press.
+	_next = Icon.add(self, "arrow", Rect2(526, 330, 9, 9), Style.BLUE)
+	_next.pivot_offset = Vector2(4.5, 4.5)
+	_next.rotation = PI / 2.0
+	var bob := _next.create_tween().set_loops()
+	bob.tween_property(_next, "position:y", 333.0, 0.35)
+	bob.tween_property(_next, "position:y", 330.0, 0.35)
 
 	_choices.position = Vector2(404, 244)
 	_choices.add_theme_constant_override("separation", 4)
@@ -63,6 +74,12 @@ func _show_line(line: String) -> void:
 	_speaker.visible = not speaker.is_empty()
 	_tag.visible = not speaker.is_empty()
 	_label.text = text
+	# Type the line out.
+	if _typing != null:
+		_typing.kill()
+	_label.visible_ratio = 0.0
+	_typing = create_tween()
+	_typing.tween_property(_label, "visible_ratio", 1.0, maxf(0.1, text.length() * 0.015))
 
 
 func _exit_tree() -> void:
@@ -73,11 +90,13 @@ func _exit_tree() -> void:
 func say(lines: Array[String]) -> void:
 	_choices.visible = false
 	for line in lines:
+		_next.visible = true
 		_show_line(line)
 		await _advanced
 
 
 func ask(question: String, picture: Texture2D = null) -> bool:
+	_next.visible = false
 	_show_line(question)
 	_picture.texture = picture
 	_choices.visible = true
@@ -97,7 +116,12 @@ func _input(event: InputEvent) -> void:
 		return
 	get_viewport().set_input_as_handled()
 	if not _choices.visible:
-		_advanced.emit()
+		# The first press finishes the typing, the next one moves on.
+		if _label.visible_ratio < 1.0:
+			_typing.kill()
+			_label.visible_ratio = 1.0
+		else:
+			_advanced.emit()
 	elif _no.has_focus():
 		_answered.emit(false)
 	else:

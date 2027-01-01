@@ -43,7 +43,7 @@ func _refresh() -> void:
 		Style.picture(row, Database.sprite(int(aevon["dex"]), "front"), Rect2(1, 0, 36, 36))
 		Style.label(row, Aevon.display_name(aevon), Rect2(39, 3, 64, 13), 8)
 		Style.label(row, "Lv%d" % int(aevon["level"]), Rect2(39, 16, 40, 12), 7, Style.MUTED)
-		Style.bar(row, Rect2(39, 30, 58, 3), float(int(aevon["hp"])) / float(Aevon.max_hp(aevon)))
+		Style.hp_bar(row, Rect2(39, 30, 58, 3), float(int(aevon["hp"])) / float(Aevon.max_hp(aevon)))
 	current.grab_focus()
 
 	var chosen: Dictionary = list[selected]
@@ -58,7 +58,8 @@ func _refresh() -> void:
 
 
 func _row(y: float, title: String, value: String) -> void:
-	Style.label(body, title, Rect2(118, y, 68, 19), 8, Style.MUTED)
+	Icon.add(body, "arrow", Rect2(116, y + 6, 7, 7), Style.BLUE)
+	Style.label(body, title, Rect2(126, y, 60, 19), 8, Style.MUTED)
 	Style.panel(body, Rect2(186, y, 126, 19), Style.TILE)
 	Style.label(body, value, Rect2(192, y, 118, 19), 8)
 
@@ -104,6 +105,8 @@ func _moves(aevon: Dictionary) -> void:
 
 func _picture_card(aevon: Dictionary) -> void:
 	Style.panel(body, Rect2(320, 6, 126, 238), Color(0.06, 0.08, 0.1, 0.9))
+	Style.emblem(body, Rect2(326, 30, 114, 114))
+	Style.panel(body, Rect2(348, 137, 70, 5), Color(0, 0, 0, 0.4))
 	Style.label(body, Aevon.display_name(aevon).to_upper(), Rect2(326, 8, 80, 16), 9)
 	Style.label(body, "LVL %d" % int(aevon["level"]), Rect2(396, 8, 46, 16), 8, Style.MUTED, HORIZONTAL_ALIGNMENT_RIGHT)
 	Style.picture(body, Database.sprite(int(aevon["dex"]), "front"), Rect2(323, 28, 120, 120))

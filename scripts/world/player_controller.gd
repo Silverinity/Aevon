@@ -22,6 +22,9 @@ var _step_speed: float = 0.0
 var _turn_timer: float = 0.0
 var _was_walking: bool = false
 var _left_foot: bool = false
+var _step_length: float = 32.0
+var _hopping: bool = false
+var _sprite_rest: Vector2 = Vector2.ZERO
 
 # Sheet layout: 4 frames per row; rows are down, left, right, up.
 const ROWS := {Vector2.DOWN: 0, Vector2.LEFT: 1, Vector2.RIGHT: 2, Vector2.UP: 3}
@@ -31,6 +34,7 @@ const ROWS := {Vector2.DOWN: 0, Vector2.LEFT: 1, Vector2.RIGHT: 2, Vector2.UP: 3
 
 func _ready() -> void:
 	add_to_group("player")
+	_sprite_rest = _sprite.position
 	_ensure_input_actions()
 	_step_speed = float(tile_size) / maxf(step_duration, 0.01)
 	snap_to_tile()
@@ -64,6 +68,8 @@ func halt() -> void:
 	_move_direction = Vector2.ZERO
 	_step_progress = 0.0
 	_turn_timer = 0.0
+	_hopping = false
+	_sprite.position = _sprite_rest
 	_update_sprite()
 
 
@@ -84,10 +90,13 @@ func _physics_process(delta: float) -> void:
 			_update_sprite()
 			return
 
-	_step_progress = minf(_step_progress + _step_speed * delta, float(tile_size))
+	_step_progress = minf(_step_progress + _step_speed * delta, _step_length)
 	global_position = _step_origin + _move_direction * _step_progress
-	if _step_progress >= float(tile_size) - 0.001:
-		global_position = _step_origin + _move_direction * float(tile_size)
+	if _hopping:
+		# Only the picture rises, so the position stays on the ground for sorting.
+		_sprite.position = _sprite_rest + Vector2(0, -sin(PI * _step_progress / _step_length) * 14.0)
+	if _step_progress >= _step_length - 0.001:
+		global_position = _step_origin + _move_direction * _step_length
 		_finish_step()
 	_update_sprite()
 
@@ -108,10 +117,14 @@ func _begin_step(direction: Vector2) -> void:
 	if facing_direction != direction:
 		set_facing_direction(direction)
 
+	# A ledge can only be hopped over from above; from any other side it is a wall.
+	var hop := direction == Vector2.DOWN and _is_ledge(global_position + direction * float(tile_size))
 	# Check the whole destination tile first, so the player never stops between tiles.
-	if test_move(global_transform, direction * float(tile_size)):
+	if not hop and test_move(global_transform, direction * float(tile_size)):
 		_was_walking = false
 		return
+	_hopping = hop
+	_step_length = float(tile_size) * (2.0 if hop else 1.0)
 
 	_move_direction = direction
 	_step_origin = global_position
@@ -119,6 +132,11 @@ func _begin_step(direction: Vector2) -> void:
 	_is_moving = true
 	_left_foot = not _left_foot
 	movement_changed.emit(true)
+
+
+func _is_ledge(at: Vector2) -> bool:
+	var map := get_tree().get_first_node_in_group("ledge_map")
+	return map != null and map.call("is_ledge", at)
 
 
 func _update_sprite() -> void:
@@ -133,6 +151,8 @@ func _finish_step() -> void:
 	_move_direction = Vector2.ZERO
 	_step_progress = 0.0
 	_was_walking = true
+	_hopping = false
+	_sprite.position = _sprite_rest
 	movement_changed.emit(false)
 
 

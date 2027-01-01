@@ -21,7 +21,14 @@ var _battle: CanvasLayer
 @onready var _ground: TileMapLayer = $Ground
 
 
+## Asked by the player controller before hopping down.
+func is_ledge(at: Vector2) -> bool:
+	var data := _ground.get_cell_tile_data(_ground.local_to_map(_ground.to_local(at)))
+	return data != null and bool(data.get_custom_data("ledge"))
+
+
 func _ready() -> void:
+	add_to_group("ledge_map")
 	var player := get_tree().get_first_node_in_group("player")
 	if player != null:
 		player.connect("movement_changed", _on_player_movement_changed)

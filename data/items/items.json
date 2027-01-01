@@ -1,0 +1,212 @@
+{
+ "Vitality Potion": {
+  "category": "Healing",
+  "description": "Restores 20 HP.",
+  "use": "heal",
+  "value": 20
+ },
+ "Greater Vitality Potion": {
+  "category": "Healing",
+  "description": "Restores 60 HP.",
+  "use": "heal",
+  "value": 60
+ },
+ "Superior Vitality Potion": {
+  "category": "Healing",
+  "description": "Restores 120 HP.",
+  "use": "heal",
+  "value": 120
+ },
+ "Full Vitality Potion": {
+  "category": "Healing",
+  "description": "Fully restores an Aevon's HP.",
+  "use": "heal",
+  "value": 9999
+ },
+ "Complete Restoration": {
+  "category": "Healing",
+  "description": "Fully restores HP and removes all status conditions.",
+  "use": "restore",
+  "value": 0
+ },
+ "Revival Core": {
+  "category": "Healing",
+  "description": "Revives a defeated Aevon with 50% of its maximum HP.",
+  "use": "revive",
+  "value": 50
+ },
+ "Greater Revival Core": {
+  "category": "Healing",
+  "description": "Revives a defeated Aevon with full HP.",
+  "use": "revive",
+  "value": 100
+ },
+ "Technique Charge": {
+  "category": "Healing",
+  "description": "Restores 10 PP to one Technique.",
+  "use": "pp",
+  "value": 10
+ },
+ "Greater Technique Charge": {
+  "category": "Healing",
+  "description": "Fully restores PP to one Technique.",
+  "use": "pp",
+  "value": 99
+ },
+ "Technique Elixir": {
+  "category": "Healing",
+  "description": "Restores 10 PP to all Techniques.",
+  "use": "pp_all",
+  "value": 10
+ },
+ "Complete Technique Elixir": {
+  "category": "Healing",
+  "description": "Fully restores PP to all Techniques.",
+  "use": "pp_all",
+  "value": 99
+ },
+ "Growth Candy": {
+  "category": "Healing",
+  "description": "Increases an Aevon's Level by one.",
+  "use": "level",
+  "value": 0
+ },
+ "Venom Cure": {
+  "category": "Status Cures",
+  "description": "Removes poison.",
+  "use": "cure",
+  "value": "poison"
+ },
+ "Paralysis Cure": {
+  "category": "Status Cures",
+  "description": "Removes paralysis.",
+  "use": "cure",
+  "value": "paralysis"
+ },
+ "Burn Cure": {
+  "category": "Status Cures",
+  "description": "Removes burn.",
+  "use": "cure",
+  "value": "burn"
+ },
+ "Frost Cure": {
+  "category": "Status Cures",
+  "description": "Removes freeze.",
+  "use": "cure",
+  "value": "freeze"
+ },
+ "Awakening Tonic": {
+  "category": "Status Cures",
+  "description": "Removes sleep.",
+  "use": "cure",
+  "value": "sleep"
+ },
+ "Confusion Cure": {
+  "category": "Status Cures",
+  "description": "Removes confusion.",
+  "use": "cure",
+  "value": "confusion"
+ },
+ "Universal Cure": {
+  "category": "Status Cures",
+  "description": "Removes all standard status conditions.",
+  "use": "cure",
+  "value": "all"
+ },
+ "Aevon Core": {
+  "category": "Aevon Cores",
+  "description": "Standard capture device.",
+  "use": "core",
+  "value": 0
+ },
+ "Advanced Aevon Core": {
+  "category": "Aevon Cores",
+  "description": "Has a higher Binding success rate.",
+  "use": "core",
+  "value": 0
+ },
+ "Superior Aevon Core": {
+  "category": "Aevon Cores",
+  "description": "Has a significantly higher success rate.",
+  "use": "core",
+  "value": 0
+ },
+ "Master Core": {
+  "category": "Aevon Cores",
+  "description": "Guarantees successful Binding.",
+  "use": "core",
+  "value": 0
+ },
+ "Habitat Core": {
+  "category": "Aevon Cores",
+  "description": "Better against Bug and Water Aevons.",
+  "use": "core",
+  "value": 0
+ },
+ "Aquatic Core": {
+  "category": "Aevon Cores",
+  "description": "Better while fishing or surfing.",
+  "use": "core",
+  "value": 0
+ },
+ "Nocturnal Core": {
+  "category": "Aevon Cores",
+  "description": "Better at night.",
+  "use": "core",
+  "value": 0
+ },
+ "Quick Core": {
+  "category": "Aevon Cores",
+  "description": "Better at the start of an encounter.",
+  "use": "core",
+  "value": 0
+ },
+ "Endurance Core": {
+  "category": "Aevon Cores",
+  "description": "Better the longer a battle lasts.",
+  "use": "core",
+  "value": 0
+ },
+ "Familiar Core": {
+  "category": "Aevon Cores",
+  "description": "Better against Aevons in your Codex.",
+  "use": "core",
+  "value": 0
+ },
+ "Restoration Core": {
+  "category": "Aevon Cores",
+  "description": "Restores the caught Aevon.",
+  "use": "core",
+  "value": 0
+ },
+ "Reinforced Core": {
+  "category": "Aevon Cores",
+  "description": "Better against heavy Aevons.",
+  "use": "core",
+  "value": 0
+ },
+ "Initiate Core": {
+  "category": "Aevon Cores",
+  "description": "Better against low levels.",
+  "use": "core",
+  "value": 0
+ },
+ "Prestige Core": {
+  "category": "Aevon Cores",
+  "description": "Adds Bond to the caught Aevon.",
+  "use": "core",
+  "value": 0
+ },
+ "Moon Shell": {
+  "category": "Ascension",
+  "description": "Lets certain Aevons evolve.",
+  "use": "evolve",
+  "value": 0
+ },
+ "Dusk Crystal": {
+  "category": "Ascension",
+  "description": "Lets certain Aevons evolve.",
+  "use": "evolve",
+  "value": 0
+ }
+}

@@ -1,0 +1,1590 @@
+{
+ "Cavallo Town": [
+  {
+   "dex": 61,
+   "method": "Fishing",
+   "min": 3,
+   "max": 5,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 68,
+   "method": "Fishing",
+   "min": 3,
+   "max": 5,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 79,
+   "method": "Surfing",
+   "min": 3,
+   "max": 5,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 77,
+   "method": "Surfing",
+   "min": 3,
+   "max": 5,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 64,
+   "method": "Surfing",
+   "min": 3,
+   "max": 5,
+   "rate": 5.0,
+   "time": "Any"
+  },
+  {
+   "dex": 1,
+   "method": "Gift",
+   "min": 5,
+   "max": 5,
+   "rate": 0.0,
+   "time": "Any"
+  },
+  {
+   "dex": 4,
+   "method": "Gift",
+   "min": 5,
+   "max": 5,
+   "rate": 0.0,
+   "time": "Any"
+  },
+  {
+   "dex": 7,
+   "method": "Gift",
+   "min": 5,
+   "max": 5,
+   "rate": 0.0,
+   "time": "Any"
+  }
+ ],
+ "Route 1": [
+  {
+   "dex": 18,
+   "method": "Walking",
+   "min": 3,
+   "max": 7,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 16,
+   "method": "Walking",
+   "min": 3,
+   "max": 7,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 81,
+   "method": "Walking",
+   "min": 3,
+   "max": 7,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 30,
+   "method": "Walking",
+   "min": 3,
+   "max": 7,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 77,
+   "method": "Walking",
+   "min": 3,
+   "max": 7,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Cavallo Sea Caves": [
+  {
+   "dex": 57,
+   "method": "Walking",
+   "min": 4,
+   "max": 7,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 41,
+   "method": "Walking",
+   "min": 4,
+   "max": 7,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 60,
+   "method": "Walking",
+   "min": 4,
+   "max": 7,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 79,
+   "method": "Walking",
+   "min": 4,
+   "max": 7,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 39,
+   "method": "Walking",
+   "min": 4,
+   "max": 7,
+   "rate": 5.0,
+   "time": "Night"
+  }
+ ],
+ "Route 2 Forest Path": [
+  {
+   "dex": 21,
+   "method": "Walking",
+   "min": 6,
+   "max": 10,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 24,
+   "method": "Walking",
+   "min": 6,
+   "max": 10,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 30,
+   "method": "Walking",
+   "min": 6,
+   "max": 10,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 10,
+   "method": "Walking",
+   "min": 6,
+   "max": 10,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 27,
+   "method": "Walking",
+   "min": 6,
+   "max": 10,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Route 2 Deep Woods": [
+  {
+   "dex": 27,
+   "method": "Walking",
+   "min": 8,
+   "max": 12,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 22,
+   "method": "Walking",
+   "min": 8,
+   "max": 12,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 33,
+   "method": "Walking",
+   "min": 8,
+   "max": 12,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 46,
+   "method": "Walking",
+   "min": 8,
+   "max": 12,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 159,
+   "method": "Walking",
+   "min": 8,
+   "max": 12,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Lusera Town Gardens": [
+  {
+   "dex": 33,
+   "method": "Walking",
+   "min": 9,
+   "max": 13,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 104,
+   "method": "Walking",
+   "min": 9,
+   "max": 13,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 13,
+   "method": "Walking",
+   "min": 9,
+   "max": 13,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 107,
+   "method": "Walking",
+   "min": 9,
+   "max": 13,
+   "rate": 10.0,
+   "time": "Night"
+  },
+  {
+   "dex": 144,
+   "method": "Walking",
+   "min": 9,
+   "max": 13,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Route 3": [
+  {
+   "dex": 46,
+   "method": "Walking",
+   "min": 13,
+   "max": 17,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 10,
+   "method": "Walking",
+   "min": 13,
+   "max": 17,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 84,
+   "method": "Walking",
+   "min": 13,
+   "max": 17,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 23,
+   "method": "Walking",
+   "min": 13,
+   "max": 17,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 25,
+   "method": "Walking",
+   "min": 13,
+   "max": 17,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Route 3 Lake": [
+  {
+   "dex": 92,
+   "method": "Surfing",
+   "min": 13,
+   "max": 19,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 44,
+   "method": "Walking",
+   "min": 13,
+   "max": 19,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 94,
+   "method": "Surfing",
+   "min": 13,
+   "max": 19,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 72,
+   "method": "Fishing",
+   "min": 13,
+   "max": 19,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 75,
+   "method": "Surfing",
+   "min": 13,
+   "max": 19,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Sorano City Old Town": [
+  {
+   "dex": 36,
+   "method": "Walking",
+   "min": 15,
+   "max": 19,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 101,
+   "method": "Walking",
+   "min": 15,
+   "max": 19,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 109,
+   "method": "Walking",
+   "min": 15,
+   "max": 19,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 116,
+   "method": "Walking",
+   "min": 15,
+   "max": 19,
+   "rate": 10.0,
+   "time": "Night"
+  },
+  {
+   "dex": 98,
+   "method": "Walking",
+   "min": 15,
+   "max": 19,
+   "rate": 5.0,
+   "time": "Night"
+  }
+ ],
+ "Sorano Waterfalls": [
+  {
+   "dex": 66,
+   "method": "Surfing",
+   "min": 15,
+   "max": 19,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 70,
+   "method": "Surfing",
+   "min": 15,
+   "max": 19,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 61,
+   "method": "Fishing",
+   "min": 15,
+   "max": 19,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 72,
+   "method": "Surfing",
+   "min": 15,
+   "max": 19,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 96,
+   "method": "Surfing",
+   "min": 15,
+   "max": 19,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Route 4": [
+  {
+   "dex": 34,
+   "method": "Walking",
+   "min": 20,
+   "max": 24,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 31,
+   "method": "Walking",
+   "min": 20,
+   "max": 24,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 52,
+   "method": "Walking",
+   "min": 20,
+   "max": 24,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 51,
+   "method": "Walking",
+   "min": 20,
+   "max": 24,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 141,
+   "method": "Walking",
+   "min": 20,
+   "max": 24,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Verdant Cave": [
+  {
+   "dex": 58,
+   "method": "Walking",
+   "min": 21,
+   "max": 25,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 54,
+   "method": "Walking",
+   "min": 21,
+   "max": 25,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 42,
+   "method": "Walking",
+   "min": 21,
+   "max": 25,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 47,
+   "method": "Walking",
+   "min": 21,
+   "max": 25,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 60,
+   "method": "Walking",
+   "min": 21,
+   "max": 25,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Montbrine City Outskirts": [
+  {
+   "dex": 121,
+   "method": "Walking",
+   "min": 23,
+   "max": 27,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 129,
+   "method": "Walking",
+   "min": 23,
+   "max": 27,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 17,
+   "method": "Walking",
+   "min": 23,
+   "max": 27,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 147,
+   "method": "Walking",
+   "min": 23,
+   "max": 27,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 127,
+   "method": "Walking",
+   "min": 23,
+   "max": 27,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Frostcrest Range": [
+  {
+   "dex": 123,
+   "method": "Walking",
+   "min": 26,
+   "max": 30,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 125,
+   "method": "Walking",
+   "min": 26,
+   "max": 30,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 131,
+   "method": "Walking",
+   "min": 26,
+   "max": 30,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 130,
+   "method": "Walking",
+   "min": 26,
+   "max": 30,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 135,
+   "method": "Walking",
+   "min": 26,
+   "max": 30,
+   "rate": 5.0,
+   "time": "Any"
+  },
+  {
+   "dex": 168,
+   "method": "Fixed encounter",
+   "min": 70,
+   "max": 70,
+   "rate": 0.0,
+   "time": "Any"
+  }
+ ],
+ "Glacier Cave": [
+  {
+   "dex": 133,
+   "method": "Walking",
+   "min": 27,
+   "max": 31,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 137,
+   "method": "Walking",
+   "min": 27,
+   "max": 31,
+   "rate": 30.0,
+   "time": "Night"
+  },
+  {
+   "dex": 55,
+   "method": "Walking",
+   "min": 27,
+   "max": 31,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 73,
+   "method": "Surfing",
+   "min": 27,
+   "max": 31,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 139,
+   "method": "Walking",
+   "min": 27,
+   "max": 31,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Route 5 Lavender Fields": [
+  {
+   "dex": 90,
+   "method": "Walking",
+   "min": 28,
+   "max": 32,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 19,
+   "method": "Walking",
+   "min": 28,
+   "max": 32,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 145,
+   "method": "Walking",
+   "min": 28,
+   "max": 32,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 86,
+   "method": "Walking",
+   "min": 28,
+   "max": 32,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 118,
+   "method": "Walking",
+   "min": 28,
+   "max": 32,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Valetta Windmill": [
+  {
+   "dex": 14,
+   "method": "Walking",
+   "min": 29,
+   "max": 33,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 49,
+   "method": "Walking",
+   "min": 29,
+   "max": 33,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 88,
+   "method": "Walking",
+   "min": 29,
+   "max": 33,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 105,
+   "method": "Walking",
+   "min": 29,
+   "max": 33,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 91,
+   "method": "Walking",
+   "min": 29,
+   "max": 33,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Valetta Old Cemetery": [
+  {
+   "dex": 40,
+   "method": "Walking",
+   "min": 30,
+   "max": 34,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 108,
+   "method": "Walking",
+   "min": 30,
+   "max": 34,
+   "rate": 30.0,
+   "time": "Night"
+  },
+  {
+   "dex": 99,
+   "method": "Walking",
+   "min": 30,
+   "max": 34,
+   "rate": 20.0,
+   "time": "Night"
+  },
+  {
+   "dex": 149,
+   "method": "Walking",
+   "min": 30,
+   "max": 34,
+   "rate": 10.0,
+   "time": "Night"
+  },
+  {
+   "dex": 148,
+   "method": "Walking",
+   "min": 30,
+   "max": 34,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Route 5 East": [
+  {
+   "dex": 37,
+   "method": "Walking",
+   "min": 32,
+   "max": 36,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 8,
+   "method": "Walking",
+   "min": 32,
+   "max": 36,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 11,
+   "method": "Walking",
+   "min": 32,
+   "max": 36,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 112,
+   "method": "Walking",
+   "min": 32,
+   "max": 36,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 28,
+   "method": "Walking",
+   "min": 32,
+   "max": 36,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Rivermare River Mouth": [
+  {
+   "dex": 62,
+   "method": "Fishing",
+   "min": 34,
+   "max": 38,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 111,
+   "method": "Walking",
+   "min": 34,
+   "max": 38,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 95,
+   "method": "Surfing",
+   "min": 34,
+   "max": 38,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 76,
+   "method": "Surfing",
+   "min": 34,
+   "max": 38,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 97,
+   "method": "Surfing",
+   "min": 34,
+   "max": 38,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Azure Beach": [
+  {
+   "dex": 65,
+   "method": "Surfing",
+   "min": 34,
+   "max": 38,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 78,
+   "method": "Surfing",
+   "min": 34,
+   "max": 38,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 80,
+   "method": "Surfing",
+   "min": 34,
+   "max": 38,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 69,
+   "method": "Walking",
+   "min": 34,
+   "max": 38,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 93,
+   "method": "Surfing",
+   "min": 34,
+   "max": 38,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Route 7": [
+  {
+   "dex": 117,
+   "method": "Walking",
+   "min": 39,
+   "max": 43,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 82,
+   "method": "Walking",
+   "min": 39,
+   "max": 43,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 38,
+   "method": "Walking",
+   "min": 39,
+   "max": 43,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 113,
+   "method": "Walking",
+   "min": 39,
+   "max": 43,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 20,
+   "method": "Walking",
+   "min": 39,
+   "max": 43,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Ruins of Arvium": [
+  {
+   "dex": 100,
+   "method": "Walking",
+   "min": 40,
+   "max": 44,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 102,
+   "method": "Walking",
+   "min": 40,
+   "max": 44,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 114,
+   "method": "Walking",
+   "min": 40,
+   "max": 44,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 110,
+   "method": "Walking",
+   "min": 40,
+   "max": 44,
+   "rate": 10.0,
+   "time": "Night"
+  },
+  {
+   "dex": 160,
+   "method": "Walking",
+   "min": 40,
+   "max": 44,
+   "rate": 5.0,
+   "time": "Any"
+  },
+  {
+   "dex": 170,
+   "method": "Fixed encounter",
+   "min": 70,
+   "max": 70,
+   "rate": 0.0,
+   "time": "Any"
+  }
+ ],
+ "Bellona City Gardens": [
+  {
+   "dex": 26,
+   "method": "Walking",
+   "min": 41,
+   "max": 45,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 32,
+   "method": "Walking",
+   "min": 41,
+   "max": 45,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 35,
+   "method": "Walking",
+   "min": 41,
+   "max": 45,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 29,
+   "method": "Walking",
+   "min": 41,
+   "max": 45,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 119,
+   "method": "Walking",
+   "min": 41,
+   "max": 45,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Route 8": [
+  {
+   "dex": 83,
+   "method": "Walking",
+   "min": 45,
+   "max": 50,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 43,
+   "method": "Walking",
+   "min": 45,
+   "max": 50,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 85,
+   "method": "Walking",
+   "min": 45,
+   "max": 50,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 87,
+   "method": "Walking",
+   "min": 45,
+   "max": 50,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 48,
+   "method": "Walking",
+   "min": 45,
+   "max": 50,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Porto Riva Harbour": [
+  {
+   "dex": 71,
+   "method": "Fishing",
+   "min": 46,
+   "max": 50,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 67,
+   "method": "Surfing",
+   "min": 46,
+   "max": 50,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 45,
+   "method": "Surfing",
+   "min": 46,
+   "max": 50,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 74,
+   "method": "Surfing",
+   "min": 46,
+   "max": 50,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 63,
+   "method": "Fishing",
+   "min": 46,
+   "max": 50,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Porto Riva Deep Waters": [
+  {
+   "dex": 69,
+   "method": "Diving",
+   "min": 48,
+   "max": 52,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 71,
+   "method": "Diving",
+   "min": 48,
+   "max": 52,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 63,
+   "method": "Diving",
+   "min": 48,
+   "max": 52,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 74,
+   "method": "Diving",
+   "min": 48,
+   "max": 52,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 155,
+   "method": "Diving",
+   "min": 48,
+   "max": 52,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Route 9": [
+  {
+   "dex": 50,
+   "method": "Walking",
+   "min": 51,
+   "max": 55,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 89,
+   "method": "Walking",
+   "min": 51,
+   "max": 55,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 106,
+   "method": "Walking",
+   "min": 51,
+   "max": 55,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 142,
+   "method": "Walking",
+   "min": 51,
+   "max": 55,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 157,
+   "method": "Walking",
+   "min": 51,
+   "max": 55,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Vulperia Cave": [
+  {
+   "dex": 53,
+   "method": "Walking",
+   "min": 52,
+   "max": 56,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 56,
+   "method": "Walking",
+   "min": 52,
+   "max": 56,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 48,
+   "method": "Walking",
+   "min": 52,
+   "max": 56,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 6,
+   "method": "Walking",
+   "min": 52,
+   "max": 56,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 5,
+   "method": "Walking",
+   "min": 52,
+   "max": 56,
+   "rate": 5.0,
+   "time": "Any"
+  },
+  {
+   "dex": 166,
+   "method": "Fixed encounter",
+   "min": 70,
+   "max": 70,
+   "rate": 0.0,
+   "time": "Any"
+  }
+ ],
+ "Route 10": [
+  {
+   "dex": 80,
+   "method": "Surfing",
+   "min": 58,
+   "max": 62,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 143,
+   "method": "Walking",
+   "min": 58,
+   "max": 62,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 78,
+   "method": "Surfing",
+   "min": 58,
+   "max": 62,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 126,
+   "method": "Walking",
+   "min": 58,
+   "max": 62,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 134,
+   "method": "Walking",
+   "min": 58,
+   "max": 62,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Route 10 Highlands": [
+  {
+   "dex": 124,
+   "method": "Walking",
+   "min": 59,
+   "max": 63,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 122,
+   "method": "Walking",
+   "min": 59,
+   "max": 63,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 132,
+   "method": "Walking",
+   "min": 59,
+   "max": 63,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 136,
+   "method": "Walking",
+   "min": 59,
+   "max": 63,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 138,
+   "method": "Walking",
+   "min": 59,
+   "max": 63,
+   "rate": 5.0,
+   "time": "Night"
+  }
+ ],
+ "Tornado City Outskirts": [
+  {
+   "dex": 15,
+   "method": "Walking",
+   "min": 60,
+   "max": 65,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 161,
+   "method": "Walking",
+   "min": 60,
+   "max": 65,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 103,
+   "method": "Walking",
+   "min": 60,
+   "max": 65,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 140,
+   "method": "Walking",
+   "min": 60,
+   "max": 65,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 115,
+   "method": "Walking",
+   "min": 60,
+   "max": 65,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Isola del Sole": [
+  {
+   "dex": 146,
+   "method": "Walking",
+   "min": 60,
+   "max": 65,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 9,
+   "method": "Walking",
+   "min": 60,
+   "max": 65,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 3,
+   "method": "Walking",
+   "min": 60,
+   "max": 65,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 2,
+   "method": "Surfing",
+   "min": 60,
+   "max": 65,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 128,
+   "method": "Walking",
+   "min": 60,
+   "max": 65,
+   "rate": 5.0,
+   "time": "Night"
+  },
+  {
+   "dex": 167,
+   "method": "Fixed encounter",
+   "min": 70,
+   "max": 70,
+   "rate": 0.0,
+   "time": "Any"
+  }
+ ],
+ "Stormy Heights": [
+  {
+   "dex": 12,
+   "method": "Walking",
+   "min": 60,
+   "max": 66,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 59,
+   "method": "Walking",
+   "min": 60,
+   "max": 66,
+   "rate": 30.0,
+   "time": "Night"
+  },
+  {
+   "dex": 150,
+   "method": "Walking",
+   "min": 60,
+   "max": 66,
+   "rate": 20.0,
+   "time": "Night"
+  },
+  {
+   "dex": 151,
+   "method": "Walking",
+   "min": 60,
+   "max": 66,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 152,
+   "method": "Walking",
+   "min": 60,
+   "max": 66,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Hidden Valley": [
+  {
+   "dex": 158,
+   "method": "Walking",
+   "min": 62,
+   "max": 68,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 153,
+   "method": "Walking",
+   "min": 62,
+   "max": 68,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 154,
+   "method": "Walking",
+   "min": 62,
+   "max": 68,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 164,
+   "method": "Walking",
+   "min": 62,
+   "max": 68,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 162,
+   "method": "Walking",
+   "min": 62,
+   "max": 68,
+   "rate": 5.0,
+   "time": "Night"
+  }
+ ],
+ "Deep Volcano": [
+  {
+   "dex": 163,
+   "method": "Walking",
+   "min": 62,
+   "max": 68,
+   "rate": 35.0,
+   "time": "Any"
+  },
+  {
+   "dex": 165,
+   "method": "Walking",
+   "min": 62,
+   "max": 68,
+   "rate": 30.0,
+   "time": "Any"
+  },
+  {
+   "dex": 156,
+   "method": "Walking",
+   "min": 62,
+   "max": 68,
+   "rate": 20.0,
+   "time": "Any"
+  },
+  {
+   "dex": 4,
+   "method": "Walking",
+   "min": 62,
+   "max": 68,
+   "rate": 10.0,
+   "time": "Any"
+  },
+  {
+   "dex": 53,
+   "method": "Walking",
+   "min": 62,
+   "max": 68,
+   "rate": 5.0,
+   "time": "Any"
+  }
+ ],
+ "Dream Rift": [
+  {
+   "dex": 169,
+   "method": "Fixed encounter",
+   "min": 70,
+   "max": 70,
+   "rate": 0.0,
+   "time": "Any"
+  }
+ ],
+ "Tornado City Laboratory": [
+  {
+   "dex": 120,
+   "method": "Fixed encounter",
+   "min": 64,
+   "max": 64,
+   "rate": 0.0,
+   "time": "Any"
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 [gd_scene format=3]
 
-[ext_resource type="Script" path="res://world/maps/interiors/placeholder_room.gd" id="room"]
+[ext_resource type="Script" path="res://world/maps/interiors/care_centre.gd" id="room"]
 [ext_resource type="PackedScene" path="res://world/objects/doors/map_transition.tscn" id="door"]
 
 [node name="HealingCenter" type="Node2D"]

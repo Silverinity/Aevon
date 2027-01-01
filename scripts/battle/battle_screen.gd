@@ -1,23 +1,36 @@
 extends CanvasLayer
 ## The wild battle screen: scene, health boxes, command menu and message line.
 
-const Species := preload("res://scripts/battle/aevon_species.gd")
+const Database := preload("res://scripts/data/database.gd")
+const Aevon := preload("res://scripts/data/aevon.gd")
+const Party := preload("res://scripts/data/party.gd")
+const Items := preload("res://scripts/data/items.gd")
+const BattleEngine := preload("res://scripts/battle/battle_engine.gd")
+const ChoiceList := preload("res://scripts/ui/choice_list.gd")
 const Background := preload("res://scripts/battle/battle_background.gd")
 const NameBox := preload("res://scripts/battle/battle_name_box.gd")
 const MenuButtonScript := preload("res://scripts/battle/battle_menu_button.gd")
 
-const LEVEL := 5
-const MAX_HP := 22
 const ENEMY_FEET := Vector2(430, 196)
 const OWN_FEET := Vector2(188, 300)
 const ENEMY_SCALE := 1.5
 const OWN_SCALE := 2.0
 const MENU_X := 512.0
+const MOVE_MENU_X := 470.0
+const TYPE_COLOURS := {
+	"Neutral": Color("#e8e8e8"), "Fire": Color("#ff8a30"), "Water": Color("#4aa8f0"), "Grass": Color("#8ed048"),
+	"Thunder": Color("#ffd838"), "Frost": Color("#a0e4f4"), "Wind": Color("#b4c0f4"), "Earth": Color("#d0a860"),
+	"Venom": Color("#b064d0"), "Bug": Color("#b0c830"), "Brawl": Color("#d8503c"), "Psychic": Color("#f46ca4"),
+	"Spirit": Color("#8870c0"), "Dragon": Color("#7058e8"), "Stone": Color("#b8a480"),
+}
 
-var wild_id: String = "nereli"
-## Empty when the player has not chosen a starter yet.
-var partner_id: String = ""
+## Emitted when the screen closes: "win", "lose", "ran" or "caught".
+signal finished(result: String)
 
+## The wild Aevon, made with Aevon.create().
+var wild: Dictionary = {}
+
+var _engine := BattleEngine.new()
 var _root := Control.new()
 var _stage := Node2D.new()
 var _enemy_side := Node2D.new()
@@ -29,10 +42,10 @@ var _own_box: NameBox
 var _message := Label.new()
 var _menu: Array[Button] = []
 var _font := FontVariation.new()
+var _result := "ran"
 
-var _enemy_hp := MAX_HP
-var _own_hp := MAX_HP
 var _skip := false
+var _choosing := false
 var _clock := 0.0
 
 
@@ -51,14 +64,12 @@ func _ready() -> void:
 	_root.add_child(_stage)
 	_stage.add_child(_enemy_side)
 	_stage.add_child(_own_side)
-	_enemy_sprite = _add_aevon(_enemy_side, wild_id, "front", ENEMY_FEET, ENEMY_SCALE, 50.0)
-	if not partner_id.is_empty():
-		_own_sprite = _add_aevon(_own_side, partner_id, "back", OWN_FEET, OWN_SCALE, 80.0)
+	_enemy_sprite = _add_aevon(_enemy_side, "front", ENEMY_FEET, ENEMY_SCALE, 50.0)
+	_own_sprite = _add_aevon(_own_side, "back", OWN_FEET, OWN_SCALE, 80.0)
 
 	_add_bottom_shade()
-	_enemy_box = _add_name_box(wild_id, Vector2(468, 42), Vector2(160, 42), false)
-	if not partner_id.is_empty():
-		_own_box = _add_name_box(partner_id, Vector2(24, 232), Vector2(164, 43), true)
+	_enemy_box = _add_name_box(Vector2(468, 42), Vector2(160, 42), false)
+	_own_box = _add_name_box(Vector2(24, 232), Vector2(164, 45), true)
 
 	_message.position = Vector2(96, 326)
 	_message.size = Vector2(408, 28)
@@ -82,7 +93,7 @@ func _process(delta: float) -> void:
 
 # --- Building the screen -----------------------------------------------------
 
-func _add_aevon(side: Node2D, id: String, view: String, feet: Vector2, factor: float, shadow_width: float) -> Sprite2D:
+func _add_aevon(side: Node2D, view: String, feet: Vector2, factor: float, shadow_width: float) -> Sprite2D:
 	var shadow := Polygon2D.new()
 	var points := PackedVector2Array()
 	for i in 32:
@@ -94,21 +105,17 @@ func _add_aevon(side: Node2D, id: String, view: String, feet: Vector2, factor: f
 	side.add_child(shadow)
 
 	var sprite := Sprite2D.new()
-	sprite.texture = Species.sprite(id, view)
 	sprite.texture_filter = CanvasItem.TEXTURE_FILTER_NEAREST
 	sprite.scale = Vector2(factor, factor)
 	# The sprites stand at row 94 of their 96 pixel canvas.
 	sprite.position = feet - Vector2(0, 46) * factor
+	sprite.set_meta("home", sprite.position)
 	side.add_child(sprite)
 	return sprite
 
 
-func _add_name_box(id: String, at: Vector2, box_size: Vector2, own: bool) -> NameBox:
+func _add_name_box(at: Vector2, box_size: Vector2, own: bool) -> NameBox:
 	var box := NameBox.new()
-	box.title = Species.display_name(id)
-	box.level = LEVEL
-	box.max_hp = MAX_HP
-	box.shown_hp = MAX_HP
 	box.own = own
 	box.font = _font
 	box.position = at
@@ -134,23 +141,26 @@ func _add_bottom_shade() -> void:
 
 # --- Menus -------------------------------------------------------------------
 
-func _show_menu(entries: Array) -> void:
+## entries: [text, icon, action, enabled]
+func _show_menu(entries: Array, x: float = MENU_X) -> void:
 	_clear_menu()
 	var y := 354.0 - entries.size() * 29.0
 	for i in entries.size():
-		var entry: Array = entries[i] # text, icon, action, enabled
+		var entry: Array = entries[i]
 		var button := MenuButtonScript.new()
 		button.text = entry[0]
 		button.icon_name = entry[1]
 		button.disabled = not entry[3]
 		button.add_theme_font_override("font", _font)
+		button.custom_minimum_size = Vector2(640.0 - x, 27)
+		button.size = button.custom_minimum_size
 		button.position = Vector2(660, y + i * 29.0)
 		button.pressed.connect(entry[2])
 		_root.add_child(button)
 		_menu.append(button)
 		var slide := button.create_tween()
 		slide.tween_interval(i * 0.05)
-		slide.tween_property(button, "position:x", MENU_X, 0.22).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
+		slide.tween_property(button, "position:x", x, 0.22).set_trans(Tween.TRANS_CUBIC).set_ease(Tween.EASE_OUT)
 	for button in _menu:
 		if not button.disabled:
 			button.grab_focus()
@@ -165,29 +175,98 @@ func _clear_menu() -> void:
 
 
 func _show_commands() -> void:
-	var has_partner := not partner_id.is_empty()
-	_message.text = "What will %s do?" % Species.display_name(partner_id) if has_partner else "You have no Aevon yet! Get away!"
+	if Party.first_healthy() < 0:
+		_message.text = "You have no Aevon that can fight! Get away!"
+		_message.visible_ratio = 1.0
+		_show_menu([["RUN", "run", _run_without_party, true]])
+		return
+	if not _engine.forced_move().is_empty():
+		_take_turn({"kind": "move", "name": _engine.forced_move()})
+		return
+	_message.text = "What will %s do?" % Aevon.display_name(_engine.active(BattleEngine.PLAYER))
 	_message.visible_ratio = 1.0
 	_show_menu([
-		["FIGHT", "fight", _show_moves, has_partner],
-		["BAG", "bag", _explain.bind("Your bag is empty."), true],
-		["AEVON", "aevon", _explain.bind("You have no other Aevon yet."), true],
-		["RUN", "run", _run_away, true],
+		["FIGHT", "fight", _show_moves, true],
+		["BAG", "bag", _open_bag, true],
+		["AEVON", "aevon", _open_party, _engine.can_switch()],
+		["RUN", "run", _take_turn.bind({"kind": "run"}), _engine.can_run()],
 	])
 
 
 func _show_moves() -> void:
 	var entries: Array = []
-	for move in Species.moves(partner_id):
-		entries.append([str(move["name"]).to_upper(), "move", _take_turn.bind(move), true])
+	var any_pp := false
+	for move in _engine.active(BattleEngine.PLAYER)["moves"]:
+		var pp := int(move["pp"])
+		any_pp = any_pp or pp > 0
+		var text := "%s  %d/%d" % [str(move["name"]).to_upper(), pp, int(move["max_pp"])]
+		entries.append([text, "move", _take_turn.bind({"kind": "move", "name": move["name"]}), pp > 0])
+	if not any_pp:
+		_take_turn({"kind": "move", "name": BattleEngine.STRUGGLE})
+		return
 	entries.append(["BACK", "back", _show_commands, true])
-	_show_menu(entries)
+	_show_menu(entries, MOVE_MENU_X)
 
 
-func _explain(text: String) -> void:
+func _choose(title: String, options: Array, disabled: Array = []) -> int:
+	var list := ChoiceList.new()
+	add_child(list)
+	_choosing = true
+	var picked: int = await list.choose(title, options, disabled)
+	_choosing = false
+	return picked
+
+
+func _open_bag() -> void:
 	_clear_menu()
-	await _say(text)
-	_show_commands()
+	var names: Array = []
+	var texts: Array = []
+	for item_name in Party.bag():
+		if Items.usable(item_name, true):
+			names.append(item_name)
+			texts.append("%s  x%d" % [item_name, int(Party.bag()[item_name])])
+	var picked: int = await _choose("Bag" if not names.is_empty() else "Bag (nothing to use)", texts)
+	if picked < 0:
+		_show_commands()
+		return
+	var chosen: String = names[picked]
+	var action := {"kind": "item", "name": chosen}
+	if str(Database.item(chosen)["use"]) != "core":
+		var target: int = await _pick_member("Use %s on which Aevon?" % chosen, false)
+		if target < 0:
+			_show_commands()
+			return
+		action["index"] = target
+		if Items.needs_move(chosen):
+			var moves: Array = []
+			for move in Party.members()[target]["moves"]:
+				moves.append("%s  %d/%d" % [move["name"], int(move["pp"]), int(move["max_pp"])])
+			var slot: int = await _choose("Which move?", moves)
+			if slot < 0:
+				_show_commands()
+				return
+			action["move"] = slot
+	_take_turn(action)
+
+
+## Returns a party index or -1. When switching, fainted and active ones are greyed out.
+func _pick_member(title: String, switching: bool) -> int:
+	var texts: Array = []
+	var disabled: Array = []
+	var list := Party.members()
+	for i in list.size():
+		texts.append(Party.describe(list[i]))
+		disabled.append(switching and (int(list[i]["hp"]) <= 0 or i == _engine.active_index()))
+	return await _choose(title, texts, disabled)
+
+
+func _open_party() -> void:
+	_clear_menu()
+	var picked: int = await _pick_member("Switch to which Aevon?", true)
+	if picked < 0:
+		_show_commands()
+		return
+	_take_turn({"kind": "switch", "index": picked})
 
 
 # --- Flow --------------------------------------------------------------------
@@ -197,8 +276,7 @@ func _run_intro() -> void:
 	_enemy_side.position.x = -520
 	_own_side.position.x = 520
 	_enemy_box.position.x = 660
-	if _own_box != null:
-		_own_box.position.x = -200
+	_own_box.position.x = -200
 
 	var flash := ColorRect.new()
 	flash.color = Color.BLACK
@@ -212,54 +290,178 @@ func _run_intro() -> void:
 	await blink.finished
 	flash.queue_free()
 
-	_slide(_enemy_side, 0.0, 0.7)
-	await _slide(_own_side, 0.0, 0.7).finished
-	_slide(_enemy_box, 468.0, 0.3)
-	await _say("A wild %s appeared!" % Species.display_name(wild_id))
-	if _own_box != null:
-		_slide(_own_box, 24.0, 0.3)
-		await _say("Go, %s!" % Species.display_name(partner_id))
+	if Party.first_healthy() < 0:
+		_show_aevon(BattleEngine.FOE, {"dex": wild["dex"], "name": Aevon.display_name(wild), "level": wild["level"],
+			"hp": wild["hp"], "max": Aevon.max_hp(wild), "status": ""})
+		await _slide(_enemy_side, 0.0, 0.7).finished
+		_slide(_enemy_box, 468.0, 0.3)
+		await _say("A wild %s appeared!" % Aevon.display_name(wild))
+	else:
+		await _play(_engine.start(Party.members(), [wild]))
 	_show_commands()
 
 
-func _take_turn(move: Dictionary) -> void:
+func _take_turn(action: Dictionary) -> void:
 	_clear_menu()
-	await _attack(true, move)
-	if _enemy_hp <= 0:
-		await _faint(_enemy_sprite, "The wild %s fainted!" % Species.display_name(wild_id))
-		await _leave()
+	await _play(_engine.run_turn(action))
+	while _engine.need_switch and not _engine.over:
+		var picked: int = await _pick_member("Send out which Aevon?", true)
+		if picked >= 0:
+			await _play(_engine.send_out(picked))
+	if not _engine.over:
+		_show_commands()
 		return
-	await _attack(false, Species.moves(wild_id).pick_random())
-	if _own_hp <= 0:
-		await _faint(_own_sprite, "%s fainted!" % Species.display_name(partner_id))
-		await _say("You hurried away to safety!")
-		await _leave()
-		return
-	_show_commands()
+	_result = _engine.result
+	await _after_battle()
+	await _leave()
 
 
-func _attack(by_player: bool, move: Dictionary) -> void:
-	var user := _own_sprite if by_player else _enemy_sprite
-	var target := _enemy_sprite if by_player else _own_sprite
-	var target_id := wild_id if by_player else partner_id
-	var target_box := _enemy_box if by_player else _own_box
-	var user_name := Species.display_name(partner_id) if by_player else "The wild " + Species.display_name(wild_id)
-	await _say("%s used %s!" % [user_name, move["name"]], 0.25)
+## Moves that did not fit, then evolutions.
+func _after_battle() -> void:
+	var list := Party.members()
+	for entry in _engine.pending_moves:
+		await _offer_move(list[entry[0]], str(entry[1]))
+	if _result == "lose":
+		await _say("You have no Aevon left that can fight!")
+		await _say("You hurried back to the care centre.")
+		return
+	for index in _engine.leveled:
+		var aevon: Dictionary = list[index]
+		var target := Aevon.evolution_target(aevon)
+		if target == 0 or int(aevon["hp"]) <= 0:
+			continue
+		var old_name := Aevon.display_name(aevon)
+		await _say("What? %s is evolving!" % old_name)
+		var new_level: int = aevon["level"]
+		Aevon.evolve(aevon, target)
+		Party.register(target, true)
+		if index == _engine.active_index():
+			_own_sprite.texture = Database.sprite(target, "back")
+			_own_box.title = Aevon.display_name(aevon)
+			_own_box.queue_redraw()
+		await _say("%s evolved into %s!" % [old_name, Aevon.display_name(aevon)])
+		for learn in Aevon.species(aevon)["learnset"]:
+			if int(learn[0]) == new_level and not Aevon.knows(aevon, str(learn[1])):
+				await _offer_move(aevon, str(learn[1]))
+
+
+func _offer_move(aevon: Dictionary, move_name: String) -> void:
+	if Aevon.knows(aevon, move_name):
+		return
+	var who := Aevon.display_name(aevon)
+	if aevon["moves"].size() < Aevon.MAX_MOVES:
+		aevon["moves"].append(Aevon.new_move(move_name))
+		await _say("%s learned %s!" % [who, move_name])
+		return
+	var options: Array = []
+	for move in aevon["moves"]:
+		options.append("Forget %s" % move["name"])
+	var data := Database.move(move_name)
+	var title := "%s wants to learn %s (%s, %s, power %d, accuracy %d). Back keeps the old moves." % [
+		who, move_name, data["type"], data["category"], int(data["power"]), int(data["accuracy"])]
+	var slot: int = await _choose(title, options)
+	if slot >= 0:
+		aevon["moves"][slot] = Aevon.new_move(move_name)
+		await _say("%s learned %s!" % [who, move_name])
+
+
+func _run_without_party() -> void:
+	_clear_menu()
+	await _say("Got away safely!", 0.3)
+	await _leave()
+
+
+# --- Playing the engine's events ---------------------------------------------
+
+func _sprite_of(side: int) -> Sprite2D:
+	return _own_sprite if side == BattleEngine.PLAYER else _enemy_sprite
+
+
+func _box_of(side: int) -> NameBox:
+	return _own_box if side == BattleEngine.PLAYER else _enemy_box
+
+
+func _play(events: Array[Dictionary]) -> void:
+	for event in events:
+		match str(event["t"]):
+			"msg":
+				await _say(event["text"])
+			"switch":
+				await _enter(int(event["side"]), event["snapshot"])
+			"move":
+				await _attack(int(event["side"]), str(event["type"]), bool(event["contact"]), bool(event["self"]))
+			"hp":
+				await _set_hp(int(event["side"]), int(event["hp"]))
+			"status":
+				_box_of(int(event["side"])).status = str(event["status"])
+			"faint":
+				await _faint(_sprite_of(int(event["side"])))
+			"level":
+				_own_box.level = int(event["level"])
+				_own_box.max_hp = int(event["max"])
+				_own_box.shown_hp = float(event["hp"])
+				_own_box.exp_ratio = 0.0
+			"exp":
+				var fill := create_tween()
+				fill.tween_property(_own_box, "exp_ratio", float(event["exp"]), 0.5)
+				await fill.finished
+			"catch":
+				await _catch_animation(int(event["shakes"]), bool(event["success"]))
+
+
+func _show_aevon(side: int, snapshot: Dictionary) -> void:
+	var sprite := _sprite_of(side)
+	sprite.texture = Database.sprite(int(snapshot["dex"]), "back" if side == BattleEngine.PLAYER else "front")
+	sprite.position = sprite.get_meta("home")
+	sprite.modulate = Color.WHITE
+	sprite.visible = true
+	var box := _box_of(side)
+	box.title = str(snapshot["name"])
+	box.level = int(snapshot["level"])
+	box.max_hp = int(snapshot["max"])
+	box.shown_hp = float(snapshot["hp"])
+	box.status = str(snapshot["status"])
+	box.exp_ratio = float(snapshot.get("exp", 0.0))
+
+
+func _enter(side: int, snapshot: Dictionary) -> void:
+	_show_aevon(side, snapshot)
+	var node := _own_side if side == BattleEngine.PLAYER else _enemy_side
+	node.position.x = 520.0 if side == BattleEngine.PLAYER else -520.0
+	await _slide(node, 0.0, 0.55).finished
+	_slide(_box_of(side), 24.0 if side == BattleEngine.PLAYER else 468.0, 0.3)
+
+
+func _set_hp(side: int, hp: int) -> void:
+	var box := _box_of(side)
+	var drain := create_tween()
+	drain.tween_property(box, "shown_hp", float(hp), 0.5)
+	await drain.finished
+
+
+func _attack(side: int, type: String, contact: bool, on_self: bool) -> void:
+	var user := _sprite_of(side)
+	var target := _sprite_of(1 - side)
+	var colour: Color = TYPE_COLOURS.get(type, Color.WHITE)
+	if on_self:
+		_burst(user.position, colour)
+		await get_tree().create_timer(0.35).timeout
+		return
+	var home: Vector2 = user.get_meta("home")
 
 	# Lunge towards the target.
-	var home := user.position
 	var lunge := create_tween()
 	lunge.tween_property(user, "position", home + (target.position - home).normalized() * 34.0, 0.13)
 	lunge.tween_property(user, "position", home, 0.18)
 
-	if move["type"] != "normal":
-		await _projectiles(user.position, target.position, Species.TYPE_COLOURS[move["type"]])
-	else:
+	if contact:
 		await lunge.finished
-	_burst(target.position, Species.TYPE_COLOURS[move["type"]])
+	else:
+		await _projectiles(user.position, target.position, colour)
+	_burst(target.position, colour)
 
 	# Shake and blink the one that was hit.
-	var rest := target.position
+	var rest: Vector2 = target.get_meta("home")
 	var hit := create_tween()
 	for i in 4:
 		hit.tween_property(target, "position", rest + Vector2(7 if i % 2 == 0 else -7, 0), 0.04)
@@ -267,23 +469,36 @@ func _attack(by_player: bool, move: Dictionary) -> void:
 	hit.tween_property(target, "position", rest, 0.04)
 	await hit.finished
 
-	var multiplier := Species.effectiveness(str(move["type"]), target_id)
-	var damage := maxi(1, roundi(float(move["power"]) * multiplier) + randi_range(-1, 1))
-	var hp := 0
-	if by_player:
-		_enemy_hp = maxi(0, _enemy_hp - damage)
-		hp = _enemy_hp
-	else:
-		_own_hp = maxi(0, _own_hp - damage)
-		hp = _own_hp
-	var drain := create_tween()
-	drain.tween_property(target_box, "shown_hp", float(hp), 0.6)
-	await drain.finished
 
-	if multiplier > 1.0:
-		await _say("It was super effective!")
-	elif multiplier < 1.0:
-		await _say("It's not very effective...")
+## The Core flies over, the Aevon vanishes into it and it shakes.
+func _catch_animation(shakes: int, success: bool) -> void:
+	var core := _dot(Color("#e04848"), 9.0)
+	var cap := _dot(Color.WHITE, 4.0)
+	_stage.remove_child(cap)
+	core.add_child(cap)
+	core.position = OWN_FEET
+	var home: Vector2 = _enemy_sprite.get_meta("home")
+	var flight := create_tween()
+	flight.tween_property(core, "position", home + Vector2(0, -50), 0.25).set_ease(Tween.EASE_OUT)
+	flight.tween_property(core, "position", home, 0.2).set_ease(Tween.EASE_IN)
+	await flight.finished
+	_enemy_sprite.visible = false
+	_burst(home, Color("#ff8080"))
+	var drop := create_tween()
+	drop.tween_property(core, "position", ENEMY_FEET + Vector2(0, -8), 0.3).set_trans(Tween.TRANS_BOUNCE)
+	await drop.finished
+	for i in shakes:
+		await get_tree().create_timer(0.35).timeout
+		var shake := create_tween()
+		shake.tween_property(core, "rotation", 0.5, 0.08)
+		shake.tween_property(core, "rotation", -0.5, 0.16)
+		shake.tween_property(core, "rotation", 0.0, 0.08)
+		await shake.finished
+	await get_tree().create_timer(0.35).timeout
+	if not success:
+		_burst(core.position, Color.WHITE)
+		core.queue_free()
+		_enemy_sprite.visible = true
 
 
 func _projectiles(from: Vector2, to: Vector2, colour: Color) -> void:
@@ -324,20 +539,11 @@ func _dot(colour: Color, radius: float) -> Polygon2D:
 	return dot
 
 
-func _faint(sprite: Sprite2D, text: String) -> void:
+func _faint(sprite: Sprite2D) -> void:
 	var fall := create_tween()
 	fall.tween_property(sprite, "position:y", sprite.position.y + 60.0, 0.45).set_ease(Tween.EASE_IN)
 	fall.parallel().tween_property(sprite, "modulate:a", 0.0, 0.45)
 	await fall.finished
-	await _say(text)
-
-
-func _run_away() -> void:
-	_clear_menu()
-	if _own_sprite != null:
-		_slide(_own_side, -520.0, 0.5)
-	await _say("Got away safely!", 0.3)
-	await _leave()
 
 
 func _leave() -> void:
@@ -348,6 +554,7 @@ func _leave() -> void:
 	var tween := create_tween()
 	tween.tween_property(fade, "color:a", 1.0, 0.25)
 	await tween.finished
+	finished.emit(_result)
 	queue_free()
 
 
@@ -378,6 +585,9 @@ func _say(text: String, hold: float = 0.9) -> void:
 
 
 func _input(event: InputEvent) -> void:
+	# An open list handles its own input, including mouse clicks.
+	if _choosing:
+		return
 	var clicked: bool = event is InputEventMouseButton and event.pressed
 	if _menu.is_empty():
 		if clicked or event.is_action_pressed("interact"):
@@ -392,6 +602,9 @@ func _input(event: InputEvent) -> void:
 
 
 func _exit_tree() -> void:
+	# After a loss the move to the care centre hands control back.
+	if _result == "lose":
+		return
 	var player := get_tree().get_first_node_in_group("player")
 	if player != null:
 		player.call("halt")

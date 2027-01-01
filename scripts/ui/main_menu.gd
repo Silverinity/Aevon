@@ -4,6 +4,7 @@ extends CanvasLayer
 const BACKGROUND := preload("res://assets/maps/regions/toria/towns/cavallo_town/base.png")
 
 const CharacterCreator := preload("res://scripts/ui/character_creator.gd")
+const PauseMenu := preload("res://scripts/ui/pause_menu.gd")
 
 @export var color_swap_path: NodePath
 
@@ -66,6 +67,8 @@ func _make_button(text: String, parent: Control) -> Button:
 
 
 func _on_play() -> void:
+	SaveManager.load_progress()
+	get_parent().add_child(PauseMenu.new())
 	_set_player_active(true)
 	queue_free()
 

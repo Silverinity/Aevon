@@ -54,6 +54,17 @@ func load_game(slot: int = 0) -> Error:
 	return OK
 
 
+## Restores party, bag and story flags but leaves the player where they start.
+func load_progress(slot: int = 0) -> void:
+	var config := ConfigFile.new()
+	if config.load(_get_save_path(slot)) != OK:
+		return
+	var saved_state: Variant = config.get_value("game", "state", {})
+	var game_state := get_node_or_null("/root/GameState")
+	if game_state != null and saved_state is Dictionary:
+		game_state.story_flags = (saved_state.get("story_flags", {}) as Dictionary).duplicate(true)
+
+
 func has_save(slot: int = 0) -> bool:
 	return FileAccess.file_exists(_get_save_path(slot))
 

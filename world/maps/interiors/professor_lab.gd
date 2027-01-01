@@ -3,12 +3,14 @@ extends "res://world/maps/interiors/placeholder_room.gd"
 
 const Interactable := preload("res://world/objects/interaction/interactable.gd")
 const DialogueBox := preload("res://scripts/ui/dialogue_box.gd")
+const Party := preload("res://scripts/data/party.gd")
+const Aevon := preload("res://scripts/data/aevon.gd")
 
 const FLAG := "starter_aevon"
 const STARTERS: Array[Dictionary] = [
-	{"name": "Sprigkit", "type": "grass", "sprite": preload("res://assets/sprites/aevons/sprigkit_front.png")},
-	{"name": "Embercub", "type": "fire", "sprite": preload("res://assets/sprites/aevons/embercub_front.png")},
-	{"name": "Nereli", "type": "water", "sprite": preload("res://assets/sprites/aevons/nereli_front.png")},
+	{"name": "Sprigkit", "type": "Grass", "sprite": preload("res://assets/sprites/aevons/sprigkit_front.png")},
+	{"name": "Embercub", "type": "Fire", "sprite": preload("res://assets/sprites/aevons/embercub_front.png")},
+	{"name": "Nereli", "type": "Water", "sprite": preload("res://assets/sprites/aevons/nereli_front.png")},
 ]
 const PROFESSOR := preload("res://assets/sprites/npcs/professor_placeholder.png")
 const TABLE := preload("res://assets/sprites/npcs/lab_table.png")
@@ -60,13 +62,27 @@ func _talk_to_professor() -> void:
 	if chosen.is_empty():
 		_met_professor = true
 		await box.say([
-			"Professor: Ah, there you are! Welcome to my lab.",
-			"Professor: Before you set off, you'll need a partner.",
-			"Professor: There are three Aevons on the table. Go and choose one.",
+			"Professor Olmo: Three young Aevons, one Tamer. Choose with your heart.",
 		])
 	else:
-		await box.say(["Professor: You and %s make a fine team. Take good care of it!" % chosen])
+		await box.say(["Professor Olmo: The Codex is empty. Fill it for me."])
+		await _give_cores(box)
 	box.close()
+
+
+## Assistant Pippa's gift, once.
+func _give_cores(box: DialogueBox) -> void:
+	if GameState.get_story_flag("got_first_cores"):
+		return
+	GameState.set_story_flag("got_first_cores")
+	Party.add_item("Aevon Core", 5)
+	Party.add_item("Vitality Potion", 3)
+	await box.say([
+		"Pippa: The Professor forgets everything, so I carry the Cores.",
+		"You received 5 Aevon Cores and 3 Vitality Potions!",
+		"Pippa: Weaken a wild Aevon before you try Binding.",
+	])
+	SaveManager.save_game()
 
 
 func _inspect_table(index: int) -> void:
@@ -76,13 +92,15 @@ func _inspect_table(index: int) -> void:
 	if starter["name"] == chosen:
 		await box.say(["The table is empty."])
 	elif not chosen.is_empty():
-		await box.say(["Professor: You already have your partner."])
+		await box.say(["Professor Olmo: You already have your partner."])
 	elif not _met_professor:
-		await box.say(["Professor: Hold on! Come and talk to me first."])
+		await box.say(["Professor Olmo: Hold on! Come and talk to me first."])
 	else:
 		var question := "Do you want %s, the %s Aevon?" % [starter["name"], starter["type"]]
 		if await box.ask(question, starter["sprite"]):
 			GameState.set_story_flag(FLAG, starter["name"])
 			_starter_sprites[index].visible = false
+			Party.members() # creates the starter from the Aevodex
 			await box.say(["You received %s!" % starter["name"]])
+			await _give_cores(box)
 	box.close()

@@ -2,12 +2,18 @@ extends "res://world/systems/map_controller.gd"
 ## A route where stepping through tall grass can start a wild encounter.
 
 const BattleScreen := preload("res://scripts/battle/battle_screen.gd")
+const Database := preload("res://scripts/data/database.gd")
+const Aevon := preload("res://scripts/data/aevon.gd")
+const Party := preload("res://scripts/data/party.gd")
+
+const CARE_CENTRE := "res://world/maps/interiors/healing_center.tscn"
 
 ## Chance of an encounter for each step taken in tall grass.
 @export_range(0.0, 1.0, 0.01) var encounter_chance: float = 0.12
 ## Steps after a battle during which nothing can appear.
 @export var calm_steps: int = 3
-@export var wild_aevons: Array[String] = ["nereli", "embercub", "sprigkit"]
+## Row name on the Aevodex "Encounters" tab.
+@export var location: String = "Route 1"
 
 var _calm_left: int = 0
 var _battle: CanvasLayer
@@ -37,9 +43,38 @@ func _on_player_movement_changed(is_moving: bool) -> void:
 		_start_battle()
 
 
+## Picks from the walking encounters of this location, weighted by their rate.
+func _roll_wild() -> Dictionary:
+	var hour: int = Time.get_time_dict_from_system()["hour"]
+	var period := "Night" if hour >= 20 or hour < 6 else "Day"
+	var rows: Array = []
+	var total := 0.0
+	for row in Database.encounters(location):
+		if row["method"] == "Walking" and (row["time"] == "Any" or row["time"] == period):
+			rows.append(row)
+			total += float(row["rate"])
+	var roll := randf() * total
+	for row in rows:
+		roll -= float(row["rate"])
+		if roll <= 0.0:
+			return Aevon.create(int(row["dex"]), randi_range(int(row["min"]), int(row["max"])))
+	return {}
+
+
 func _start_battle() -> void:
+	var wild := _roll_wild()
+	if wild.is_empty():
+		return
 	_calm_left = calm_steps
 	_battle = BattleScreen.new()
-	_battle.wild_id = wild_aevons.pick_random()
-	_battle.partner_id = str(GameState.get_story_flag("starter_aevon", "")).to_lower()
+	_battle.wild = wild
+	_battle.finished.connect(_on_battle_finished)
 	add_child(_battle)
+
+
+func _on_battle_finished(result: String) -> void:
+	if result == "lose":
+		Party.heal_all()
+		SceneManager.transition_to_map(load(CARE_CENTRE) as PackedScene, &"default")
+	# Deferred, so a lost battle is saved after the move to the care centre starts.
+	SaveManager.save_game.call_deferred()

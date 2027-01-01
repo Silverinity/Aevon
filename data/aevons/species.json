@@ -1,0 +1,15682 @@
+{
+ "1": {
+  "name": "Nereli",
+  "types": [
+   "Water"
+  ],
+  "base": [
+   50,
+   55,
+   55,
+   50,
+   50,
+   50
+  ],
+  "abilities": [
+   "Tidal Heart"
+  ],
+  "hidden": "Water Drinker",
+  "catch_rate": 45,
+  "base_exp": 64,
+  "growth": "Medium Slow",
+  "weight": 7.0,
+  "male": 87.5,
+  "stage": "First",
+  "evolves_to": [
+   2
+  ],
+  "evo_method": "Level",
+  "evo_level": 16,
+  "evo_item": "",
+  "classification": "Droplet Serpent",
+  "description": "Plays in harbour shallows and juggles smooth pebbles.",
+  "sprite": "nereli",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Abyssal Plunge"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "2": {
+  "name": "Nerelune",
+  "types": [
+   "Water"
+  ],
+  "base": [
+   65,
+   65,
+   70,
+   70,
+   70,
+   65
+  ],
+  "abilities": [
+   "Tidal Heart"
+  ],
+  "hidden": "Water Drinker",
+  "catch_rate": 45,
+  "base_exp": 142,
+  "growth": "Medium Slow",
+  "weight": 22.0,
+  "male": 87.5,
+  "stage": "Second",
+  "evolves_to": [
+   3
+  ],
+  "evo_method": "Level",
+  "evo_level": 36,
+  "evo_item": "",
+  "classification": "Tide Serpent",
+  "description": "Swims by moonlight and reads currents with its voice.",
+  "sprite": "nerelune",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Abyssal Plunge"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "3": {
+  "name": "Nerevia",
+  "types": [
+   "Water",
+   "Wind"
+  ],
+  "base": [
+   85,
+   85,
+   90,
+   90,
+   90,
+   90
+  ],
+  "abilities": [
+   "Tidal Heart"
+  ],
+  "hidden": "Water Drinker",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Slow",
+  "weight": 64.0,
+  "male": 87.5,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Sea Wind Serpent",
+  "description": "Rides sea breezes and guides lost boats home.",
+  "sprite": "nerevia",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    16,
+    "Feather Volley"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Jet Stream"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    44,
+    "Tempest Shear"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Hurricane Heart"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "4": {
+  "name": "Embercub",
+  "types": [
+   "Fire"
+  ],
+  "base": [
+   50,
+   70,
+   50,
+   30,
+   45,
+   65
+  ],
+  "abilities": [
+   "Ember Heart"
+  ],
+  "hidden": "Fighting Spirit",
+  "catch_rate": 45,
+  "base_exp": 64,
+  "growth": "Medium Slow",
+  "weight": 8.0,
+  "male": 87.5,
+  "stage": "First",
+  "evolves_to": [
+   5
+  ],
+  "evo_method": "Level",
+  "evo_level": 16,
+  "evo_item": "",
+  "classification": "Ember Cub",
+  "description": "Its warm paws leave faint scorch marks.",
+  "sprite": "embercub",
+  "learnset": [
+   [
+    1,
+    "Cinder Nip"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Flame Paw"
+   ],
+   [
+    18,
+    "Heat Gust"
+   ],
+   [
+    24,
+    "Blazing Ram"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Magma Slam"
+   ],
+   [
+    41,
+    "Lava Burst"
+   ],
+   [
+    48,
+    "Inferno Dive"
+   ],
+   [
+    52,
+    "Solar Eruption"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "5": {
+  "name": "Pyroclaw",
+  "types": [
+   "Fire"
+  ],
+  "base": [
+   65,
+   95,
+   65,
+   40,
+   55,
+   85
+  ],
+  "abilities": [
+   "Ember Heart"
+  ],
+  "hidden": "Fighting Spirit",
+  "catch_rate": 45,
+  "base_exp": 142,
+  "growth": "Medium Slow",
+  "weight": 30.0,
+  "male": 87.5,
+  "stage": "Second",
+  "evolves_to": [
+   6
+  ],
+  "evo_method": "Level",
+  "evo_level": 36,
+  "evo_item": "",
+  "classification": "Flame Claw",
+  "description": "Sharpens glowing claws on volcanic rock.",
+  "sprite": "pyroclaw",
+  "learnset": [
+   [
+    1,
+    "Cinder Nip"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Flame Paw"
+   ],
+   [
+    18,
+    "Heat Gust"
+   ],
+   [
+    24,
+    "Blazing Ram"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Magma Slam"
+   ],
+   [
+    41,
+    "Lava Burst"
+   ],
+   [
+    48,
+    "Inferno Dive"
+   ],
+   [
+    52,
+    "Solar Eruption"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "6": {
+  "name": "Infernix",
+  "types": [
+   "Fire",
+   "Brawl"
+  ],
+  "base": [
+   90,
+   120,
+   85,
+   55,
+   75,
+   105
+  ],
+  "abilities": [
+   "Ember Heart"
+  ],
+  "hidden": "Fighting Spirit",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Slow",
+  "weight": 82.0,
+  "male": 87.5,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Blaze Commander",
+  "description": "Fights with a fighters spirit but protects the weak.",
+  "sprite": "infernix",
+  "learnset": [
+   [
+    1,
+    "Cinder Nip"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Flame Paw"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Heat Gust"
+   ],
+   [
+    24,
+    "Blazing Ram"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Magma Slam"
+   ],
+   [
+    41,
+    "Lava Burst"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Inferno Dive"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "7": {
+  "name": "Sprigkit",
+  "types": [
+   "Grass"
+  ],
+  "base": [
+   50,
+   55,
+   50,
+   55,
+   45,
+   55
+  ],
+  "abilities": [
+   "Grove Heart"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 45,
+  "base_exp": 64,
+  "growth": "Medium Slow",
+  "weight": 4.0,
+  "male": 87.5,
+  "stage": "First",
+  "evolves_to": [
+   8
+  ],
+  "evo_method": "Level",
+  "evo_level": 16,
+  "evo_item": "",
+  "classification": "Sprout Kitten",
+  "description": "Naps in sunlight to feed the moss on its back.",
+  "sprite": "sprigkit",
+  "learnset": [
+   [
+    1,
+    "Twig Snap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Vine Lash"
+   ],
+   [
+    18,
+    "Sap Siphon"
+   ],
+   [
+    24,
+    "Leaf Blade Dance"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Root Hammer"
+   ],
+   [
+    41,
+    "Petal Storm"
+   ],
+   [
+    48,
+    "Timber Crash"
+   ],
+   [
+    52,
+    "Verdant Cataclysm"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "8": {
+  "name": "Mossleap",
+  "types": [
+   "Grass"
+  ],
+  "base": [
+   70,
+   70,
+   65,
+   70,
+   60,
+   70
+  ],
+  "abilities": [
+   "Grove Heart"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 45,
+  "base_exp": 142,
+  "growth": "Medium Slow",
+  "weight": 27.0,
+  "male": 87.5,
+  "stage": "Second",
+  "evolves_to": [
+   9
+  ],
+  "evo_method": "Level",
+  "evo_level": 36,
+  "evo_item": "",
+  "classification": "Leaf Lynx",
+  "description": "Stalks silently through tall grass.",
+  "sprite": "mossleap",
+  "learnset": [
+   [
+    1,
+    "Twig Snap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Vine Lash"
+   ],
+   [
+    18,
+    "Sap Siphon"
+   ],
+   [
+    24,
+    "Leaf Blade Dance"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Root Hammer"
+   ],
+   [
+    41,
+    "Petal Storm"
+   ],
+   [
+    48,
+    "Timber Crash"
+   ],
+   [
+    52,
+    "Verdant Cataclysm"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "9": {
+  "name": "Verdantor",
+  "types": [
+   "Grass",
+   "Stone"
+  ],
+  "base": [
+   90,
+   95,
+   80,
+   95,
+   80,
+   90
+  ],
+  "abilities": [
+   "Grove Heart"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Slow",
+  "weight": 90.0,
+  "male": 87.5,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Grove Lynx",
+  "description": "Stone markings grow on it like ancient carvings.",
+  "sprite": "verdantor",
+  "learnset": [
+   [
+    1,
+    "Twig Snap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Vine Lash"
+   ],
+   [
+    16,
+    "Shard Slash"
+   ],
+   [
+    18,
+    "Sap Siphon"
+   ],
+   [
+    24,
+    "Leaf Blade Dance"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    30,
+    "Rock Ram"
+   ],
+   [
+    36,
+    "Root Hammer"
+   ],
+   [
+    41,
+    "Petal Storm"
+   ],
+   [
+    44,
+    "Boulder Drop"
+   ],
+   [
+    48,
+    "Timber Crash"
+   ],
+   [
+    52,
+    "Mountain Breaker"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "10": {
+  "name": "Sparkit",
+  "types": [
+   "Thunder"
+  ],
+  "base": [
+   40,
+   50,
+   35,
+   45,
+   35,
+   65
+  ],
+  "abilities": [
+   "Fleet Start",
+   "Sharp Talons"
+  ],
+  "hidden": "Lightning Rod Horns",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 5.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   11
+  ],
+  "evo_method": "Level",
+  "evo_level": 18,
+  "evo_item": "",
+  "classification": "Spark Kit",
+  "description": "Crackles when excited.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Zap Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Shock Claw"
+   ],
+   [
+    18,
+    "Arc Spark"
+   ],
+   [
+    24,
+    "Volt Kick"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Lightning Tackle"
+   ],
+   [
+    41,
+    "Charge Beam Lance"
+   ],
+   [
+    48,
+    "Thunderhead Crash"
+   ],
+   [
+    52,
+    "Sky Sunder"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "11": {
+  "name": "Voltiger",
+  "types": [
+   "Thunder"
+  ],
+  "base": [
+   50,
+   70,
+   45,
+   60,
+   50,
+   95
+  ],
+  "abilities": [
+   "Fleet Start",
+   "Sharp Talons"
+  ],
+  "hidden": "Lightning Rod Horns",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 38.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   12
+  ],
+  "evo_method": "Level",
+  "evo_level": 36,
+  "evo_item": "",
+  "classification": "Volt Tiger",
+  "description": "Stores storm energy in its striped feathers.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Zap Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Shock Claw"
+   ],
+   [
+    18,
+    "Arc Spark"
+   ],
+   [
+    24,
+    "Volt Kick"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Lightning Tackle"
+   ],
+   [
+    41,
+    "Charge Beam Lance"
+   ],
+   [
+    48,
+    "Thunderhead Crash"
+   ],
+   [
+    52,
+    "Sky Sunder"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "12": {
+  "name": "Thunderael",
+  "types": [
+   "Thunder",
+   "Wind"
+  ],
+  "base": [
+   70,
+   90,
+   65,
+   80,
+   65,
+   120
+  ],
+  "abilities": [
+   "Fleet Start",
+   "Sharp Talons"
+  ],
+  "hidden": "Lightning Rod Horns",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 75.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Storm Beast",
+  "description": "Flies between thunderclouds.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Zap Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Shock Claw"
+   ],
+   [
+    16,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Arc Spark"
+   ],
+   [
+    24,
+    "Volt Kick"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    30,
+    "Swoop Strike"
+   ],
+   [
+    36,
+    "Lightning Tackle"
+   ],
+   [
+    41,
+    "Charge Beam Lance"
+   ],
+   [
+    44,
+    "Cyclone Kick"
+   ],
+   [
+    48,
+    "Thunderhead Crash"
+   ],
+   [
+    52,
+    "Skyfall Dive"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "13": {
+  "name": "Gustlet",
+  "types": [
+   "Wind"
+  ],
+  "base": [
+   35,
+   50,
+   35,
+   50,
+   35,
+   75
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Updraft"
+  ],
+  "hidden": "Gale Rider",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 2.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   14
+  ],
+  "evo_method": "Level",
+  "evo_level": 17,
+  "evo_item": "",
+  "classification": "Breeze Chick",
+  "description": "Tumbles happily in gusts.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "Hurricane Heart"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "14": {
+  "name": "Aeralyn",
+  "types": [
+   "Wind"
+  ],
+  "base": [
+   50,
+   70,
+   45,
+   70,
+   50,
+   95
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Updraft"
+  ],
+  "hidden": "Gale Rider",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 11.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   15
+  ],
+  "evo_method": "Level",
+  "evo_level": 34,
+  "evo_item": "",
+  "classification": "Current Bird",
+  "description": "Glides for hours on warm air.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "Hurricane Heart"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "15": {
+  "name": "Zephyreon",
+  "types": [
+   "Wind"
+  ],
+  "base": [
+   65,
+   90,
+   60,
+   90,
+   65,
+   130
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Updraft"
+  ],
+  "hidden": "Gale Rider",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 34.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Zephyr",
+  "description": "A single beat of its wings calms a gale.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "Hurricane Heart"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "16": {
+  "name": "Nibbit",
+  "types": [
+   "Neutral"
+  ],
+  "base": [
+   40,
+   60,
+   35,
+   55,
+   40,
+   80
+  ],
+  "abilities": [
+   "Quick Feet",
+   "Keen Eye"
+  ],
+  "hidden": "Thick Fleece",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 4.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   17
+  ],
+  "evo_method": "Level",
+  "evo_level": 16,
+  "evo_item": "",
+  "classification": "Nibbler",
+  "description": "Gnaws ropes and crates around busy docks.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Headlong Rush"
+   ],
+   [
+    18,
+    "Echo Cry"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Tail Sweep"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    36,
+    "Full Tackle"
+   ],
+   [
+    41,
+    "Pulse Wave"
+   ],
+   [
+    48,
+    "Reckless Charge"
+   ],
+   [
+    52,
+    "Overload Roar"
+   ]
+  ]
+ },
+ "17": {
+  "name": "Gnawrick",
+  "types": [
+   "Neutral"
+  ],
+  "base": [
+   60,
+   95,
+   55,
+   85,
+   60,
+   130
+  ],
+  "abilities": [
+   "Quick Feet",
+   "Keen Eye"
+  ],
+  "hidden": "Thick Fleece",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 19.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Gnawer",
+  "description": "Its teeth can bite through anchor chain.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Headlong Rush"
+   ],
+   [
+    18,
+    "Echo Cry"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Tail Sweep"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    36,
+    "Full Tackle"
+   ],
+   [
+    41,
+    "Pulse Wave"
+   ],
+   [
+    48,
+    "Reckless Charge"
+   ],
+   [
+    52,
+    "Overload Roar"
+   ]
+  ]
+ },
+ "18": {
+  "name": "Pipwing",
+  "types": [
+   "Wind"
+  ],
+  "base": [
+   45,
+   60,
+   45,
+   30,
+   40,
+   50
+  ],
+  "abilities": [
+   "Gale Rider",
+   "Stout Heart"
+  ],
+  "hidden": "Keen Eye",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 2.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   19
+  ],
+  "evo_method": "Level",
+  "evo_level": 17,
+  "evo_item": "",
+  "classification": "Pip Bird",
+  "description": "Chirps at dawn from village rooftops.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "Hurricane Heart"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "19": {
+  "name": "Galecrest",
+  "types": [
+   "Wind"
+  ],
+  "base": [
+   65,
+   80,
+   60,
+   40,
+   55,
+   70
+  ],
+  "abilities": [
+   "Gale Rider",
+   "Stout Heart"
+  ],
+  "hidden": "Keen Eye",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 14.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   20
+  ],
+  "evo_method": "Level",
+  "evo_level": 34,
+  "evo_item": "",
+  "classification": "Crest Bird",
+  "description": "Raises its crest to sense changing weather.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "Hurricane Heart"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "20": {
+  "name": "Skyrend",
+  "types": [
+   "Wind",
+   "Brawl"
+  ],
+  "base": [
+   85,
+   115,
+   80,
+   50,
+   70,
+   90
+  ],
+  "abilities": [
+   "Gale Rider",
+   "Stout Heart"
+  ],
+  "hidden": "Keen Eye",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 40.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Raptor",
+  "description": "Dives with talons strong enough to split stone.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "21": {
+  "name": "Grubbit",
+  "types": [
+   "Bug"
+  ],
+  "base": [
+   35,
+   35,
+   30,
+   35,
+   30,
+   35
+  ],
+  "abilities": [
+   "Quick Feet",
+   "Sharp Talons"
+  ],
+  "hidden": "Hard Shell",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Fast",
+  "weight": 3.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   22
+  ],
+  "evo_method": "Level",
+  "evo_level": 8,
+  "evo_item": "",
+  "classification": "Grub",
+  "description": "Eats leaves nonstop.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Nip Rush"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Molting"
+   ],
+   [
+    12,
+    "Mandible Snap"
+   ],
+   [
+    18,
+    "Leech Buzz"
+   ],
+   [
+    24,
+    "Carapace Ram"
+   ],
+   [
+    29,
+    "Sticky Web Trap"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Horn Drill Charge"
+   ],
+   [
+    41,
+    "Scale Dust"
+   ],
+   [
+    48,
+    "Swarm Stampede"
+   ],
+   [
+    52,
+    "Hive Fury"
+   ],
+   [
+    55,
+    "Chitin Shell"
+   ]
+  ]
+ },
+ "22": {
+  "name": "Chryshell",
+  "types": [
+   "Bug"
+  ],
+  "base": [
+   50,
+   50,
+   50,
+   55,
+   50,
+   55
+  ],
+  "abilities": [
+   "Quick Feet",
+   "Sharp Talons"
+  ],
+  "hidden": "Hard Shell",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Fast",
+  "weight": 12.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   23
+  ],
+  "evo_method": "Level",
+  "evo_level": 14,
+  "evo_item": "",
+  "classification": "Shell Pupa",
+  "description": "Waits motionless inside a hard casing.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Nip Rush"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Molting"
+   ],
+   [
+    12,
+    "Mandible Snap"
+   ],
+   [
+    18,
+    "Leech Buzz"
+   ],
+   [
+    24,
+    "Carapace Ram"
+   ],
+   [
+    29,
+    "Sticky Web Trap"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Horn Drill Charge"
+   ],
+   [
+    41,
+    "Scale Dust"
+   ],
+   [
+    48,
+    "Swarm Stampede"
+   ],
+   [
+    52,
+    "Hive Fury"
+   ],
+   [
+    55,
+    "Chitin Shell"
+   ]
+  ]
+ },
+ "23": {
+  "name": "Vesperwing",
+  "types": [
+   "Bug",
+   "Wind"
+  ],
+  "base": [
+   70,
+   80,
+   65,
+   75,
+   65,
+   75
+  ],
+  "abilities": [
+   "Quick Feet",
+   "Sharp Talons"
+  ],
+  "hidden": "Hard Shell",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Fast",
+  "weight": 18.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Dusk Moth",
+  "description": "Flutters out at twilight.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Nip Rush"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Molting"
+   ],
+   [
+    12,
+    "Mandible Snap"
+   ],
+   [
+    16,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Leech Buzz"
+   ],
+   [
+    24,
+    "Carapace Ram"
+   ],
+   [
+    29,
+    "Sticky Web Trap"
+   ],
+   [
+    30,
+    "Swoop Strike"
+   ],
+   [
+    36,
+    "Horn Drill Charge"
+   ],
+   [
+    41,
+    "Scale Dust"
+   ],
+   [
+    44,
+    "Cyclone Kick"
+   ],
+   [
+    48,
+    "Swarm Stampede"
+   ],
+   [
+    52,
+    "Skyfall Dive"
+   ],
+   [
+    55,
+    "Chitin Shell"
+   ]
+  ]
+ },
+ "24": {
+  "name": "Antlet",
+  "types": [
+   "Bug"
+  ],
+  "base": [
+   35,
+   50,
+   30,
+   25,
+   30,
+   40
+  ],
+  "abilities": [
+   "Swarm Instinct",
+   "Iron Fists"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Fast",
+  "weight": 5.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   25
+  ],
+  "evo_method": "Level",
+  "evo_level": 10,
+  "evo_item": "",
+  "classification": "Ant",
+  "description": "Carries loads many times its weight.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Nip Rush"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Molting"
+   ],
+   [
+    12,
+    "Mandible Snap"
+   ],
+   [
+    18,
+    "Leech Buzz"
+   ],
+   [
+    24,
+    "Carapace Ram"
+   ],
+   [
+    29,
+    "Sticky Web Trap"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Horn Drill Charge"
+   ],
+   [
+    41,
+    "Scale Dust"
+   ],
+   [
+    48,
+    "Swarm Stampede"
+   ],
+   [
+    52,
+    "Hive Fury"
+   ],
+   [
+    55,
+    "Chitin Shell"
+   ]
+  ]
+ },
+ "25": {
+  "name": "Formarch",
+  "types": [
+   "Bug",
+   "Brawl"
+  ],
+  "base": [
+   50,
+   75,
+   50,
+   35,
+   50,
+   60
+  ],
+  "abilities": [
+   "Swarm Instinct",
+   "Iron Fists"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Fast",
+  "weight": 35.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   26
+  ],
+  "evo_method": "Level",
+  "evo_level": 30,
+  "evo_item": "",
+  "classification": "Soldier Ant",
+  "description": "Marches in disciplined lines.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Nip Rush"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Molting"
+   ],
+   [
+    12,
+    "Mandible Snap"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Leech Buzz"
+   ],
+   [
+    24,
+    "Carapace Ram"
+   ],
+   [
+    29,
+    "Sticky Web Trap"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Horn Drill Charge"
+   ],
+   [
+    41,
+    "Scale Dust"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Swarm Stampede"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Chitin Shell"
+   ]
+  ]
+ },
+ "26": {
+  "name": "Hiveguard",
+  "types": [
+   "Bug",
+   "Brawl"
+  ],
+  "base": [
+   70,
+   105,
+   65,
+   50,
+   65,
+   85
+  ],
+  "abilities": [
+   "Swarm Instinct",
+   "Iron Fists"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Fast",
+  "weight": 85.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Guard Ant",
+  "description": "Never abandons its post at the nest.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Nip Rush"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Molting"
+   ],
+   [
+    12,
+    "Mandible Snap"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Leech Buzz"
+   ],
+   [
+    24,
+    "Carapace Ram"
+   ],
+   [
+    29,
+    "Sticky Web Trap"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Horn Drill Charge"
+   ],
+   [
+    41,
+    "Scale Dust"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Swarm Stampede"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Chitin Shell"
+   ]
+  ]
+ },
+ "27": {
+  "name": "Mossprout",
+  "types": [
+   "Grass"
+  ],
+  "base": [
+   65,
+   35,
+   45,
+   45,
+   55,
+   25
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Bedrock"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 6.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   28
+  ],
+  "evo_method": "Level",
+  "evo_level": 20,
+  "evo_item": "",
+  "classification": "Moss Sprout",
+  "description": "Grows a soft coat of moss after rain.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Seed Pop"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Sap Siphon"
+   ],
+   [
+    18,
+    "Vine Lash"
+   ],
+   [
+    24,
+    "Petal Storm"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Bloom Beam"
+   ],
+   [
+    41,
+    "Leaf Blade Dance"
+   ],
+   [
+    48,
+    "Verdant Cataclysm"
+   ],
+   [
+    52,
+    "Timber Crash"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "28": {
+  "name": "Briaroot",
+  "types": [
+   "Grass",
+   "Earth"
+  ],
+  "base": [
+   80,
+   50,
+   65,
+   60,
+   80,
+   35
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Bedrock"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 45.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   29
+  ],
+  "evo_method": "Level",
+  "evo_level": 38,
+  "evo_item": "",
+  "classification": "Briar Root",
+  "description": "Anchors itself with thorny roots.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Seed Pop"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Sap Siphon"
+   ],
+   [
+    16,
+    "Mud Surge"
+   ],
+   [
+    18,
+    "Vine Lash"
+   ],
+   [
+    24,
+    "Petal Storm"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    30,
+    "Sand Vortex"
+   ],
+   [
+    36,
+    "Bloom Beam"
+   ],
+   [
+    41,
+    "Leaf Blade Dance"
+   ],
+   [
+    44,
+    "Tremor Wave"
+   ],
+   [
+    48,
+    "Verdant Cataclysm"
+   ],
+   [
+    52,
+    "Seismic Ruin"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "29": {
+  "name": "Thornhart",
+  "types": [
+   "Grass",
+   "Earth"
+  ],
+  "base": [
+   110,
+   65,
+   85,
+   80,
+   105,
+   45
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Bedrock"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 160.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Thorn Stag",
+  "description": "Its antlers bloom in spring.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Seed Pop"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Sap Siphon"
+   ],
+   [
+    16,
+    "Mud Surge"
+   ],
+   [
+    18,
+    "Vine Lash"
+   ],
+   [
+    24,
+    "Petal Storm"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    30,
+    "Sand Vortex"
+   ],
+   [
+    36,
+    "Bloom Beam"
+   ],
+   [
+    41,
+    "Leaf Blade Dance"
+   ],
+   [
+    44,
+    "Tremor Wave"
+   ],
+   [
+    48,
+    "Verdant Cataclysm"
+   ],
+   [
+    52,
+    "Seismic Ruin"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "30": {
+  "name": "Mivlet",
+  "types": [
+   "Neutral"
+  ],
+  "base": [
+   45,
+   45,
+   45,
+   50,
+   45,
+   50
+  ],
+  "abilities": [
+   "Fresh Molt",
+   "Stout Heart"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 9.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   31
+  ],
+  "evo_method": "Level",
+  "evo_level": 16,
+  "evo_item": "",
+  "classification": "Fawnling",
+  "description": "Curious and easily startled.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Headlong Rush"
+   ],
+   [
+    18,
+    "Echo Cry"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Tail Sweep"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    36,
+    "Full Tackle"
+   ],
+   [
+    41,
+    "Pulse Wave"
+   ],
+   [
+    48,
+    "Reckless Charge"
+   ],
+   [
+    52,
+    "Overload Roar"
+   ]
+  ]
+ },
+ "31": {
+  "name": "Cervane",
+  "types": [
+   "Neutral",
+   "Grass"
+  ],
+  "base": [
+   65,
+   65,
+   60,
+   65,
+   60,
+   65
+  ],
+  "abilities": [
+   "Fresh Molt",
+   "Stout Heart"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 48.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   32
+  ],
+  "evo_method": "Level",
+  "evo_level": 34,
+  "evo_item": "",
+  "classification": "Meadow Deer",
+  "description": "Flowers sprout where it rests.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Headlong Rush"
+   ],
+   [
+    16,
+    "Vine Lash"
+   ],
+   [
+    18,
+    "Echo Cry"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Tail Sweep"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    30,
+    "Leaf Blade Dance"
+   ],
+   [
+    36,
+    "Full Tackle"
+   ],
+   [
+    41,
+    "Pulse Wave"
+   ],
+   [
+    44,
+    "Root Hammer"
+   ],
+   [
+    48,
+    "Reckless Charge"
+   ],
+   [
+    52,
+    "Timber Crash"
+   ]
+  ]
+ },
+ "32": {
+  "name": "Stagrove",
+  "types": [
+   "Grass",
+   "Brawl"
+  ],
+  "base": [
+   85,
+   90,
+   80,
+   85,
+   75,
+   85
+  ],
+  "abilities": [
+   "Fresh Molt",
+   "Stout Heart"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 140.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Grove Stag",
+  "description": "Duels rivals to defend its grove.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Twig Snap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Vine Lash"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Sap Siphon"
+   ],
+   [
+    24,
+    "Leaf Blade Dance"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Root Hammer"
+   ],
+   [
+    41,
+    "Petal Storm"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Timber Crash"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "33": {
+  "name": "Pufflet",
+  "types": [
+   "Neutral"
+  ],
+  "base": [
+   65,
+   40,
+   50,
+   50,
+   60,
+   25
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Intimidating Presence"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 8.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   34
+  ],
+  "evo_method": "Level",
+  "evo_level": 18,
+  "evo_item": "",
+  "classification": "Fluff Lamb",
+  "description": "Its wool puffs up when it is happy.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Echo Cry"
+   ],
+   [
+    18,
+    "Headlong Rush"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Pulse Wave"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    36,
+    "Grand Chorus"
+   ],
+   [
+    41,
+    "Tail Sweep"
+   ],
+   [
+    48,
+    "Overload Roar"
+   ],
+   [
+    52,
+    "Reckless Charge"
+   ]
+  ]
+ },
+ "34": {
+  "name": "Woolhorn",
+  "types": [
+   "Neutral",
+   "Earth"
+  ],
+  "base": [
+   80,
+   55,
+   70,
+   65,
+   85,
+   35
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Intimidating Presence"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 52.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   35
+  ],
+  "evo_method": "Level",
+  "evo_level": 36,
+  "evo_item": "",
+  "classification": "Horned Sheep",
+  "description": "Digs for roots with curled horns.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Echo Cry"
+   ],
+   [
+    16,
+    "Mud Surge"
+   ],
+   [
+    18,
+    "Headlong Rush"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Pulse Wave"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    30,
+    "Sand Vortex"
+   ],
+   [
+    36,
+    "Grand Chorus"
+   ],
+   [
+    41,
+    "Tail Sweep"
+   ],
+   [
+    44,
+    "Tremor Wave"
+   ],
+   [
+    48,
+    "Overload Roar"
+   ],
+   [
+    52,
+    "Seismic Ruin"
+   ]
+  ]
+ },
+ "35": {
+  "name": "Rambrak",
+  "types": [
+   "Earth",
+   "Brawl"
+  ],
+  "base": [
+   105,
+   70,
+   90,
+   85,
+   110,
+   50
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Intimidating Presence"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 135.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Battle Ram",
+  "description": "Charges hard enough to crack walls.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Dust Puff"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Surge"
+   ],
+   [
+    16,
+    "Shockwave Clap"
+   ],
+   [
+    18,
+    "Mud Claw"
+   ],
+   [
+    24,
+    "Sand Vortex"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    30,
+    "Spirit Fist"
+   ],
+   [
+    36,
+    "Tremor Wave"
+   ],
+   [
+    41,
+    "Burrow Strike"
+   ],
+   [
+    44,
+    "Focused Impact"
+   ],
+   [
+    48,
+    "Seismic Ruin"
+   ],
+   [
+    52,
+    "Titan Roar Cannon"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "36": {
+  "name": "Venipip",
+  "types": [
+   "Venom"
+  ],
+  "base": [
+   45,
+   60,
+   45,
+   25,
+   40,
+   55
+  ],
+  "abilities": [
+   "Toxic Barbs",
+   "Clear Mind"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 3.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   37
+  ],
+  "evo_method": "Level",
+  "evo_level": 22,
+  "evo_item": "",
+  "classification": "Viper Hatchling",
+  "description": "Its nip causes a mild itch.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Needle Prick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Toxic Coat"
+   ],
+   [
+    12,
+    "Toxic Fang"
+   ],
+   [
+    18,
+    "Sludge Spit"
+   ],
+   [
+    24,
+    "Barb Lash"
+   ],
+   [
+    29,
+    "Festering Spores"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Venom Crusher"
+   ],
+   [
+    41,
+    "Miasma Cloud"
+   ],
+   [
+    48,
+    "Plague Lunge"
+   ],
+   [
+    52,
+    "Blight Deluge"
+   ],
+   [
+    55,
+    "Paralytic Gland"
+   ]
+  ]
+ },
+ "37": {
+  "name": "Toxadder",
+  "types": [
+   "Venom"
+  ],
+  "base": [
+   60,
+   90,
+   60,
+   35,
+   50,
+   75
+  ],
+  "abilities": [
+   "Toxic Barbs",
+   "Clear Mind"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 18.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   38
+  ],
+  "evo_method": "Level",
+  "evo_level": 36,
+  "evo_item": "",
+  "classification": "Adder",
+  "description": "Rattles a warning before striking.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Needle Prick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Toxic Coat"
+   ],
+   [
+    12,
+    "Toxic Fang"
+   ],
+   [
+    18,
+    "Sludge Spit"
+   ],
+   [
+    24,
+    "Barb Lash"
+   ],
+   [
+    29,
+    "Festering Spores"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Venom Crusher"
+   ],
+   [
+    41,
+    "Miasma Cloud"
+   ],
+   [
+    48,
+    "Plague Lunge"
+   ],
+   [
+    52,
+    "Blight Deluge"
+   ],
+   [
+    55,
+    "Paralytic Gland"
+   ]
+  ]
+ },
+ "38": {
+  "name": "Noxcobra",
+  "types": [
+   "Venom",
+   "Psychic"
+  ],
+  "base": [
+   80,
+   110,
+   80,
+   50,
+   70,
+   100
+  ],
+  "abilities": [
+   "Toxic Barbs",
+   "Clear Mind"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 55.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Hypnotic Cobra",
+  "description": "The patterns on its hood cause visions.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Needle Prick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Toxic Coat"
+   ],
+   [
+    12,
+    "Toxic Fang"
+   ],
+   [
+    16,
+    "Mind Edge"
+   ],
+   [
+    18,
+    "Sludge Spit"
+   ],
+   [
+    24,
+    "Barb Lash"
+   ],
+   [
+    29,
+    "Festering Spores"
+   ],
+   [
+    30,
+    "Psi Headbutt"
+   ],
+   [
+    36,
+    "Venom Crusher"
+   ],
+   [
+    41,
+    "Miasma Cloud"
+   ],
+   [
+    44,
+    "Force Crush"
+   ],
+   [
+    48,
+    "Plague Lunge"
+   ],
+   [
+    52,
+    "Telekinetic Slam"
+   ],
+   [
+    55,
+    "Paralytic Gland"
+   ]
+  ]
+ },
+ "39": {
+  "name": "Glowisp",
+  "types": [
+   "Spirit"
+  ],
+  "base": [
+   45,
+   35,
+   40,
+   70,
+   50,
+   60
+  ],
+  "abilities": [
+   "Night Eyes",
+   "Foresight"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 0.5,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   40
+  ],
+  "evo_method": "Level",
+  "evo_level": 26,
+  "evo_item": "",
+  "classification": "Wisp",
+  "description": "A small light seen near old wells.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Wisp Flame"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Phantom Claw"
+   ],
+   [
+    24,
+    "Soul Drain"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Spectral Orb"
+   ],
+   [
+    41,
+    "Grave Grasp"
+   ],
+   [
+    48,
+    "Requiem Surge"
+   ],
+   [
+    52,
+    "Soul Sacrifice"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "40": {
+  "name": "Lumerith",
+  "types": [
+   "Spirit"
+  ],
+  "base": [
+   70,
+   55,
+   65,
+   115,
+   80,
+   90
+  ],
+  "abilities": [
+   "Night Eyes",
+   "Foresight"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 6.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Lantern Spirit",
+  "description": "Leads travellers through dark streets.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Wisp Flame"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Phantom Claw"
+   ],
+   [
+    24,
+    "Soul Drain"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Spectral Orb"
+   ],
+   [
+    41,
+    "Grave Grasp"
+   ],
+   [
+    48,
+    "Requiem Surge"
+   ],
+   [
+    52,
+    "Soul Sacrifice"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "41": {
+  "name": "Pebblit",
+  "types": [
+   "Stone",
+   "Earth"
+  ],
+  "base": [
+   65,
+   50,
+   60,
+   35,
+   55,
+   25
+  ],
+  "abilities": [
+   "Rough Scales",
+   "Stout Heart"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 18.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   42
+  ],
+  "evo_method": "Level",
+  "evo_level": 22,
+  "evo_item": "",
+  "classification": "Pebble",
+  "description": "Easily mistaken for a rock.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gravel Toss"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Harden Crust"
+   ],
+   [
+    12,
+    "Shard Slash"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Crystal Shot"
+   ],
+   [
+    24,
+    "Rock Ram"
+   ],
+   [
+    29,
+    "Polish Facets"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Boulder Drop"
+   ],
+   [
+    41,
+    "Prism Ray"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Mountain Breaker"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Shatter Glare"
+   ]
+  ]
+ },
+ "42": {
+  "name": "Cragjaw",
+  "types": [
+   "Stone",
+   "Earth"
+  ],
+  "base": [
+   85,
+   65,
+   90,
+   45,
+   75,
+   30
+  ],
+  "abilities": [
+   "Rough Scales",
+   "Stout Heart"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 95.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   43
+  ],
+  "evo_method": "Level",
+  "evo_level": 38,
+  "evo_item": "",
+  "classification": "Crag Jaw",
+  "description": "Chews boulders to harden its teeth.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gravel Toss"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Harden Crust"
+   ],
+   [
+    12,
+    "Shard Slash"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Crystal Shot"
+   ],
+   [
+    24,
+    "Rock Ram"
+   ],
+   [
+    29,
+    "Polish Facets"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Boulder Drop"
+   ],
+   [
+    41,
+    "Prism Ray"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Mountain Breaker"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Shatter Glare"
+   ]
+  ]
+ },
+ "43": {
+  "name": "Terradon",
+  "types": [
+   "Stone",
+   "Brawl"
+  ],
+  "base": [
+   110,
+   85,
+   115,
+   60,
+   100,
+   40
+  ],
+  "abilities": [
+   "Rough Scales",
+   "Stout Heart"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 310.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Rock Titan",
+  "description": "Its footsteps shake mine shafts.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gravel Toss"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Harden Crust"
+   ],
+   [
+    12,
+    "Shard Slash"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Crystal Shot"
+   ],
+   [
+    24,
+    "Rock Ram"
+   ],
+   [
+    29,
+    "Polish Facets"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Boulder Drop"
+   ],
+   [
+    41,
+    "Prism Ray"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Mountain Breaker"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Shatter Glare"
+   ]
+  ]
+ },
+ "44": {
+  "name": "Muddlet",
+  "types": [
+   "Earth",
+   "Water"
+  ],
+  "base": [
+   55,
+   70,
+   55,
+   35,
+   40,
+   35
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Keen Eye"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 9.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   45
+  ],
+  "evo_method": "Level",
+  "evo_level": 28,
+  "evo_item": "",
+  "classification": "Mud Pup",
+  "description": "Wallows in riverbanks.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    16,
+    "Fin Slash"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    30,
+    "Surf Kick"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    44,
+    "Breaker Crash"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Abyssal Plunge"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "45": {
+  "name": "Bogadon",
+  "types": [
+   "Earth",
+   "Water"
+  ],
+  "base": [
+   90,
+   105,
+   90,
+   55,
+   65,
+   60
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Keen Eye"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 120.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Bog Beast",
+  "description": "Sinks into mud to ambush.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    16,
+    "Fin Slash"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    30,
+    "Surf Kick"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    44,
+    "Breaker Crash"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Abyssal Plunge"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "46": {
+  "name": "Burrowl",
+  "types": [
+   "Earth"
+  ],
+  "base": [
+   55,
+   75,
+   50,
+   30,
+   35,
+   35
+  ],
+  "abilities": [
+   "Sand Stalker",
+   "Bedrock"
+  ],
+  "hidden": "Stout Heart",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 7.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   47
+  ],
+  "evo_method": "Level",
+  "evo_level": 20,
+  "evo_item": "",
+  "classification": "Burrower",
+  "description": "Digs tunnels beneath olive groves.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Seismic Ruin"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "47": {
+  "name": "Tremole",
+  "types": [
+   "Earth"
+  ],
+  "base": [
+   70,
+   100,
+   70,
+   45,
+   50,
+   45
+  ],
+  "abilities": [
+   "Sand Stalker",
+   "Bedrock"
+  ],
+  "hidden": "Stout Heart",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 40.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   48
+  ],
+  "evo_method": "Level",
+  "evo_level": 38,
+  "evo_item": "",
+  "classification": "Tremor Mole",
+  "description": "Senses footsteps through soil.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Seismic Ruin"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "48": {
+  "name": "Quakadon",
+  "types": [
+   "Earth"
+  ],
+  "base": [
+   95,
+   130,
+   95,
+   55,
+   65,
+   60
+  ],
+  "abilities": [
+   "Sand Stalker",
+   "Bedrock"
+  ],
+  "hidden": "Stout Heart",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 280.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Quake Beast",
+  "description": "Can trigger small tremors.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Seismic Ruin"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "49": {
+  "name": "Cindermite",
+  "types": [
+   "Fire",
+   "Bug"
+  ],
+  "base": [
+   50,
+   35,
+   45,
+   70,
+   55,
+   55
+  ],
+  "abilities": [
+   "Flame Eater",
+   "Hard Shell"
+  ],
+  "hidden": "Fighting Spirit",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 4.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   50
+  ],
+  "evo_method": "Level",
+  "evo_level": 30,
+  "evo_item": "",
+  "classification": "Cinder Mite",
+  "description": "Nibbles warm charcoal.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Spark Spit"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Heat Gust"
+   ],
+   [
+    16,
+    "Leech Buzz"
+   ],
+   [
+    18,
+    "Flame Paw"
+   ],
+   [
+    24,
+    "Lava Burst"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    30,
+    "Scale Dust"
+   ],
+   [
+    36,
+    "Flame Torrent"
+   ],
+   [
+    41,
+    "Blazing Ram"
+   ],
+   [
+    44,
+    "Droning Pulse"
+   ],
+   [
+    48,
+    "Solar Eruption"
+   ],
+   [
+    52,
+    "Hive Fury"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "50": {
+  "name": "Scorchwing",
+  "types": [
+   "Fire",
+   "Bug"
+  ],
+  "base": [
+   75,
+   50,
+   70,
+   110,
+   90,
+   90
+  ],
+  "abilities": [
+   "Flame Eater",
+   "Hard Shell"
+  ],
+  "hidden": "Fighting Spirit",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 22.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Scorch Moth",
+  "description": "Sheds sparks as it flies.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Spark Spit"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Heat Gust"
+   ],
+   [
+    16,
+    "Leech Buzz"
+   ],
+   [
+    18,
+    "Flame Paw"
+   ],
+   [
+    24,
+    "Lava Burst"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    30,
+    "Scale Dust"
+   ],
+   [
+    36,
+    "Flame Torrent"
+   ],
+   [
+    41,
+    "Blazing Ram"
+   ],
+   [
+    44,
+    "Droning Pulse"
+   ],
+   [
+    48,
+    "Solar Eruption"
+   ],
+   [
+    52,
+    "Hive Fury"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "51": {
+  "name": "Coalpup",
+  "types": [
+   "Fire"
+  ],
+  "base": [
+   50,
+   70,
+   50,
+   30,
+   35,
+   35
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Stout Heart"
+  ],
+  "hidden": "Searing Skin",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 14.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   52
+  ],
+  "evo_method": "Level",
+  "evo_level": 20,
+  "evo_item": "",
+  "classification": "Coal Pup",
+  "description": "Its breath smells of woodsmoke.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Cinder Nip"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Flame Paw"
+   ],
+   [
+    18,
+    "Heat Gust"
+   ],
+   [
+    24,
+    "Blazing Ram"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Magma Slam"
+   ],
+   [
+    41,
+    "Lava Burst"
+   ],
+   [
+    48,
+    "Inferno Dive"
+   ],
+   [
+    52,
+    "Solar Eruption"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "52": {
+  "name": "Vulkarun",
+  "types": [
+   "Fire",
+   "Earth"
+  ],
+  "base": [
+   70,
+   90,
+   70,
+   45,
+   50,
+   45
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Stout Heart"
+  ],
+  "hidden": "Searing Skin",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 60.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   53
+  ],
+  "evo_method": "Level",
+  "evo_level": 38,
+  "evo_item": "",
+  "classification": "Lava Hound",
+  "description": "Runs across cooling lava.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Cinder Nip"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Flame Paw"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Heat Gust"
+   ],
+   [
+    24,
+    "Blazing Ram"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Magma Slam"
+   ],
+   [
+    41,
+    "Lava Burst"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Inferno Dive"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "53": {
+  "name": "Ashfang",
+  "types": [
+   "Fire",
+   "Earth"
+  ],
+  "base": [
+   90,
+   130,
+   90,
+   55,
+   65,
+   60
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Stout Heart"
+  ],
+  "hidden": "Searing Skin",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 130.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Ash Wolf",
+  "description": "Howls before the ground rumbles.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Cinder Nip"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Flame Paw"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Heat Gust"
+   ],
+   [
+    24,
+    "Blazing Ram"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Magma Slam"
+   ],
+   [
+    41,
+    "Lava Burst"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Inferno Dive"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "54": {
+  "name": "Gemlet",
+  "types": [
+   "Stone"
+  ],
+  "base": [
+   55,
+   50,
+   60,
+   35,
+   55,
+   25
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Sand Stalker"
+  ],
+  "hidden": "Hard Shell",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 10.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   55
+  ],
+  "evo_method": "Level",
+  "evo_level": 24,
+  "evo_item": "",
+  "classification": "Gem Mole",
+  "description": "A tiny crystal glints on its head.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gravel Toss"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Harden Crust"
+   ],
+   [
+    12,
+    "Shard Slash"
+   ],
+   [
+    18,
+    "Crystal Shot"
+   ],
+   [
+    24,
+    "Rock Ram"
+   ],
+   [
+    29,
+    "Polish Facets"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Boulder Drop"
+   ],
+   [
+    41,
+    "Prism Ray"
+   ],
+   [
+    48,
+    "Mountain Breaker"
+   ],
+   [
+    52,
+    "Meteor Cairn"
+   ],
+   [
+    55,
+    "Shatter Glare"
+   ]
+  ]
+ },
+ "55": {
+  "name": "Prismole",
+  "types": [
+   "Stone"
+  ],
+  "base": [
+   75,
+   65,
+   85,
+   45,
+   75,
+   35
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Sand Stalker"
+  ],
+  "hidden": "Hard Shell",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 44.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   56
+  ],
+  "evo_method": "Level",
+  "evo_level": 40,
+  "evo_item": "",
+  "classification": "Prism Mole",
+  "description": "Splits light into colours underground.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gravel Toss"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Harden Crust"
+   ],
+   [
+    12,
+    "Shard Slash"
+   ],
+   [
+    18,
+    "Crystal Shot"
+   ],
+   [
+    24,
+    "Rock Ram"
+   ],
+   [
+    29,
+    "Polish Facets"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Boulder Drop"
+   ],
+   [
+    41,
+    "Prism Ray"
+   ],
+   [
+    48,
+    "Mountain Breaker"
+   ],
+   [
+    52,
+    "Meteor Cairn"
+   ],
+   [
+    55,
+    "Shatter Glare"
+   ]
+  ]
+ },
+ "56": {
+  "name": "Crystagor",
+  "types": [
+   "Stone",
+   "Earth"
+  ],
+  "base": [
+   100,
+   85,
+   110,
+   60,
+   100,
+   45
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Sand Stalker"
+  ],
+  "hidden": "Hard Shell",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 260.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Crystal Colossus",
+  "description": "Its crystals ring when struck.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gravel Toss"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Harden Crust"
+   ],
+   [
+    12,
+    "Shard Slash"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Crystal Shot"
+   ],
+   [
+    24,
+    "Rock Ram"
+   ],
+   [
+    29,
+    "Polish Facets"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Boulder Drop"
+   ],
+   [
+    41,
+    "Prism Ray"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Mountain Breaker"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Shatter Glare"
+   ]
+  ]
+ },
+ "57": {
+  "name": "Batling",
+  "types": [
+   "Wind"
+  ],
+  "base": [
+   40,
+   55,
+   35,
+   50,
+   40,
+   70
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Wraith Form"
+  ],
+  "hidden": "Gale Rider",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 3.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   58
+  ],
+  "evo_method": "Level",
+  "evo_level": 20,
+  "evo_item": "",
+  "classification": "Bat",
+  "description": "Sleeps upside down in sea caves.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "Hurricane Heart"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "58": {
+  "name": "Echovex",
+  "types": [
+   "Wind",
+   "Psychic"
+  ],
+  "base": [
+   55,
+   75,
+   50,
+   65,
+   55,
+   90
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Wraith Form"
+  ],
+  "hidden": "Gale Rider",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 16.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   59
+  ],
+  "evo_method": "Level",
+  "evo_level": 38,
+  "evo_item": "",
+  "classification": "Echo Bat",
+  "description": "Reads minds through echoes.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    16,
+    "Mind Edge"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    30,
+    "Psi Headbutt"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    44,
+    "Force Crush"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "Telekinetic Slam"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "59": {
+  "name": "Noctyra",
+  "types": [
+   "Wind",
+   "Spirit"
+  ],
+  "base": [
+   70,
+   95,
+   65,
+   85,
+   70,
+   125
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Wraith Form"
+  ],
+  "hidden": "Gale Rider",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 30.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Night Phantom",
+  "description": "Vanishes into moonless skies.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    16,
+    "Phantom Claw"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    30,
+    "Grave Grasp"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    44,
+    "Wraith Strike"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "Soul Sacrifice"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "60": {
+  "name": "Wraithlet",
+  "types": [
+   "Spirit"
+  ],
+  "base": [
+   75,
+   85,
+   70,
+   80,
+   70,
+   80
+  ],
+  "abilities": [
+   "Night Eyes",
+   "Foresight"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 45,
+  "base_exp": 180,
+  "growth": "Medium Fast",
+  "weight": 1.0,
+  "male": -1,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Cave Wraith",
+  "description": "Haunts deep caves and mimics voices.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Shade Flick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Phantom Claw"
+   ],
+   [
+    18,
+    "Eerie Whisper"
+   ],
+   [
+    24,
+    "Grave Grasp"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Wraith Strike"
+   ],
+   [
+    41,
+    "Soul Drain"
+   ],
+   [
+    48,
+    "Soul Sacrifice"
+   ],
+   [
+    52,
+    "Requiem Surge"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "61": {
+  "name": "Finlet",
+  "types": [
+   "Water"
+  ],
+  "base": [
+   35,
+   55,
+   35,
+   45,
+   40,
+   70
+  ],
+  "abilities": [
+   "Regrowth",
+   "Intimidating Presence"
+  ],
+  "hidden": "Rain Runner",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 2.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   62
+  ],
+  "evo_method": "Level",
+  "evo_level": 20,
+  "evo_item": "",
+  "classification": "Fin Fry",
+  "description": "Schools near piers.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Maelstrom"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "62": {
+  "name": "Marafin",
+  "types": [
+   "Water"
+  ],
+  "base": [
+   45,
+   75,
+   50,
+   65,
+   55,
+   90
+  ],
+  "abilities": [
+   "Regrowth",
+   "Intimidating Presence"
+  ],
+  "hidden": "Rain Runner",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 45.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   63
+  ],
+  "evo_method": "Level",
+  "evo_level": 36,
+  "evo_item": "",
+  "classification": "Marlin",
+  "description": "Races beside fishing boats.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Maelstrom"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "63": {
+  "name": "Leviwave",
+  "types": [
+   "Water",
+   "Dragon"
+  ],
+  "base": [
+   60,
+   95,
+   65,
+   85,
+   70,
+   125
+  ],
+  "abilities": [
+   "Regrowth",
+   "Intimidating Presence"
+  ],
+  "hidden": "Rain Runner",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Slow",
+  "weight": 210.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Sea Serpent",
+  "description": "Sailors say its coils raise waves.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    16,
+    "Drake Talon"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Wyrm Tail"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    44,
+    "Scale Crusher"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Ancient Rampage"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "64": {
+  "name": "Corapup",
+  "types": [
+   "Water"
+  ],
+  "base": [
+   50,
+   70,
+   50,
+   30,
+   45,
+   65
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Intimidating Presence"
+  ],
+  "hidden": "Water Drinker",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 8.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   65
+  ],
+  "evo_method": "Level",
+  "evo_level": 18,
+  "evo_item": "",
+  "classification": "Coral Pup",
+  "description": "Grows coral buds on its ears.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Maelstrom"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "65": {
+  "name": "Reefang",
+  "types": [
+   "Water",
+   "Brawl"
+  ],
+  "base": [
+   80,
+   105,
+   80,
+   50,
+   70,
+   100
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Intimidating Presence"
+  ],
+  "hidden": "Water Drinker",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 55.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Reef Hound",
+  "description": "Guards reefs with a crushing bite.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "66": {
+  "name": "Bubbloon",
+  "types": [
+   "Water"
+  ],
+  "base": [
+   65,
+   40,
+   45,
+   50,
+   60,
+   30
+  ],
+  "abilities": [
+   "Rain Runner",
+   "Toxic Barbs"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 2.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   67
+  ],
+  "evo_method": "Level",
+  "evo_level": 30,
+  "evo_item": "",
+  "classification": "Bubble",
+  "description": "Drifts inside bubbles.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Abyssal Plunge"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "67": {
+  "name": "Medusurge",
+  "types": [
+   "Water",
+   "Venom"
+  ],
+  "base": [
+   105,
+   65,
+   75,
+   80,
+   95,
+   45
+  ],
+  "abilities": [
+   "Rain Runner",
+   "Toxic Barbs"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 28.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Jellyfish",
+  "description": "Its trailing tendrils sting.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    16,
+    "Sludge Spit"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Miasma Cloud"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    44,
+    "Corrosive Wave"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Blight Deluge"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "68": {
+  "name": "Pinchik",
+  "types": [
+   "Water",
+   "Bug"
+  ],
+  "base": [
+   65,
+   50,
+   65,
+   35,
+   60,
+   25
+  ],
+  "abilities": [
+   "Water Drinker",
+   "Bedrock"
+  ],
+  "hidden": "Keen Eye",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 5.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   69
+  ],
+  "evo_method": "Level",
+  "evo_level": 28,
+  "evo_item": "",
+  "classification": "Little Crab",
+  "description": "Pinches anything shiny.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    16,
+    "Mandible Snap"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Carapace Ram"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    44,
+    "Horn Drill Charge"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Swarm Stampede"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "69": {
+  "name": "Crustalon",
+  "types": [
+   "Water",
+   "Earth"
+  ],
+  "base": [
+   105,
+   80,
+   105,
+   55,
+   90,
+   40
+  ],
+  "abilities": [
+   "Water Drinker",
+   "Bedrock"
+  ],
+  "hidden": "Keen Eye",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 88.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Armoured Crab",
+  "description": "Its shell resists heavy blows.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "70": {
+  "name": "Squibble",
+  "types": [
+   "Water",
+   "Psychic"
+  ],
+  "base": [
+   45,
+   30,
+   45,
+   75,
+   55,
+   60
+  ],
+  "abilities": [
+   "Regrowth",
+   "Wakeful"
+  ],
+  "hidden": "Rain Runner",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 6.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   71
+  ],
+  "evo_method": "Level",
+  "evo_level": 30,
+  "evo_item": "",
+  "classification": "Squid",
+  "description": "Squirts ink shapes.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    16,
+    "Dream Ripple"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Prism Thought"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    44,
+    "Mindstorm"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Cosmic Insight"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "71": {
+  "name": "Octomind",
+  "types": [
+   "Water",
+   "Psychic"
+  ],
+  "base": [
+   75,
+   50,
+   65,
+   115,
+   85,
+   95
+  ],
+  "abilities": [
+   "Regrowth",
+   "Wakeful"
+  ],
+  "hidden": "Rain Runner",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 40.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Mind Octopus",
+  "description": "Solves puzzles with eight arms.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    16,
+    "Dream Ripple"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Prism Thought"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    44,
+    "Mindstorm"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Cosmic Insight"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "72": {
+  "name": "Tidepup",
+  "types": [
+   "Water"
+  ],
+  "base": [
+   60,
+   40,
+   45,
+   45,
+   55,
+   25
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Stout Heart"
+  ],
+  "hidden": "Water Drinker",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 15.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   73
+  ],
+  "evo_method": "Level",
+  "evo_level": 22,
+  "evo_item": "",
+  "classification": "Seal Pup",
+  "description": "Claps to call its friends.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Abyssal Plunge"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "73": {
+  "name": "Sealume",
+  "types": [
+   "Water",
+   "Frost"
+  ],
+  "base": [
+   80,
+   55,
+   60,
+   65,
+   75,
+   35
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Stout Heart"
+  ],
+  "hidden": "Water Drinker",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 58.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   74
+  ],
+  "evo_method": "Level",
+  "evo_level": 40,
+  "evo_item": "",
+  "classification": "Glow Seal",
+  "description": "Glows in icy water.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    16,
+    "Chill Wind"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Rime Ray"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    44,
+    "Polar Blast"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "74": {
+  "name": "Glaceseal",
+  "types": [
+   "Water",
+   "Frost"
+  ],
+  "base": [
+   105,
+   70,
+   80,
+   85,
+   100,
+   50
+  ],
+  "abilities": [
+   "Keen Eye",
+   "Stout Heart"
+  ],
+  "hidden": "Water Drinker",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 190.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Glacier Seal",
+  "description": "Freezes spray into armour.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    16,
+    "Chill Wind"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Rime Ray"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    44,
+    "Polar Blast"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "75": {
+  "name": "Minnowisp",
+  "types": [
+   "Water",
+   "Spirit"
+  ],
+  "base": [
+   45,
+   30,
+   45,
+   70,
+   55,
+   55
+  ],
+  "abilities": [
+   "Rain Runner",
+   "Wraith Form"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 0.3,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   76
+  ],
+  "evo_method": "Item",
+  "evo_level": 0,
+  "evo_item": "Moon Shell",
+  "classification": "Ghost Minnow",
+  "description": "Glimmers above shipwrecks.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    16,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Soul Drain"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    44,
+    "Spectral Orb"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Requiem Surge"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "76": {
+  "name": "Sirenelle",
+  "types": [
+   "Water",
+   "Spirit"
+  ],
+  "base": [
+   75,
+   50,
+   70,
+   110,
+   85,
+   85
+  ],
+  "abilities": [
+   "Rain Runner",
+   "Wraith Form"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 32.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Siren",
+  "description": "Its song carries through fog.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    16,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Soul Drain"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    44,
+    "Spectral Orb"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Requiem Surge"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "77": {
+  "name": "Riptalon",
+  "types": [
+   "Water",
+   "Wind"
+  ],
+  "base": [
+   50,
+   75,
+   50,
+   35,
+   40,
+   60
+  ],
+  "abilities": [
+   "Water Drinker",
+   "Updraft"
+  ],
+  "hidden": "Keen Eye",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 6.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   78
+  ],
+  "evo_method": "Level",
+  "evo_level": 26,
+  "evo_item": "",
+  "classification": "Young Seabird",
+  "description": "Skims waves to snatch fish.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    16,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Swoop Strike"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    44,
+    "Cyclone Kick"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Skyfall Dive"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "78": {
+  "name": "Pelagale",
+  "types": [
+   "Water",
+   "Wind"
+  ],
+  "base": [
+   75,
+   120,
+   75,
+   55,
+   65,
+   95
+  ],
+  "abilities": [
+   "Water Drinker",
+   "Updraft"
+  ],
+  "hidden": "Keen Eye",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 29.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Ocean Bird",
+  "description": "Crosses the sea without landing.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    16,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Swoop Strike"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    44,
+    "Cyclone Kick"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Skyfall Dive"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "79": {
+  "name": "Shellet",
+  "types": [
+   "Water",
+   "Earth"
+  ],
+  "base": [
+   60,
+   50,
+   60,
+   35,
+   60,
+   25
+  ],
+  "abilities": [
+   "Regrowth",
+   "Stout Heart"
+  ],
+  "hidden": "Rain Runner",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 7.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   80
+  ],
+  "evo_method": "Level",
+  "evo_level": 32,
+  "evo_item": "",
+  "classification": "Hatchling Turtle",
+  "description": "Buries itself in warm sand.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "80": {
+  "name": "Tortocean",
+  "types": [
+   "Water",
+   "Earth"
+  ],
+  "base": [
+   95,
+   80,
+   100,
+   55,
+   95,
+   40
+  ],
+  "abilities": [
+   "Regrowth",
+   "Stout Heart"
+  ],
+  "hidden": "Rain Runner",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 400.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Island Turtle",
+  "description": "Small plants grow on its shell.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "81": {
+  "name": "Sandimp",
+  "types": [
+   "Earth"
+  ],
+  "base": [
+   40,
+   55,
+   35,
+   45,
+   40,
+   65
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Sharp Talons"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 6.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   82
+  ],
+  "evo_method": "Level",
+  "evo_level": 24,
+  "evo_item": "",
+  "classification": "Sand Imp",
+  "description": "Throws sand and giggles.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Seismic Ruin"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "82": {
+  "name": "Dunerak",
+  "types": [
+   "Earth"
+  ],
+  "base": [
+   55,
+   70,
+   50,
+   65,
+   50,
+   90
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Sharp Talons"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 42.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   83
+  ],
+  "evo_method": "Level",
+  "evo_level": 40,
+  "evo_item": "",
+  "classification": "Dune Raker",
+  "description": "Rakes dunes for prey.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Seismic Ruin"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "83": {
+  "name": "Siroccor",
+  "types": [
+   "Earth",
+   "Wind"
+  ],
+  "base": [
+   70,
+   95,
+   65,
+   85,
+   65,
+   120
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Sharp Talons"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 95.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Sirocco",
+  "description": "Brings hot desert winds.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    16,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    30,
+    "Swoop Strike"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    44,
+    "Cyclone Kick"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Skyfall Dive"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "84": {
+  "name": "Scorplet",
+  "types": [
+   "Bug",
+   "Venom"
+  ],
+  "base": [
+   40,
+   60,
+   35,
+   55,
+   40,
+   80
+  ],
+  "abilities": [
+   "Swarm Instinct",
+   "Toxic Barbs"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Fast",
+  "weight": 4.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   85
+  ],
+  "evo_method": "Level",
+  "evo_level": 28,
+  "evo_item": "",
+  "classification": "Young Scorpion",
+  "description": "Hides under flat stones.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Nip Rush"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Molting"
+   ],
+   [
+    12,
+    "Mandible Snap"
+   ],
+   [
+    16,
+    "Toxic Fang"
+   ],
+   [
+    18,
+    "Leech Buzz"
+   ],
+   [
+    24,
+    "Carapace Ram"
+   ],
+   [
+    29,
+    "Sticky Web Trap"
+   ],
+   [
+    30,
+    "Barb Lash"
+   ],
+   [
+    36,
+    "Horn Drill Charge"
+   ],
+   [
+    41,
+    "Scale Dust"
+   ],
+   [
+    44,
+    "Venom Crusher"
+   ],
+   [
+    48,
+    "Swarm Stampede"
+   ],
+   [
+    52,
+    "Plague Lunge"
+   ],
+   [
+    55,
+    "Chitin Shell"
+   ]
+  ]
+ },
+ "85": {
+  "name": "Venosting",
+  "types": [
+   "Bug",
+   "Venom"
+  ],
+  "base": [
+   60,
+   95,
+   55,
+   85,
+   60,
+   130
+  ],
+  "abilities": [
+   "Swarm Instinct",
+   "Toxic Barbs"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Fast",
+  "weight": 48.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Scorpion",
+  "description": "Its sting numbs for hours.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Nip Rush"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Molting"
+   ],
+   [
+    12,
+    "Mandible Snap"
+   ],
+   [
+    16,
+    "Toxic Fang"
+   ],
+   [
+    18,
+    "Leech Buzz"
+   ],
+   [
+    24,
+    "Carapace Ram"
+   ],
+   [
+    29,
+    "Sticky Web Trap"
+   ],
+   [
+    30,
+    "Barb Lash"
+   ],
+   [
+    36,
+    "Horn Drill Charge"
+   ],
+   [
+    41,
+    "Scale Dust"
+   ],
+   [
+    44,
+    "Venom Crusher"
+   ],
+   [
+    48,
+    "Swarm Stampede"
+   ],
+   [
+    52,
+    "Plague Lunge"
+   ],
+   [
+    55,
+    "Chitin Shell"
+   ]
+  ]
+ },
+ "86": {
+  "name": "Cactling",
+  "types": [
+   "Grass",
+   "Earth"
+  ],
+  "base": [
+   60,
+   50,
+   65,
+   35,
+   55,
+   25
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Bedrock"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 9.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   87
+  ],
+  "evo_method": "Level",
+  "evo_level": 28,
+  "evo_item": "",
+  "classification": "Cactus",
+  "description": "Stores water in its body.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Twig Snap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Vine Lash"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Sap Siphon"
+   ],
+   [
+    24,
+    "Leaf Blade Dance"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Root Hammer"
+   ],
+   [
+    41,
+    "Petal Storm"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Timber Crash"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "87": {
+  "name": "Thornox",
+  "types": [
+   "Grass",
+   "Earth"
+  ],
+  "base": [
+   95,
+   80,
+   105,
+   55,
+   90,
+   40
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Bedrock"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 150.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Cactus Ox",
+  "description": "Charges with spiny shoulders.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Twig Snap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Vine Lash"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Sap Siphon"
+   ],
+   [
+    24,
+    "Leaf Blade Dance"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Root Hammer"
+   ],
+   [
+    41,
+    "Petal Storm"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Timber Crash"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "88": {
+  "name": "Emberfen",
+  "types": [
+   "Fire",
+   "Neutral"
+  ],
+  "base": [
+   50,
+   65,
+   50,
+   30,
+   45,
+   60
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Resonant Bond"
+  ],
+  "hidden": "Searing Skin",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 8.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   89
+  ],
+  "evo_method": "Level",
+  "evo_level": 32,
+  "evo_item": "",
+  "classification": "Marsh Flicker",
+  "description": "Its tail flame dances over marshes.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Cinder Nip"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Flame Paw"
+   ],
+   [
+    16,
+    "Headlong Rush"
+   ],
+   [
+    18,
+    "Heat Gust"
+   ],
+   [
+    24,
+    "Blazing Ram"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    30,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Magma Slam"
+   ],
+   [
+    41,
+    "Lava Burst"
+   ],
+   [
+    44,
+    "Full Tackle"
+   ],
+   [
+    48,
+    "Inferno Dive"
+   ],
+   [
+    52,
+    "Reckless Charge"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "89": {
+  "name": "Pyrofen",
+  "types": [
+   "Fire",
+   "Neutral"
+  ],
+  "base": [
+   80,
+   105,
+   80,
+   50,
+   65,
+   95
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Resonant Bond"
+  ],
+  "hidden": "Searing Skin",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 46.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Marsh Blaze",
+  "description": "Lights the swamp at night.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Cinder Nip"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Flame Paw"
+   ],
+   [
+    16,
+    "Headlong Rush"
+   ],
+   [
+    18,
+    "Heat Gust"
+   ],
+   [
+    24,
+    "Blazing Ram"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    30,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Magma Slam"
+   ],
+   [
+    41,
+    "Lava Burst"
+   ],
+   [
+    44,
+    "Full Tackle"
+   ],
+   [
+    48,
+    "Inferno Dive"
+   ],
+   [
+    52,
+    "Reckless Charge"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "90": {
+  "name": "Miragecko",
+  "types": [
+   "Earth"
+  ],
+  "base": [
+   40,
+   60,
+   35,
+   55,
+   40,
+   80
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Wakeful"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 3.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   91
+  ],
+  "evo_method": "Level",
+  "evo_level": 30,
+  "evo_item": "",
+  "classification": "Mirage Gecko",
+  "description": "Blends into shimmering heat.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Seismic Ruin"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "91": {
+  "name": "Illusaur",
+  "types": [
+   "Earth",
+   "Spirit"
+  ],
+  "base": [
+   60,
+   95,
+   55,
+   85,
+   60,
+   130
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Wakeful"
+  ],
+  "hidden": "Bedrock",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 66.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Illusion Lizard",
+  "description": "Creates false oases.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    16,
+    "Phantom Claw"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    30,
+    "Grave Grasp"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    44,
+    "Wraith Strike"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Soul Sacrifice"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "92": {
+  "name": "Sludgeling",
+  "types": [
+   "Venom",
+   "Water"
+  ],
+  "base": [
+   70,
+   40,
+   50,
+   45,
+   60,
+   25
+  ],
+  "abilities": [
+   "Toxic Barbs",
+   "Rain Runner"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 12.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   93
+  ],
+  "evo_method": "Level",
+  "evo_level": 30,
+  "evo_item": "",
+  "classification": "Sludge",
+  "description": "Oozes through polluted ditches.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Acid Drip"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Toxic Coat"
+   ],
+   [
+    12,
+    "Sludge Spit"
+   ],
+   [
+    16,
+    "Bubble Stream"
+   ],
+   [
+    18,
+    "Toxic Fang"
+   ],
+   [
+    24,
+    "Miasma Cloud"
+   ],
+   [
+    29,
+    "Festering Spores"
+   ],
+   [
+    30,
+    "Tidal Pulse"
+   ],
+   [
+    36,
+    "Corrosive Wave"
+   ],
+   [
+    41,
+    "Barb Lash"
+   ],
+   [
+    44,
+    "Deep Surge"
+   ],
+   [
+    48,
+    "Blight Deluge"
+   ],
+   [
+    52,
+    "Maelstrom"
+   ],
+   [
+    55,
+    "Paralytic Gland"
+   ]
+  ]
+ },
+ "93": {
+  "name": "Miretoad",
+  "types": [
+   "Venom",
+   "Water"
+  ],
+  "base": [
+   115,
+   60,
+   80,
+   75,
+   95,
+   40
+  ],
+  "abilities": [
+   "Toxic Barbs",
+   "Rain Runner"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 54.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Mire Toad",
+  "description": "Its skin secretes toxins.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Acid Drip"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Toxic Coat"
+   ],
+   [
+    12,
+    "Sludge Spit"
+   ],
+   [
+    16,
+    "Bubble Stream"
+   ],
+   [
+    18,
+    "Toxic Fang"
+   ],
+   [
+    24,
+    "Miasma Cloud"
+   ],
+   [
+    29,
+    "Festering Spores"
+   ],
+   [
+    30,
+    "Tidal Pulse"
+   ],
+   [
+    36,
+    "Corrosive Wave"
+   ],
+   [
+    41,
+    "Barb Lash"
+   ],
+   [
+    44,
+    "Deep Surge"
+   ],
+   [
+    48,
+    "Blight Deluge"
+   ],
+   [
+    52,
+    "Maelstrom"
+   ],
+   [
+    55,
+    "Paralytic Gland"
+   ]
+  ]
+ },
+ "94": {
+  "name": "Swamproot",
+  "types": [
+   "Grass",
+   "Water"
+  ],
+  "base": [
+   65,
+   40,
+   50,
+   55,
+   60,
+   30
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Water Drinker"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 10.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   95
+  ],
+  "evo_method": "Level",
+  "evo_level": 30,
+  "evo_item": "",
+  "classification": "Root Sprite",
+  "description": "Floats on brackish water.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Seed Pop"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Sap Siphon"
+   ],
+   [
+    16,
+    "Bubble Stream"
+   ],
+   [
+    18,
+    "Vine Lash"
+   ],
+   [
+    24,
+    "Petal Storm"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    30,
+    "Tidal Pulse"
+   ],
+   [
+    36,
+    "Bloom Beam"
+   ],
+   [
+    41,
+    "Leaf Blade Dance"
+   ],
+   [
+    44,
+    "Deep Surge"
+   ],
+   [
+    48,
+    "Verdant Cataclysm"
+   ],
+   [
+    52,
+    "Maelstrom"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "95": {
+  "name": "Mangroveon",
+  "types": [
+   "Grass",
+   "Water"
+  ],
+  "base": [
+   105,
+   60,
+   80,
+   85,
+   95,
+   50
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Water Drinker"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 170.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Mangrove",
+  "description": "Shelters fish among its roots.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Seed Pop"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Sap Siphon"
+   ],
+   [
+    16,
+    "Bubble Stream"
+   ],
+   [
+    18,
+    "Vine Lash"
+   ],
+   [
+    24,
+    "Petal Storm"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    30,
+    "Tidal Pulse"
+   ],
+   [
+    36,
+    "Bloom Beam"
+   ],
+   [
+    41,
+    "Leaf Blade Dance"
+   ],
+   [
+    44,
+    "Deep Surge"
+   ],
+   [
+    48,
+    "Verdant Cataclysm"
+   ],
+   [
+    52,
+    "Maelstrom"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "96": {
+  "name": "Crocolith",
+  "types": [
+   "Water",
+   "Earth"
+  ],
+  "base": [
+   50,
+   75,
+   50,
+   35,
+   40,
+   60
+  ],
+  "abilities": [
+   "Regrowth",
+   "Stout Heart"
+  ],
+  "hidden": "Rain Runner",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 30.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   97
+  ],
+  "evo_method": "Level",
+  "evo_level": 34,
+  "evo_item": "",
+  "classification": "Stone Croc",
+  "description": "Basks like a floating log.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "97": {
+  "name": "Deltagor",
+  "types": [
+   "Water",
+   "Earth"
+  ],
+  "base": [
+   75,
+   120,
+   75,
+   55,
+   65,
+   95
+  ],
+  "abilities": [
+   "Regrowth",
+   "Stout Heart"
+  ],
+  "hidden": "Rain Runner",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 280.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Delta Croc",
+  "description": "Rules river mouths.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Splash Strike"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Fin Slash"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Bubble Stream"
+   ],
+   [
+    24,
+    "Surf Kick"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Breaker Crash"
+   ],
+   [
+    41,
+    "Tidal Pulse"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Abyssal Plunge"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "98": {
+  "name": "Bonelet",
+  "types": [
+   "Spirit",
+   "Earth"
+  ],
+  "base": [
+   65,
+   50,
+   60,
+   35,
+   55,
+   25
+  ],
+  "abilities": [
+   "Wakeful",
+   "Strong Jaws"
+  ],
+  "hidden": "Night Eyes",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 5.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   99
+  ],
+  "evo_method": "Level",
+  "evo_level": 30,
+  "evo_item": "",
+  "classification": "Little Bone",
+  "description": "Wears an old skull as a hat.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Shade Flick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Phantom Claw"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Eerie Whisper"
+   ],
+   [
+    24,
+    "Grave Grasp"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Wraith Strike"
+   ],
+   [
+    41,
+    "Soul Drain"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Soul Sacrifice"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "99": {
+  "name": "Ossigon",
+  "types": [
+   "Spirit",
+   "Earth"
+  ],
+  "base": [
+   100,
+   75,
+   105,
+   55,
+   90,
+   40
+  ],
+  "abilities": [
+   "Wakeful",
+   "Strong Jaws"
+  ],
+  "hidden": "Night Eyes",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 70.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Bone Guardian",
+  "description": "Watches over buried ruins.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Shade Flick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Phantom Claw"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Eerie Whisper"
+   ],
+   [
+    24,
+    "Grave Grasp"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Wraith Strike"
+   ],
+   [
+    41,
+    "Soul Drain"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Soul Sacrifice"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "100": {
+  "name": "Tombryn",
+  "types": [
+   "Spirit",
+   "Stone"
+  ],
+  "base": [
+   105,
+   90,
+   105,
+   65,
+   90,
+   45
+  ],
+  "abilities": [
+   "Wraith Form",
+   "Bedrock"
+  ],
+  "hidden": "Foresight",
+  "catch_rate": 45,
+  "base_exp": 180,
+  "growth": "Medium Fast",
+  "weight": 230.0,
+  "male": -1,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Tomb Guardian",
+  "description": "Wakes when a tomb is disturbed.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Shade Flick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Phantom Claw"
+   ],
+   [
+    16,
+    "Shard Slash"
+   ],
+   [
+    18,
+    "Eerie Whisper"
+   ],
+   [
+    24,
+    "Grave Grasp"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    30,
+    "Rock Ram"
+   ],
+   [
+    36,
+    "Wraith Strike"
+   ],
+   [
+    41,
+    "Soul Drain"
+   ],
+   [
+    44,
+    "Boulder Drop"
+   ],
+   [
+    48,
+    "Soul Sacrifice"
+   ],
+   [
+    52,
+    "Mountain Breaker"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "101": {
+  "name": "Cerebit",
+  "types": [
+   "Psychic"
+  ],
+  "base": [
+   40,
+   35,
+   40,
+   65,
+   55,
+   55
+  ],
+  "abilities": [
+   "Foresight",
+   "Night Eyes"
+  ],
+  "hidden": "Gale Rider",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 4.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   102
+  ],
+  "evo_method": "Level",
+  "evo_level": 18,
+  "evo_item": "",
+  "classification": "Thinker",
+  "description": "Hums while it thinks.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Brain Ping"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Dream Ripple"
+   ],
+   [
+    18,
+    "Mind Edge"
+   ],
+   [
+    24,
+    "Prism Thought"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Mindstorm"
+   ],
+   [
+    41,
+    "Psi Headbutt"
+   ],
+   [
+    48,
+    "Cosmic Insight"
+   ],
+   [
+    52,
+    "Telekinetic Slam"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "102": {
+  "name": "Synaphex",
+  "types": [
+   "Psychic"
+  ],
+  "base": [
+   55,
+   45,
+   50,
+   90,
+   75,
+   75
+  ],
+  "abilities": [
+   "Foresight",
+   "Night Eyes"
+  ],
+  "hidden": "Gale Rider",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 25.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   103
+  ],
+  "evo_method": "Level",
+  "evo_level": 36,
+  "evo_item": "",
+  "classification": "Synapse",
+  "description": "Links minds with tiny sparks of thought.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Brain Ping"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Dream Ripple"
+   ],
+   [
+    18,
+    "Mind Edge"
+   ],
+   [
+    24,
+    "Prism Thought"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Mindstorm"
+   ],
+   [
+    41,
+    "Psi Headbutt"
+   ],
+   [
+    48,
+    "Cosmic Insight"
+   ],
+   [
+    52,
+    "Telekinetic Slam"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "103": {
+  "name": "Oracline",
+  "types": [
+   "Psychic",
+   "Spirit"
+  ],
+  "base": [
+   75,
+   60,
+   65,
+   115,
+   100,
+   95
+  ],
+  "abilities": [
+   "Foresight",
+   "Night Eyes"
+  ],
+  "hidden": "Gale Rider",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 40.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Oracle",
+  "description": "Speaks in riddles about the past.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Brain Ping"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Dream Ripple"
+   ],
+   [
+    16,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Mind Edge"
+   ],
+   [
+    24,
+    "Prism Thought"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    30,
+    "Soul Drain"
+   ],
+   [
+    36,
+    "Mindstorm"
+   ],
+   [
+    41,
+    "Psi Headbutt"
+   ],
+   [
+    44,
+    "Spectral Orb"
+   ],
+   [
+    48,
+    "Cosmic Insight"
+   ],
+   [
+    52,
+    "Requiem Surge"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "104": {
+  "name": "Glimcat",
+  "types": [
+   "Neutral"
+  ],
+  "base": [
+   40,
+   50,
+   35,
+   45,
+   35,
+   65
+  ],
+  "abilities": [
+   "Wakeful",
+   "Foresight"
+  ],
+  "hidden": "Clear Mind",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 4.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   105
+  ],
+  "evo_method": "Level",
+  "evo_level": 20,
+  "evo_item": "",
+  "classification": "Glim Cat",
+  "description": "Its eyes shine in alleyways.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Headlong Rush"
+   ],
+   [
+    18,
+    "Echo Cry"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Tail Sweep"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    36,
+    "Full Tackle"
+   ],
+   [
+    41,
+    "Pulse Wave"
+   ],
+   [
+    48,
+    "Reckless Charge"
+   ],
+   [
+    52,
+    "Overload Roar"
+   ]
+  ]
+ },
+ "105": {
+  "name": "Runecat",
+  "types": [
+   "Neutral",
+   "Spirit"
+  ],
+  "base": [
+   50,
+   70,
+   45,
+   60,
+   50,
+   95
+  ],
+  "abilities": [
+   "Wakeful",
+   "Foresight"
+  ],
+  "hidden": "Clear Mind",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 14.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   106
+  ],
+  "evo_method": "Level",
+  "evo_level": 38,
+  "evo_item": "",
+  "classification": "Rune Cat",
+  "description": "Runes appear on its fur at night.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Headlong Rush"
+   ],
+   [
+    16,
+    "Phantom Claw"
+   ],
+   [
+    18,
+    "Echo Cry"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Tail Sweep"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    30,
+    "Grave Grasp"
+   ],
+   [
+    36,
+    "Full Tackle"
+   ],
+   [
+    41,
+    "Pulse Wave"
+   ],
+   [
+    44,
+    "Wraith Strike"
+   ],
+   [
+    48,
+    "Reckless Charge"
+   ],
+   [
+    52,
+    "Soul Sacrifice"
+   ]
+  ]
+ },
+ "106": {
+  "name": "Hexlyn",
+  "types": [
+   "Psychic",
+   "Spirit"
+  ],
+  "base": [
+   70,
+   90,
+   60,
+   80,
+   65,
+   125
+  ],
+  "abilities": [
+   "Wakeful",
+   "Foresight"
+  ],
+  "hidden": "Clear Mind",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 32.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Hex Cat",
+  "description": "Weaves charms with its twin tails.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Thought Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Mind Edge"
+   ],
+   [
+    16,
+    "Phantom Claw"
+   ],
+   [
+    18,
+    "Dream Ripple"
+   ],
+   [
+    24,
+    "Psi Headbutt"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    30,
+    "Grave Grasp"
+   ],
+   [
+    36,
+    "Force Crush"
+   ],
+   [
+    41,
+    "Prism Thought"
+   ],
+   [
+    44,
+    "Wraith Strike"
+   ],
+   [
+    48,
+    "Telekinetic Slam"
+   ],
+   [
+    52,
+    "Soul Sacrifice"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "107": {
+  "name": "Dollit",
+  "types": [
+   "Spirit"
+  ],
+  "base": [
+   45,
+   35,
+   40,
+   70,
+   50,
+   60
+  ],
+  "abilities": [
+   "Wakeful",
+   "Gale Rider"
+  ],
+  "hidden": "Night Eyes",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 1.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   108
+  ],
+  "evo_method": "Level",
+  "evo_level": 28,
+  "evo_item": "",
+  "classification": "Doll",
+  "description": "An old doll that moves when unwatched.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Wisp Flame"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Phantom Claw"
+   ],
+   [
+    24,
+    "Soul Drain"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Spectral Orb"
+   ],
+   [
+    41,
+    "Grave Grasp"
+   ],
+   [
+    48,
+    "Requiem Surge"
+   ],
+   [
+    52,
+    "Soul Sacrifice"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "108": {
+  "name": "Marionox",
+  "types": [
+   "Spirit",
+   "Psychic"
+  ],
+  "base": [
+   70,
+   55,
+   65,
+   115,
+   80,
+   90
+  ],
+  "abilities": [
+   "Wakeful",
+   "Gale Rider"
+  ],
+  "hidden": "Night Eyes",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 12.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Marionette",
+  "description": "Pulls invisible strings.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Wisp Flame"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Eerie Whisper"
+   ],
+   [
+    16,
+    "Dream Ripple"
+   ],
+   [
+    18,
+    "Phantom Claw"
+   ],
+   [
+    24,
+    "Soul Drain"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    30,
+    "Prism Thought"
+   ],
+   [
+    36,
+    "Spectral Orb"
+   ],
+   [
+    41,
+    "Grave Grasp"
+   ],
+   [
+    44,
+    "Mindstorm"
+   ],
+   [
+    48,
+    "Requiem Surge"
+   ],
+   [
+    52,
+    "Cosmic Insight"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "109": {
+  "name": "Tickit",
+  "types": [
+   "Neutral",
+   "Psychic"
+  ],
+  "base": [
+   50,
+   55,
+   55,
+   50,
+   50,
+   50
+  ],
+  "abilities": [
+   "Clear Mind",
+   "Keen Eye"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 6.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   110
+  ],
+  "evo_method": "Level",
+  "evo_level": 32,
+  "evo_item": "",
+  "classification": "Clockwork",
+  "description": "Ticks in perfect time.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Headlong Rush"
+   ],
+   [
+    16,
+    "Mind Edge"
+   ],
+   [
+    18,
+    "Echo Cry"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Tail Sweep"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    30,
+    "Psi Headbutt"
+   ],
+   [
+    36,
+    "Full Tackle"
+   ],
+   [
+    41,
+    "Pulse Wave"
+   ],
+   [
+    44,
+    "Force Crush"
+   ],
+   [
+    48,
+    "Reckless Charge"
+   ],
+   [
+    52,
+    "Telekinetic Slam"
+   ]
+  ]
+ },
+ "110": {
+  "name": "Chronowl",
+  "types": [
+   "Psychic",
+   "Wind"
+  ],
+  "base": [
+   75,
+   85,
+   85,
+   80,
+   80,
+   80
+  ],
+  "abilities": [
+   "Clear Mind",
+   "Keen Eye"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 21.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Time Owl",
+  "description": "Never forgets an hour.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Thought Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Mind Edge"
+   ],
+   [
+    16,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Dream Ripple"
+   ],
+   [
+    24,
+    "Psi Headbutt"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    30,
+    "Swoop Strike"
+   ],
+   [
+    36,
+    "Force Crush"
+   ],
+   [
+    41,
+    "Prism Thought"
+   ],
+   [
+    44,
+    "Cyclone Kick"
+   ],
+   [
+    48,
+    "Telekinetic Slam"
+   ],
+   [
+    52,
+    "Skyfall Dive"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "111": {
+  "name": "Voltbit",
+  "types": [
+   "Thunder"
+  ],
+  "base": [
+   35,
+   50,
+   35,
+   45,
+   35,
+   70
+  ],
+  "abilities": [
+   "Lightning Rod Horns",
+   "Fighting Spirit"
+  ],
+  "hidden": "Fleet Start",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 6.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   112
+  ],
+  "evo_method": "Level",
+  "evo_level": 22,
+  "evo_item": "",
+  "classification": "Volt Bit",
+  "description": "Chews on loose cables.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Zap Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Shock Claw"
+   ],
+   [
+    18,
+    "Arc Spark"
+   ],
+   [
+    24,
+    "Volt Kick"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Lightning Tackle"
+   ],
+   [
+    41,
+    "Charge Beam Lance"
+   ],
+   [
+    48,
+    "Thunderhead Crash"
+   ],
+   [
+    52,
+    "Sky Sunder"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "112": {
+  "name": "Amprex",
+  "types": [
+   "Thunder"
+  ],
+  "base": [
+   50,
+   70,
+   45,
+   60,
+   50,
+   95
+  ],
+  "abilities": [
+   "Lightning Rod Horns",
+   "Fighting Spirit"
+  ],
+  "hidden": "Fleet Start",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 48.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   113
+  ],
+  "evo_method": "Level",
+  "evo_level": 38,
+  "evo_item": "",
+  "classification": "Amp",
+  "description": "Draws power from street lamps.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Zap Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Shock Claw"
+   ],
+   [
+    18,
+    "Arc Spark"
+   ],
+   [
+    24,
+    "Volt Kick"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Lightning Tackle"
+   ],
+   [
+    41,
+    "Charge Beam Lance"
+   ],
+   [
+    48,
+    "Thunderhead Crash"
+   ],
+   [
+    52,
+    "Sky Sunder"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "113": {
+  "name": "Dynavolt",
+  "types": [
+   "Thunder",
+   "Brawl"
+  ],
+  "base": [
+   65,
+   90,
+   60,
+   80,
+   65,
+   130
+  ],
+  "abilities": [
+   "Lightning Rod Horns",
+   "Fighting Spirit"
+  ],
+  "hidden": "Fleet Start",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 110.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Dynamo",
+  "description": "Punches with charged fists.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Zap Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Shock Claw"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Arc Spark"
+   ],
+   [
+    24,
+    "Volt Kick"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Lightning Tackle"
+   ],
+   [
+    41,
+    "Charge Beam Lance"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Thunderhead Crash"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "114": {
+  "name": "Smoglet",
+  "types": [
+   "Venom"
+  ],
+  "base": [
+   45,
+   35,
+   40,
+   70,
+   50,
+   60
+  ],
+  "abilities": [
+   "Fresh Molt",
+   "Intimidating Presence"
+  ],
+  "hidden": "Toxic Barbs",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 1.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   115
+  ],
+  "evo_method": "Level",
+  "evo_level": 40,
+  "evo_item": "",
+  "classification": "Smog",
+  "description": "Gathers around chimneys.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Acid Drip"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Toxic Coat"
+   ],
+   [
+    12,
+    "Sludge Spit"
+   ],
+   [
+    18,
+    "Toxic Fang"
+   ],
+   [
+    24,
+    "Miasma Cloud"
+   ],
+   [
+    29,
+    "Festering Spores"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Corrosive Wave"
+   ],
+   [
+    41,
+    "Barb Lash"
+   ],
+   [
+    48,
+    "Blight Deluge"
+   ],
+   [
+    52,
+    "Plague Lunge"
+   ],
+   [
+    55,
+    "Paralytic Gland"
+   ]
+  ]
+ },
+ "115": {
+  "name": "Fumewyrm",
+  "types": [
+   "Venom",
+   "Dragon"
+  ],
+  "base": [
+   70,
+   55,
+   65,
+   115,
+   80,
+   90
+  ],
+  "abilities": [
+   "Fresh Molt",
+   "Intimidating Presence"
+  ],
+  "hidden": "Toxic Barbs",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Slow",
+  "weight": 44.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Fume Wyrm",
+  "description": "Its breath clouds whole streets.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Acid Drip"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Toxic Coat"
+   ],
+   [
+    12,
+    "Sludge Spit"
+   ],
+   [
+    16,
+    "Drake Pulse Ring"
+   ],
+   [
+    18,
+    "Toxic Fang"
+   ],
+   [
+    24,
+    "Miasma Cloud"
+   ],
+   [
+    29,
+    "Festering Spores"
+   ],
+   [
+    30,
+    "Elder Flare"
+   ],
+   [
+    36,
+    "Corrosive Wave"
+   ],
+   [
+    41,
+    "Barb Lash"
+   ],
+   [
+    44,
+    "Wyrm Torrent"
+   ],
+   [
+    48,
+    "Blight Deluge"
+   ],
+   [
+    52,
+    "Primordial Nova"
+   ],
+   [
+    55,
+    "Paralytic Gland"
+   ]
+  ]
+ },
+ "116": {
+  "name": "Scrapup",
+  "types": [
+   "Earth",
+   "Neutral"
+  ],
+  "base": [
+   55,
+   70,
+   50,
+   35,
+   45,
+   55
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Thick Fleece"
+  ],
+  "hidden": "Venom Proof",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 18.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   117
+  ],
+  "evo_method": "Level",
+  "evo_level": 26,
+  "evo_item": "",
+  "classification": "Scrap Pup",
+  "description": "Collects bits of rubble.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    16,
+    "Headlong Rush"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    30,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    44,
+    "Full Tackle"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Reckless Charge"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "117": {
+  "name": "Rubblehound",
+  "types": [
+   "Earth",
+   "Neutral"
+  ],
+  "base": [
+   80,
+   115,
+   80,
+   50,
+   70,
+   90
+  ],
+  "abilities": [
+   "Strong Jaws",
+   "Thick Fleece"
+  ],
+  "hidden": "Venom Proof",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 85.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Rubble Hound",
+  "description": "Sniffs out survivors in ruins.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    16,
+    "Headlong Rush"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    30,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    44,
+    "Full Tackle"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Reckless Charge"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "118": {
+  "name": "Luxbyte",
+  "types": [
+   "Thunder",
+   "Psychic"
+  ],
+  "base": [
+   45,
+   30,
+   40,
+   70,
+   50,
+   55
+  ],
+  "abilities": [
+   "Static Coat",
+   "Clear Mind"
+  ],
+  "hidden": "Quick Feet",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 3.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   119
+  ],
+  "evo_method": "Level",
+  "evo_level": 30,
+  "evo_item": "",
+  "classification": "Light Byte",
+  "description": "Flickers like a faulty screen.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Static Flick"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Arc Spark"
+   ],
+   [
+    16,
+    "Dream Ripple"
+   ],
+   [
+    18,
+    "Shock Claw"
+   ],
+   [
+    24,
+    "Charge Beam Lance"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    30,
+    "Prism Thought"
+   ],
+   [
+    36,
+    "Storm Discharge"
+   ],
+   [
+    41,
+    "Volt Kick"
+   ],
+   [
+    44,
+    "Mindstorm"
+   ],
+   [
+    48,
+    "Sky Sunder"
+   ],
+   [
+    52,
+    "Cosmic Insight"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "119": {
+  "name": "Circuita",
+  "types": [
+   "Thunder",
+   "Psychic"
+  ],
+  "base": [
+   70,
+   45,
+   65,
+   115,
+   80,
+   90
+  ],
+  "abilities": [
+   "Static Coat",
+   "Clear Mind"
+  ],
+  "hidden": "Quick Feet",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 36.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Circuit",
+  "description": "Processes thoughts as signals.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Static Flick"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Arc Spark"
+   ],
+   [
+    16,
+    "Dream Ripple"
+   ],
+   [
+    18,
+    "Shock Claw"
+   ],
+   [
+    24,
+    "Charge Beam Lance"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    30,
+    "Prism Thought"
+   ],
+   [
+    36,
+    "Storm Discharge"
+   ],
+   [
+    41,
+    "Volt Kick"
+   ],
+   [
+    44,
+    "Mindstorm"
+   ],
+   [
+    48,
+    "Sky Sunder"
+   ],
+   [
+    52,
+    "Cosmic Insight"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "120": {
+  "name": "Synthra",
+  "types": [
+   "Psychic",
+   "Thunder"
+  ],
+  "base": [
+   85,
+   65,
+   80,
+   140,
+   100,
+   110
+  ],
+  "abilities": [
+   "Foresight",
+   "Lightning Rod Horns"
+  ],
+  "hidden": "Gale Rider",
+  "catch_rate": 45,
+  "base_exp": 180,
+  "growth": "Medium Fast",
+  "weight": 60.0,
+  "male": -1,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Artificial",
+  "description": "A rare Aevon created by people.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Brain Ping"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Dream Ripple"
+   ],
+   [
+    16,
+    "Arc Spark"
+   ],
+   [
+    18,
+    "Mind Edge"
+   ],
+   [
+    24,
+    "Prism Thought"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    30,
+    "Charge Beam Lance"
+   ],
+   [
+    36,
+    "Mindstorm"
+   ],
+   [
+    41,
+    "Psi Headbutt"
+   ],
+   [
+    44,
+    "Storm Discharge"
+   ],
+   [
+    48,
+    "Cosmic Insight"
+   ],
+   [
+    52,
+    "Sky Sunder"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "121": {
+  "name": "Snobun",
+  "types": [
+   "Frost"
+  ],
+  "base": [
+   45,
+   60,
+   40,
+   50,
+   40,
+   75
+  ],
+  "abilities": [
+   "Thick Fleece",
+   "Gale Rider"
+  ],
+  "hidden": "Rimed Hide",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 4.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   122
+  ],
+  "evo_method": "Level",
+  "evo_level": 30,
+  "evo_item": "",
+  "classification": "Snow Bunny",
+  "description": "Hops across fresh snow.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Icicle Flick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Snow Veil"
+   ],
+   [
+    12,
+    "Frost Bite"
+   ],
+   [
+    18,
+    "Chill Wind"
+   ],
+   [
+    24,
+    "Sleet Spear"
+   ],
+   [
+    29,
+    "Numbing Mist"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Glacier Hammer"
+   ],
+   [
+    41,
+    "Rime Ray"
+   ],
+   [
+    48,
+    "Avalanche Rush"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ],
+   [
+    55,
+    "Hoarfrost Guard"
+   ]
+  ]
+ },
+ "122": {
+  "name": "Glacihare",
+  "types": [
+   "Frost",
+   "Wind"
+  ],
+  "base": [
+   70,
+   90,
+   60,
+   80,
+   65,
+   120
+  ],
+  "abilities": [
+   "Thick Fleece",
+   "Gale Rider"
+  ],
+  "hidden": "Rimed Hide",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 26.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Glacier Hare",
+  "description": "Sprints on the north wind.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Icicle Flick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Snow Veil"
+   ],
+   [
+    12,
+    "Frost Bite"
+   ],
+   [
+    16,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Chill Wind"
+   ],
+   [
+    24,
+    "Sleet Spear"
+   ],
+   [
+    29,
+    "Numbing Mist"
+   ],
+   [
+    30,
+    "Swoop Strike"
+   ],
+   [
+    36,
+    "Glacier Hammer"
+   ],
+   [
+    41,
+    "Rime Ray"
+   ],
+   [
+    44,
+    "Cyclone Kick"
+   ],
+   [
+    48,
+    "Avalanche Rush"
+   ],
+   [
+    52,
+    "Skyfall Dive"
+   ],
+   [
+    55,
+    "Hoarfrost Guard"
+   ]
+  ]
+ },
+ "123": {
+  "name": "Cubice",
+  "types": [
+   "Frost"
+  ],
+  "base": [
+   45,
+   70,
+   45,
+   35,
+   40,
+   55
+  ],
+  "abilities": [
+   "Stout Heart",
+   "Intimidating Presence"
+  ],
+  "hidden": "Snow Cloak",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 25.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   124
+  ],
+  "evo_method": "Level",
+  "evo_level": 34,
+  "evo_item": "",
+  "classification": "Ice Cub",
+  "description": "Rolls snow into balls.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Icicle Flick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Snow Veil"
+   ],
+   [
+    12,
+    "Frost Bite"
+   ],
+   [
+    18,
+    "Chill Wind"
+   ],
+   [
+    24,
+    "Sleet Spear"
+   ],
+   [
+    29,
+    "Numbing Mist"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Glacier Hammer"
+   ],
+   [
+    41,
+    "Rime Ray"
+   ],
+   [
+    48,
+    "Avalanche Rush"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ],
+   [
+    55,
+    "Hoarfrost Guard"
+   ]
+  ]
+ },
+ "124": {
+  "name": "Ursafrost",
+  "types": [
+   "Frost",
+   "Brawl"
+  ],
+  "base": [
+   75,
+   105,
+   75,
+   55,
+   65,
+   90
+  ],
+  "abilities": [
+   "Stout Heart",
+   "Intimidating Presence"
+  ],
+  "hidden": "Snow Cloak",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 320.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Frost Bear",
+  "description": "Wrestles rivals on ice.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Icicle Flick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Snow Veil"
+   ],
+   [
+    12,
+    "Frost Bite"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Chill Wind"
+   ],
+   [
+    24,
+    "Sleet Spear"
+   ],
+   [
+    29,
+    "Numbing Mist"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Glacier Hammer"
+   ],
+   [
+    41,
+    "Rime Ray"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Avalanche Rush"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Hoarfrost Guard"
+   ]
+  ]
+ },
+ "125": {
+  "name": "Tusklet",
+  "types": [
+   "Frost"
+  ],
+  "base": [
+   55,
+   75,
+   55,
+   35,
+   45,
+   35
+  ],
+  "abilities": [
+   "Rimed Hide",
+   "Sand Stalker"
+  ],
+  "hidden": "Thick Fleece",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 40.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   126
+  ],
+  "evo_method": "Level",
+  "evo_level": 36,
+  "evo_item": "",
+  "classification": "Tusk Calf",
+  "description": "Its tusks are tiny icicles.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Icicle Flick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Snow Veil"
+   ],
+   [
+    12,
+    "Frost Bite"
+   ],
+   [
+    18,
+    "Chill Wind"
+   ],
+   [
+    24,
+    "Sleet Spear"
+   ],
+   [
+    29,
+    "Numbing Mist"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Glacier Hammer"
+   ],
+   [
+    41,
+    "Rime Ray"
+   ],
+   [
+    48,
+    "Avalanche Rush"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ],
+   [
+    55,
+    "Hoarfrost Guard"
+   ]
+  ]
+ },
+ "126": {
+  "name": "Mammorime",
+  "types": [
+   "Frost",
+   "Earth"
+  ],
+  "base": [
+   85,
+   125,
+   85,
+   55,
+   70,
+   55
+  ],
+  "abilities": [
+   "Rimed Hide",
+   "Sand Stalker"
+  ],
+  "hidden": "Thick Fleece",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 450.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Mammoth",
+  "description": "Ploughs through drifts.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Icicle Flick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Snow Veil"
+   ],
+   [
+    12,
+    "Frost Bite"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Chill Wind"
+   ],
+   [
+    24,
+    "Sleet Spear"
+   ],
+   [
+    29,
+    "Numbing Mist"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Glacier Hammer"
+   ],
+   [
+    41,
+    "Rime Ray"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Avalanche Rush"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Hoarfrost Guard"
+   ]
+  ]
+ },
+ "127": {
+  "name": "Chillimp",
+  "types": [
+   "Frost"
+  ],
+  "base": [
+   50,
+   35,
+   45,
+   70,
+   55,
+   55
+  ],
+  "abilities": [
+   "Snow Cloak",
+   "Night Eyes"
+  ],
+  "hidden": "Stout Heart",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 6.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   128
+  ],
+  "evo_method": "Level",
+  "evo_level": 32,
+  "evo_item": "",
+  "classification": "Chill Imp",
+  "description": "Freezes puddles as a prank.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Snow Puff"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Snow Veil"
+   ],
+   [
+    12,
+    "Chill Wind"
+   ],
+   [
+    18,
+    "Frost Bite"
+   ],
+   [
+    24,
+    "Rime Ray"
+   ],
+   [
+    29,
+    "Numbing Mist"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Polar Blast"
+   ],
+   [
+    41,
+    "Sleet Spear"
+   ],
+   [
+    48,
+    "Absolute Winter"
+   ],
+   [
+    52,
+    "Avalanche Rush"
+   ],
+   [
+    55,
+    "Hoarfrost Guard"
+   ]
+  ]
+ },
+ "128": {
+  "name": "Aurorune",
+  "types": [
+   "Frost",
+   "Spirit"
+  ],
+  "base": [
+   75,
+   50,
+   70,
+   110,
+   90,
+   90
+  ],
+  "abilities": [
+   "Snow Cloak",
+   "Night Eyes"
+  ],
+  "hidden": "Stout Heart",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 8.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Aurora Sprite",
+  "description": "Appears under northern lights.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Snow Puff"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Snow Veil"
+   ],
+   [
+    12,
+    "Chill Wind"
+   ],
+   [
+    16,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Frost Bite"
+   ],
+   [
+    24,
+    "Rime Ray"
+   ],
+   [
+    29,
+    "Numbing Mist"
+   ],
+   [
+    30,
+    "Soul Drain"
+   ],
+   [
+    36,
+    "Polar Blast"
+   ],
+   [
+    41,
+    "Sleet Spear"
+   ],
+   [
+    44,
+    "Spectral Orb"
+   ],
+   [
+    48,
+    "Absolute Winter"
+   ],
+   [
+    52,
+    "Requiem Surge"
+   ],
+   [
+    55,
+    "Hoarfrost Guard"
+   ]
+  ]
+ },
+ "129": {
+  "name": "Peakid",
+  "types": [
+   "Neutral",
+   "Earth"
+  ],
+  "base": [
+   45,
+   70,
+   45,
+   35,
+   40,
+   55
+  ],
+  "abilities": [
+   "Stout Heart",
+   "Intimidating Presence"
+  ],
+  "hidden": "Sand Stalker",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 16.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   130
+  ],
+  "evo_method": "Level",
+  "evo_level": 20,
+  "evo_item": "",
+  "classification": "Mountain Kid",
+  "description": "Climbs sheer slopes.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Headlong Rush"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Echo Cry"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Tail Sweep"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Full Tackle"
+   ],
+   [
+    41,
+    "Pulse Wave"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Reckless Charge"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ]
+  ]
+ },
+ "130": {
+  "name": "Capramount",
+  "types": [
+   "Earth",
+   "Brawl"
+  ],
+  "base": [
+   75,
+   105,
+   75,
+   55,
+   65,
+   90
+  ],
+  "abilities": [
+   "Stout Heart",
+   "Intimidating Presence"
+  ],
+  "hidden": "Sand Stalker",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 90.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Mountain Goat",
+  "description": "Butts heads on cliff edges.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "131": {
+  "name": "Snowl",
+  "types": [
+   "Wind",
+   "Frost"
+  ],
+  "base": [
+   35,
+   55,
+   40,
+   50,
+   40,
+   80
+  ],
+  "abilities": [
+   "Sharp Talons",
+   "Stout Heart"
+  ],
+  "hidden": "Updraft",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 3.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   132
+  ],
+  "evo_method": "Level",
+  "evo_level": 28,
+  "evo_item": "",
+  "classification": "Snow Owlet",
+  "description": "Huddles in frosty pines.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    16,
+    "Frost Bite"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    30,
+    "Sleet Spear"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    44,
+    "Glacier Hammer"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "Avalanche Rush"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "132": {
+  "name": "Boreowl",
+  "types": [
+   "Wind",
+   "Frost"
+  ],
+  "base": [
+   55,
+   90,
+   60,
+   80,
+   65,
+   125
+  ],
+  "abilities": [
+   "Sharp Talons",
+   "Stout Heart"
+  ],
+  "hidden": "Updraft",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 24.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Boreal Owl",
+  "description": "Flies without a sound.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Gust Peck"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Wing Cutter"
+   ],
+   [
+    16,
+    "Frost Bite"
+   ],
+   [
+    18,
+    "Feather Volley"
+   ],
+   [
+    24,
+    "Swoop Strike"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    30,
+    "Sleet Spear"
+   ],
+   [
+    36,
+    "Cyclone Kick"
+   ],
+   [
+    41,
+    "Jet Stream"
+   ],
+   [
+    44,
+    "Glacier Hammer"
+   ],
+   [
+    48,
+    "Skyfall Dive"
+   ],
+   [
+    52,
+    "Avalanche Rush"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "133": {
+  "name": "Frostit",
+  "types": [
+   "Bug",
+   "Frost"
+  ],
+  "base": [
+   50,
+   30,
+   45,
+   70,
+   55,
+   60
+  ],
+  "abilities": [
+   "Swarm Instinct",
+   "Rimed Hide"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Fast",
+  "weight": 2.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   134
+  ],
+  "evo_method": "Level",
+  "evo_level": 26,
+  "evo_item": "",
+  "classification": "Frost Mite",
+  "description": "Survives deep freezes.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Silk Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Molting"
+   ],
+   [
+    12,
+    "Leech Buzz"
+   ],
+   [
+    16,
+    "Chill Wind"
+   ],
+   [
+    18,
+    "Mandible Snap"
+   ],
+   [
+    24,
+    "Scale Dust"
+   ],
+   [
+    29,
+    "Sticky Web Trap"
+   ],
+   [
+    30,
+    "Rime Ray"
+   ],
+   [
+    36,
+    "Droning Pulse"
+   ],
+   [
+    41,
+    "Carapace Ram"
+   ],
+   [
+    44,
+    "Polar Blast"
+   ],
+   [
+    48,
+    "Hive Fury"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ],
+   [
+    55,
+    "Chitin Shell"
+   ]
+  ]
+ },
+ "134": {
+  "name": "Cryomoth",
+  "types": [
+   "Bug",
+   "Frost"
+  ],
+  "base": [
+   75,
+   50,
+   70,
+   110,
+   85,
+   95
+  ],
+  "abilities": [
+   "Swarm Instinct",
+   "Rimed Hide"
+  ],
+  "hidden": "Fresh Molt",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Fast",
+  "weight": 14.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Cryo Moth",
+  "description": "Scatters icy scales.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Silk Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Molting"
+   ],
+   [
+    12,
+    "Leech Buzz"
+   ],
+   [
+    16,
+    "Chill Wind"
+   ],
+   [
+    18,
+    "Mandible Snap"
+   ],
+   [
+    24,
+    "Scale Dust"
+   ],
+   [
+    29,
+    "Sticky Web Trap"
+   ],
+   [
+    30,
+    "Rime Ray"
+   ],
+   [
+    36,
+    "Droning Pulse"
+   ],
+   [
+    41,
+    "Carapace Ram"
+   ],
+   [
+    44,
+    "Polar Blast"
+   ],
+   [
+    48,
+    "Hive Fury"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ],
+   [
+    55,
+    "Chitin Shell"
+   ]
+  ]
+ },
+ "135": {
+  "name": "Fluffawn",
+  "types": [
+   "Neutral",
+   "Frost"
+  ],
+  "base": [
+   65,
+   40,
+   45,
+   50,
+   60,
+   30
+  ],
+  "abilities": [
+   "Thick Fleece",
+   "Snow Cloak"
+  ],
+  "hidden": "Resonant Bond",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 12.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   136
+  ],
+  "evo_method": "Level",
+  "evo_level": 32,
+  "evo_item": "",
+  "classification": "Snow Fawn",
+  "description": "Its fluff traps warmth.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Echo Cry"
+   ],
+   [
+    16,
+    "Chill Wind"
+   ],
+   [
+    18,
+    "Headlong Rush"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Pulse Wave"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    30,
+    "Rime Ray"
+   ],
+   [
+    36,
+    "Grand Chorus"
+   ],
+   [
+    41,
+    "Tail Sweep"
+   ],
+   [
+    44,
+    "Polar Blast"
+   ],
+   [
+    48,
+    "Overload Roar"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ]
+  ]
+ },
+ "136": {
+  "name": "Tundrane",
+  "types": [
+   "Neutral",
+   "Frost"
+  ],
+  "base": [
+   105,
+   65,
+   75,
+   80,
+   95,
+   45
+  ],
+  "abilities": [
+   "Thick Fleece",
+   "Snow Cloak"
+  ],
+  "hidden": "Resonant Bond",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 105.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Tundra Deer",
+  "description": "Leads herds through blizzards.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Echo Cry"
+   ],
+   [
+    16,
+    "Chill Wind"
+   ],
+   [
+    18,
+    "Headlong Rush"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Pulse Wave"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    30,
+    "Rime Ray"
+   ],
+   [
+    36,
+    "Grand Chorus"
+   ],
+   [
+    41,
+    "Tail Sweep"
+   ],
+   [
+    44,
+    "Polar Blast"
+   ],
+   [
+    48,
+    "Overload Roar"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ]
+  ]
+ },
+ "137": {
+  "name": "Wispfrost",
+  "types": [
+   "Spirit",
+   "Frost"
+  ],
+  "base": [
+   45,
+   30,
+   45,
+   70,
+   55,
+   55
+  ],
+  "abilities": [
+   "Foresight",
+   "Thick Fleece"
+  ],
+  "hidden": "Wraith Form",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 0.4,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   138
+  ],
+  "evo_method": "Level",
+  "evo_level": 34,
+  "evo_item": "",
+  "classification": "Frost Wisp",
+  "description": "A cold light over frozen lakes.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Wisp Flame"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Eerie Whisper"
+   ],
+   [
+    16,
+    "Chill Wind"
+   ],
+   [
+    18,
+    "Phantom Claw"
+   ],
+   [
+    24,
+    "Soul Drain"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    30,
+    "Rime Ray"
+   ],
+   [
+    36,
+    "Spectral Orb"
+   ],
+   [
+    41,
+    "Grave Grasp"
+   ],
+   [
+    44,
+    "Polar Blast"
+   ],
+   [
+    48,
+    "Requiem Surge"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "138": {
+  "name": "Revenice",
+  "types": [
+   "Spirit",
+   "Frost"
+  ],
+  "base": [
+   75,
+   50,
+   70,
+   110,
+   85,
+   85
+  ],
+  "abilities": [
+   "Foresight",
+   "Thick Fleece"
+  ],
+  "hidden": "Wraith Form",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 18.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Ice Wraith",
+  "description": "Haunts high mountain passes.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Wisp Flame"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Eerie Whisper"
+   ],
+   [
+    16,
+    "Chill Wind"
+   ],
+   [
+    18,
+    "Phantom Claw"
+   ],
+   [
+    24,
+    "Soul Drain"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    30,
+    "Rime Ray"
+   ],
+   [
+    36,
+    "Spectral Orb"
+   ],
+   [
+    41,
+    "Grave Grasp"
+   ],
+   [
+    44,
+    "Polar Blast"
+   ],
+   [
+    48,
+    "Requiem Surge"
+   ],
+   [
+    52,
+    "Absolute Winter"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "139": {
+  "name": "Stormram",
+  "types": [
+   "Thunder",
+   "Earth"
+  ],
+  "base": [
+   40,
+   55,
+   35,
+   55,
+   40,
+   85
+  ],
+  "abilities": [
+   "Fleet Start",
+   "Sharp Talons"
+  ],
+  "hidden": "Lightning Rod Horns",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 45.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   140
+  ],
+  "evo_method": "Level",
+  "evo_level": 34,
+  "evo_item": "",
+  "classification": "Storm Ram",
+  "description": "Its horns attract lightning.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Zap Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Shock Claw"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Arc Spark"
+   ],
+   [
+    24,
+    "Volt Kick"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Lightning Tackle"
+   ],
+   [
+    41,
+    "Charge Beam Lance"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Thunderhead Crash"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "140": {
+  "name": "Tempestag",
+  "types": [
+   "Thunder",
+   "Wind"
+  ],
+  "base": [
+   65,
+   85,
+   60,
+   85,
+   60,
+   130
+  ],
+  "abilities": [
+   "Fleet Start",
+   "Sharp Talons"
+  ],
+  "hidden": "Lightning Rod Horns",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 115.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Tempest Stag",
+  "description": "Gallops ahead of storms.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Zap Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Shock Claw"
+   ],
+   [
+    16,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Arc Spark"
+   ],
+   [
+    24,
+    "Volt Kick"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    30,
+    "Swoop Strike"
+   ],
+   [
+    36,
+    "Lightning Tackle"
+   ],
+   [
+    41,
+    "Charge Beam Lance"
+   ],
+   [
+    44,
+    "Cyclone Kick"
+   ],
+   [
+    48,
+    "Thunderhead Crash"
+   ],
+   [
+    52,
+    "Skyfall Dive"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "141": {
+  "name": "Drakid",
+  "types": [
+   "Dragon"
+  ],
+  "base": [
+   50,
+   70,
+   45,
+   35,
+   40,
+   60
+  ],
+  "abilities": [
+   "Rough Scales",
+   "Keen Eye"
+  ],
+  "hidden": "Intimidating Presence",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Slow",
+  "weight": 14.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   142
+  ],
+  "evo_method": "Level",
+  "evo_level": 35,
+  "evo_item": "",
+  "classification": "Dragonling",
+  "description": "Proud of its tiny horns.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Whelp Bite"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dragon Ascent Dance"
+   ],
+   [
+    12,
+    "Drake Talon"
+   ],
+   [
+    18,
+    "Drake Pulse Ring"
+   ],
+   [
+    24,
+    "Wyrm Tail"
+   ],
+   [
+    29,
+    "Ancient Scales"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Scale Crusher"
+   ],
+   [
+    41,
+    "Elder Flare"
+   ],
+   [
+    48,
+    "Ancient Rampage"
+   ],
+   [
+    52,
+    "Primordial Nova"
+   ],
+   [
+    55,
+    "Regal Pressure"
+   ]
+  ]
+ },
+ "142": {
+  "name": "Wyrscale",
+  "types": [
+   "Dragon",
+   "Earth"
+  ],
+  "base": [
+   65,
+   105,
+   65,
+   50,
+   55,
+   80
+  ],
+  "abilities": [
+   "Rough Scales",
+   "Keen Eye"
+  ],
+  "hidden": "Intimidating Presence",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Slow",
+  "weight": 120.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   143
+  ],
+  "evo_method": "Level",
+  "evo_level": 52,
+  "evo_item": "",
+  "classification": "Scaled Wyrm",
+  "description": "Burrows while its scales harden.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Whelp Bite"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dragon Ascent Dance"
+   ],
+   [
+    12,
+    "Drake Talon"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Drake Pulse Ring"
+   ],
+   [
+    24,
+    "Wyrm Tail"
+   ],
+   [
+    29,
+    "Ancient Scales"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Scale Crusher"
+   ],
+   [
+    41,
+    "Elder Flare"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Ancient Rampage"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Regal Pressure"
+   ]
+  ]
+ },
+ "143": {
+  "name": "Dravern",
+  "types": [
+   "Dragon",
+   "Wind"
+  ],
+  "base": [
+   85,
+   135,
+   85,
+   60,
+   70,
+   105
+  ],
+  "abilities": [
+   "Rough Scales",
+   "Keen Eye"
+  ],
+  "hidden": "Intimidating Presence",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Slow",
+  "weight": 190.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Sky Dragon",
+  "description": "Circles the highest peaks.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Whelp Bite"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dragon Ascent Dance"
+   ],
+   [
+    12,
+    "Drake Talon"
+   ],
+   [
+    16,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Drake Pulse Ring"
+   ],
+   [
+    24,
+    "Wyrm Tail"
+   ],
+   [
+    29,
+    "Ancient Scales"
+   ],
+   [
+    30,
+    "Swoop Strike"
+   ],
+   [
+    36,
+    "Scale Crusher"
+   ],
+   [
+    41,
+    "Elder Flare"
+   ],
+   [
+    44,
+    "Cyclone Kick"
+   ],
+   [
+    48,
+    "Ancient Rampage"
+   ],
+   [
+    52,
+    "Skyfall Dive"
+   ],
+   [
+    55,
+    "Regal Pressure"
+   ]
+  ]
+ },
+ "144": {
+  "name": "Faeling",
+  "types": [
+   "Neutral"
+  ],
+  "base": [
+   45,
+   30,
+   40,
+   65,
+   50,
+   50
+  ],
+  "abilities": [
+   "Updraft",
+   "Keen Eye"
+  ],
+  "hidden": "Sharp Talons",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 2.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   145
+  ],
+  "evo_method": "Friendship",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Fae",
+  "description": "Brings small strokes of luck.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Echo Cry"
+   ],
+   [
+    18,
+    "Headlong Rush"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Pulse Wave"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    36,
+    "Grand Chorus"
+   ],
+   [
+    41,
+    "Tail Sweep"
+   ],
+   [
+    48,
+    "Overload Roar"
+   ],
+   [
+    52,
+    "Reckless Charge"
+   ]
+  ]
+ },
+ "145": {
+  "name": "Lumifae",
+  "types": [
+   "Neutral"
+  ],
+  "base": [
+   60,
+   40,
+   55,
+   85,
+   70,
+   70
+  ],
+  "abilities": [
+   "Updraft",
+   "Keen Eye"
+  ],
+  "hidden": "Sharp Talons",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 9.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   146
+  ],
+  "evo_method": "Level",
+  "evo_level": 35,
+  "evo_item": "",
+  "classification": "Bright Fae",
+  "description": "Shines when those nearby are kind.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Echo Cry"
+   ],
+   [
+    18,
+    "Headlong Rush"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Pulse Wave"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    36,
+    "Grand Chorus"
+   ],
+   [
+    41,
+    "Tail Sweep"
+   ],
+   [
+    48,
+    "Overload Roar"
+   ],
+   [
+    52,
+    "Reckless Charge"
+   ]
+  ]
+ },
+ "146": {
+  "name": "Seraphyn",
+  "types": [
+   "Wind",
+   "Neutral"
+  ],
+  "base": [
+   80,
+   55,
+   75,
+   110,
+   90,
+   90
+  ],
+  "abilities": [
+   "Updraft",
+   "Keen Eye"
+  ],
+  "hidden": "Sharp Talons",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 28.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Seraph",
+  "description": "Its feathers glow softly.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Air Flick"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Tailwind Glide"
+   ],
+   [
+    12,
+    "Feather Volley"
+   ],
+   [
+    16,
+    "Echo Cry"
+   ],
+   [
+    18,
+    "Wing Cutter"
+   ],
+   [
+    24,
+    "Jet Stream"
+   ],
+   [
+    29,
+    "Roosting Rest"
+   ],
+   [
+    30,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Tempest Shear"
+   ],
+   [
+    41,
+    "Swoop Strike"
+   ],
+   [
+    44,
+    "Grand Chorus"
+   ],
+   [
+    48,
+    "Hurricane Heart"
+   ],
+   [
+    52,
+    "Overload Roar"
+   ],
+   [
+    55,
+    "Disorienting Gale"
+   ]
+  ]
+ },
+ "147": {
+  "name": "Seerling",
+  "types": [
+   "Psychic"
+  ],
+  "base": [
+   45,
+   35,
+   40,
+   75,
+   55,
+   60
+  ],
+  "abilities": [
+   "Wakeful",
+   "Foresight"
+  ],
+  "hidden": "Clear Mind",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 8.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   148
+  ],
+  "evo_method": "Item",
+  "evo_level": 0,
+  "evo_item": "Dusk Crystal",
+  "classification": "Seer",
+  "description": "Dreams of things before they happen.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Brain Ping"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Dream Ripple"
+   ],
+   [
+    18,
+    "Mind Edge"
+   ],
+   [
+    24,
+    "Prism Thought"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Mindstorm"
+   ],
+   [
+    41,
+    "Psi Headbutt"
+   ],
+   [
+    48,
+    "Cosmic Insight"
+   ],
+   [
+    52,
+    "Telekinetic Slam"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "148": {
+  "name": "Oracelis",
+  "types": [
+   "Psychic",
+   "Spirit"
+  ],
+  "base": [
+   70,
+   55,
+   65,
+   115,
+   85,
+   95
+  ],
+  "abilities": [
+   "Wakeful",
+   "Foresight"
+  ],
+  "hidden": "Clear Mind",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 30.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "High Seer",
+  "description": "Keeps memories of long ago.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Brain Ping"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Dream Ripple"
+   ],
+   [
+    16,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Mind Edge"
+   ],
+   [
+    24,
+    "Prism Thought"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    30,
+    "Soul Drain"
+   ],
+   [
+    36,
+    "Mindstorm"
+   ],
+   [
+    41,
+    "Psi Headbutt"
+   ],
+   [
+    44,
+    "Spectral Orb"
+   ],
+   [
+    48,
+    "Cosmic Insight"
+   ],
+   [
+    52,
+    "Requiem Surge"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "149": {
+  "name": "Spirune",
+  "types": [
+   "Spirit"
+  ],
+  "base": [
+   40,
+   35,
+   40,
+   65,
+   55,
+   55
+  ],
+  "abilities": [
+   "Wakeful",
+   "Wraith Form"
+  ],
+  "hidden": "Night Eyes",
+  "catch_rate": 190,
+  "base_exp": 70,
+  "growth": "Medium Fast",
+  "weight": 1.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   150
+  ],
+  "evo_method": "Item",
+  "evo_level": 0,
+  "evo_item": "Moon Shell",
+  "classification": "Rune Spirit",
+  "description": "Born from faded inscriptions.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Wisp Flame"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Phantom Claw"
+   ],
+   [
+    24,
+    "Soul Drain"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Spectral Orb"
+   ],
+   [
+    41,
+    "Grave Grasp"
+   ],
+   [
+    48,
+    "Requiem Surge"
+   ],
+   [
+    52,
+    "Soul Sacrifice"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "150": {
+  "name": "Eidolune",
+  "types": [
+   "Spirit"
+  ],
+  "base": [
+   65,
+   50,
+   60,
+   110,
+   90,
+   90
+  ],
+  "abilities": [
+   "Wakeful",
+   "Wraith Form"
+  ],
+  "hidden": "Night Eyes",
+  "catch_rate": 75,
+  "base_exp": 165,
+  "growth": "Medium Fast",
+  "weight": 9.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Eidolon",
+  "description": "Takes the shape of lost memories.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Wisp Flame"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Phantom Claw"
+   ],
+   [
+    24,
+    "Soul Drain"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    33,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Spectral Orb"
+   ],
+   [
+    41,
+    "Grave Grasp"
+   ],
+   [
+    48,
+    "Requiem Surge"
+   ],
+   [
+    52,
+    "Soul Sacrifice"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "151": {
+  "name": "Mindrake",
+  "types": [
+   "Psychic",
+   "Dragon"
+  ],
+  "base": [
+   85,
+   55,
+   80,
+   120,
+   100,
+   100
+  ],
+  "abilities": [
+   "Clear Mind",
+   "Rough Scales"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 25,
+  "base_exp": 220,
+  "growth": "Slow",
+  "weight": 90.0,
+  "male": 50.0,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Mind Dragon",
+  "description": "Speaks without sound.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Brain Ping"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Dream Ripple"
+   ],
+   [
+    16,
+    "Drake Pulse Ring"
+   ],
+   [
+    18,
+    "Mind Edge"
+   ],
+   [
+    24,
+    "Prism Thought"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    30,
+    "Elder Flare"
+   ],
+   [
+    36,
+    "Mindstorm"
+   ],
+   [
+    41,
+    "Psi Headbutt"
+   ],
+   [
+    44,
+    "Wyrm Torrent"
+   ],
+   [
+    48,
+    "Cosmic Insight"
+   ],
+   [
+    52,
+    "Primordial Nova"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "152": {
+  "name": "Astravern",
+  "types": [
+   "Dragon",
+   "Wind"
+  ],
+  "base": [
+   70,
+   105,
+   65,
+   95,
+   65,
+   140
+  ],
+  "abilities": [
+   "Dragon Pride",
+   "Updraft"
+  ],
+  "hidden": "Sharp Talons",
+  "catch_rate": 25,
+  "base_exp": 220,
+  "growth": "Slow",
+  "weight": 130.0,
+  "male": 50.0,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Star Dragon",
+  "description": "Glides beneath the stars.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Whelp Bite"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dragon Ascent Dance"
+   ],
+   [
+    12,
+    "Drake Talon"
+   ],
+   [
+    16,
+    "Wing Cutter"
+   ],
+   [
+    18,
+    "Drake Pulse Ring"
+   ],
+   [
+    24,
+    "Wyrm Tail"
+   ],
+   [
+    29,
+    "Ancient Scales"
+   ],
+   [
+    30,
+    "Swoop Strike"
+   ],
+   [
+    36,
+    "Scale Crusher"
+   ],
+   [
+    41,
+    "Elder Flare"
+   ],
+   [
+    44,
+    "Cyclone Kick"
+   ],
+   [
+    48,
+    "Ancient Rampage"
+   ],
+   [
+    52,
+    "Skyfall Dive"
+   ],
+   [
+    55,
+    "Regal Pressure"
+   ]
+  ]
+ },
+ "153": {
+  "name": "Venodrake",
+  "types": [
+   "Venom",
+   "Dragon"
+  ],
+  "base": [
+   95,
+   130,
+   110,
+   60,
+   80,
+   65
+  ],
+  "abilities": [
+   "Fresh Molt",
+   "Intimidating Presence"
+  ],
+  "hidden": "Toxic Barbs",
+  "catch_rate": 25,
+  "base_exp": 220,
+  "growth": "Slow",
+  "weight": 160.0,
+  "male": 50.0,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Venom Dragon",
+  "description": "Lurks in toxic marshes.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Needle Prick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Toxic Coat"
+   ],
+   [
+    12,
+    "Toxic Fang"
+   ],
+   [
+    16,
+    "Drake Talon"
+   ],
+   [
+    18,
+    "Sludge Spit"
+   ],
+   [
+    24,
+    "Barb Lash"
+   ],
+   [
+    29,
+    "Festering Spores"
+   ],
+   [
+    30,
+    "Wyrm Tail"
+   ],
+   [
+    36,
+    "Venom Crusher"
+   ],
+   [
+    41,
+    "Miasma Cloud"
+   ],
+   [
+    44,
+    "Scale Crusher"
+   ],
+   [
+    48,
+    "Plague Lunge"
+   ],
+   [
+    52,
+    "Ancient Rampage"
+   ],
+   [
+    55,
+    "Paralytic Gland"
+   ]
+  ]
+ },
+ "154": {
+  "name": "Pyrodrake",
+  "types": [
+   "Fire",
+   "Dragon"
+  ],
+  "base": [
+   90,
+   120,
+   90,
+   55,
+   75,
+   110
+  ],
+  "abilities": [
+   "Fighting Spirit",
+   "Sharp Talons"
+  ],
+  "hidden": "Flame Eater",
+  "catch_rate": 25,
+  "base_exp": 220,
+  "growth": "Slow",
+  "weight": 210.0,
+  "male": 50.0,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Fire Dragon",
+  "description": "Nests in volcanic vents.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Cinder Nip"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Flame Paw"
+   ],
+   [
+    16,
+    "Drake Talon"
+   ],
+   [
+    18,
+    "Heat Gust"
+   ],
+   [
+    24,
+    "Blazing Ram"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    30,
+    "Wyrm Tail"
+   ],
+   [
+    36,
+    "Magma Slam"
+   ],
+   [
+    41,
+    "Lava Burst"
+   ],
+   [
+    44,
+    "Scale Crusher"
+   ],
+   [
+    48,
+    "Inferno Dive"
+   ],
+   [
+    52,
+    "Ancient Rampage"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "155": {
+  "name": "Tiderake",
+  "types": [
+   "Water",
+   "Dragon"
+  ],
+  "base": [
+   115,
+   80,
+   85,
+   95,
+   110,
+   55
+  ],
+  "abilities": [
+   "Rain Runner",
+   "Rough Scales"
+  ],
+  "hidden": "Regrowth",
+  "catch_rate": 25,
+  "base_exp": 220,
+  "growth": "Slow",
+  "weight": 230.0,
+  "male": 50.0,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Tide Dragon",
+  "description": "Patrols deep trenches.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    16,
+    "Drake Pulse Ring"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Elder Flare"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    44,
+    "Wyrm Torrent"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Primordial Nova"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "156": {
+  "name": "Scalelet",
+  "types": [
+   "Dragon"
+  ],
+  "base": [
+   50,
+   70,
+   50,
+   30,
+   45,
+   55
+  ],
+  "abilities": [
+   "Dragon Pride",
+   "Fighting Spirit"
+  ],
+  "hidden": "Sharp Talons",
+  "catch_rate": 45,
+  "base_exp": 64,
+  "growth": "Slow",
+  "weight": 24.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   157
+  ],
+  "evo_method": "Level",
+  "evo_level": 35,
+  "evo_item": "",
+  "classification": "Scale Whelp",
+  "description": "Stubborn and always hungry.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Whelp Bite"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dragon Ascent Dance"
+   ],
+   [
+    12,
+    "Drake Talon"
+   ],
+   [
+    18,
+    "Drake Pulse Ring"
+   ],
+   [
+    24,
+    "Wyrm Tail"
+   ],
+   [
+    29,
+    "Ancient Scales"
+   ],
+   [
+    33,
+    "Tail Sweep"
+   ],
+   [
+    36,
+    "Scale Crusher"
+   ],
+   [
+    41,
+    "Elder Flare"
+   ],
+   [
+    48,
+    "Ancient Rampage"
+   ],
+   [
+    52,
+    "Primordial Nova"
+   ],
+   [
+    55,
+    "Regal Pressure"
+   ]
+  ]
+ },
+ "157": {
+  "name": "Draclaw",
+  "types": [
+   "Dragon",
+   "Brawl"
+  ],
+  "base": [
+   70,
+   100,
+   70,
+   45,
+   60,
+   75
+  ],
+  "abilities": [
+   "Dragon Pride",
+   "Fighting Spirit"
+  ],
+  "hidden": "Sharp Talons",
+  "catch_rate": 45,
+  "base_exp": 142,
+  "growth": "Slow",
+  "weight": 98.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   158
+  ],
+  "evo_method": "Level",
+  "evo_level": 55,
+  "evo_item": "",
+  "classification": "Claw Drake",
+  "description": "Spars constantly to grow stronger.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Whelp Bite"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dragon Ascent Dance"
+   ],
+   [
+    12,
+    "Drake Talon"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Drake Pulse Ring"
+   ],
+   [
+    24,
+    "Wyrm Tail"
+   ],
+   [
+    29,
+    "Ancient Scales"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Scale Crusher"
+   ],
+   [
+    41,
+    "Elder Flare"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Ancient Rampage"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Regal Pressure"
+   ]
+  ]
+ },
+ "158": {
+  "name": "Rexarion",
+  "types": [
+   "Dragon",
+   "Brawl"
+  ],
+  "base": [
+   100,
+   140,
+   100,
+   65,
+   85,
+   110
+  ],
+  "abilities": [
+   "Dragon Pride",
+   "Fighting Spirit"
+  ],
+  "hidden": "Sharp Talons",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Slow",
+  "weight": 240.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Tyrant Dragon",
+  "description": "Few dare to challenge it.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Whelp Bite"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dragon Ascent Dance"
+   ],
+   [
+    12,
+    "Drake Talon"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Drake Pulse Ring"
+   ],
+   [
+    24,
+    "Wyrm Tail"
+   ],
+   [
+    29,
+    "Ancient Scales"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Scale Crusher"
+   ],
+   [
+    41,
+    "Elder Flare"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Ancient Rampage"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Regal Pressure"
+   ]
+  ]
+ },
+ "159": {
+  "name": "Aevling",
+  "types": [
+   "Neutral"
+  ],
+  "base": [
+   40,
+   30,
+   40,
+   65,
+   50,
+   55
+  ],
+  "abilities": [
+   "Wakeful",
+   "Quick Feet"
+  ],
+  "hidden": "Clear Mind",
+  "catch_rate": 255,
+  "base_exp": 64,
+  "growth": "Medium Fast",
+  "weight": 3.0,
+  "male": 50.0,
+  "stage": "First",
+  "evolves_to": [
+   160
+  ],
+  "evo_method": "Friendship",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Resonant",
+  "description": "Reacts to the feelings around it.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Echo Cry"
+   ],
+   [
+    18,
+    "Headlong Rush"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Pulse Wave"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    36,
+    "Grand Chorus"
+   ],
+   [
+    41,
+    "Tail Sweep"
+   ],
+   [
+    48,
+    "Overload Roar"
+   ],
+   [
+    52,
+    "Reckless Charge"
+   ]
+  ]
+ },
+ "160": {
+  "name": "Resonyx",
+  "types": [
+   "Psychic",
+   "Neutral"
+  ],
+  "base": [
+   55,
+   40,
+   55,
+   90,
+   65,
+   75
+  ],
+  "abilities": [
+   "Wakeful",
+   "Quick Feet"
+  ],
+  "hidden": "Clear Mind",
+  "catch_rate": 120,
+  "base_exp": 142,
+  "growth": "Medium Fast",
+  "weight": 27.0,
+  "male": 50.0,
+  "stage": "Second",
+  "evolves_to": [
+   161
+  ],
+  "evo_method": "Level",
+  "evo_level": 42,
+  "evo_item": "",
+  "classification": "Resonance",
+  "description": "Amplifies bonds between partners.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Brain Ping"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Dream Ripple"
+   ],
+   [
+    16,
+    "Echo Cry"
+   ],
+   [
+    18,
+    "Mind Edge"
+   ],
+   [
+    24,
+    "Prism Thought"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    30,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Mindstorm"
+   ],
+   [
+    41,
+    "Psi Headbutt"
+   ],
+   [
+    44,
+    "Grand Chorus"
+   ],
+   [
+    48,
+    "Cosmic Insight"
+   ],
+   [
+    52,
+    "Overload Roar"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "161": {
+  "name": "Harmoniax",
+  "types": [
+   "Psychic",
+   "Neutral"
+  ],
+  "base": [
+   75,
+   50,
+   70,
+   115,
+   90,
+   100
+  ],
+  "abilities": [
+   "Wakeful",
+   "Quick Feet"
+  ],
+  "hidden": "Clear Mind",
+  "catch_rate": 45,
+  "base_exp": 236,
+  "growth": "Medium Fast",
+  "weight": 65.0,
+  "male": 50.0,
+  "stage": "Final",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Harmony",
+  "description": "Its call brings calm to battlefields.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Brain Ping"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Dream Ripple"
+   ],
+   [
+    16,
+    "Echo Cry"
+   ],
+   [
+    18,
+    "Mind Edge"
+   ],
+   [
+    24,
+    "Prism Thought"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    30,
+    "Pulse Wave"
+   ],
+   [
+    36,
+    "Mindstorm"
+   ],
+   [
+    41,
+    "Psi Headbutt"
+   ],
+   [
+    44,
+    "Grand Chorus"
+   ],
+   [
+    48,
+    "Cosmic Insight"
+   ],
+   [
+    52,
+    "Overload Roar"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "162": {
+  "name": "Phantasma",
+  "types": [
+   "Spirit",
+   "Psychic"
+  ],
+  "base": [
+   85,
+   65,
+   75,
+   135,
+   100,
+   110
+  ],
+  "abilities": [
+   "Wakeful",
+   "Gale Rider"
+  ],
+  "hidden": "Night Eyes",
+  "catch_rate": 25,
+  "base_exp": 220,
+  "growth": "Medium Fast",
+  "weight": 4.0,
+  "male": 50.0,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Phantom",
+  "description": "Seen only in mirrors and mist.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Wisp Flame"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Haunting Curse"
+   ],
+   [
+    12,
+    "Eerie Whisper"
+   ],
+   [
+    16,
+    "Dream Ripple"
+   ],
+   [
+    18,
+    "Phantom Claw"
+   ],
+   [
+    24,
+    "Soul Drain"
+   ],
+   [
+    29,
+    "Ghostfire"
+   ],
+   [
+    30,
+    "Prism Thought"
+   ],
+   [
+    36,
+    "Spectral Orb"
+   ],
+   [
+    41,
+    "Grave Grasp"
+   ],
+   [
+    44,
+    "Mindstorm"
+   ],
+   [
+    48,
+    "Requiem Surge"
+   ],
+   [
+    52,
+    "Cosmic Insight"
+   ],
+   [
+    55,
+    "Veil Walk"
+   ]
+  ]
+ },
+ "163": {
+  "name": "Voltitan",
+  "types": [
+   "Thunder",
+   "Brawl"
+  ],
+  "base": [
+   115,
+   140,
+   110,
+   60,
+   80,
+   65
+  ],
+  "abilities": [
+   "Static Coat",
+   "Iron Fists"
+  ],
+  "hidden": "Quick Feet",
+  "catch_rate": 25,
+  "base_exp": 220,
+  "growth": "Medium Fast",
+  "weight": 520.0,
+  "male": 50.0,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Volt Titan",
+  "description": "A walking thunderstorm.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Zap Tap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Charge Up"
+   ],
+   [
+    12,
+    "Shock Claw"
+   ],
+   [
+    16,
+    "Low Sweep Kick"
+   ],
+   [
+    18,
+    "Arc Spark"
+   ],
+   [
+    24,
+    "Volt Kick"
+   ],
+   [
+    29,
+    "Stun Net"
+   ],
+   [
+    30,
+    "Rising Knee"
+   ],
+   [
+    36,
+    "Lightning Tackle"
+   ],
+   [
+    41,
+    "Charge Beam Lance"
+   ],
+   [
+    44,
+    "Hammer Fist"
+   ],
+   [
+    48,
+    "Thunderhead Crash"
+   ],
+   [
+    52,
+    "All-Out Assault"
+   ],
+   [
+    55,
+    "Overclock"
+   ]
+  ]
+ },
+ "164": {
+  "name": "Verdantyr",
+  "types": [
+   "Grass",
+   "Dragon"
+  ],
+  "base": [
+   105,
+   150,
+   105,
+   65,
+   75,
+   70
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Dragon Pride"
+  ],
+  "hidden": "Wakeful",
+  "catch_rate": 25,
+  "base_exp": 220,
+  "growth": "Slow",
+  "weight": 400.0,
+  "male": 50.0,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Forest Dragon",
+  "description": "Forests regrow where it sleeps.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Twig Snap"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Photosynthesis"
+   ],
+   [
+    12,
+    "Vine Lash"
+   ],
+   [
+    16,
+    "Drake Talon"
+   ],
+   [
+    18,
+    "Sap Siphon"
+   ],
+   [
+    24,
+    "Leaf Blade Dance"
+   ],
+   [
+    29,
+    "Drowsy Pollen"
+   ],
+   [
+    30,
+    "Wyrm Tail"
+   ],
+   [
+    36,
+    "Root Hammer"
+   ],
+   [
+    41,
+    "Petal Storm"
+   ],
+   [
+    44,
+    "Scale Crusher"
+   ],
+   [
+    48,
+    "Timber Crash"
+   ],
+   [
+    52,
+    "Ancient Rampage"
+   ],
+   [
+    55,
+    "Deep Roots"
+   ]
+  ]
+ },
+ "165": {
+  "name": "Pyroclast",
+  "types": [
+   "Fire",
+   "Earth"
+  ],
+  "base": [
+   105,
+   140,
+   105,
+   65,
+   85,
+   70
+  ],
+  "abilities": [
+   "Sun Drinker",
+   "Stout Heart"
+  ],
+  "hidden": "Searing Skin",
+  "catch_rate": 25,
+  "base_exp": 220,
+  "growth": "Medium Fast",
+  "weight": 610.0,
+  "male": 50.0,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "Magma Giant",
+  "description": "Born of eruptions.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Cinder Nip"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Flame Paw"
+   ],
+   [
+    16,
+    "Mud Claw"
+   ],
+   [
+    18,
+    "Heat Gust"
+   ],
+   [
+    24,
+    "Blazing Ram"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    30,
+    "Burrow Strike"
+   ],
+   [
+    36,
+    "Magma Slam"
+   ],
+   [
+    41,
+    "Lava Burst"
+   ],
+   [
+    44,
+    "Fault Breaker"
+   ],
+   [
+    48,
+    "Inferno Dive"
+   ],
+   [
+    52,
+    "Continental Crash"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "166": {
+  "name": "Pyraxis",
+  "types": [
+   "Fire",
+   "Dragon"
+  ],
+  "base": [
+   105,
+   70,
+   100,
+   150,
+   125,
+   120
+  ],
+  "abilities": [
+   "World's Pulse"
+  ],
+  "hidden": "",
+  "catch_rate": 3,
+  "base_exp": 340,
+  "growth": "Slow",
+  "weight": 480.0,
+  "male": -1,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "The Eternal Flame",
+  "description": "Its Resonance keeps the planet's inner fires alive.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Spark Spit"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Stoke"
+   ],
+   [
+    12,
+    "Heat Gust"
+   ],
+   [
+    16,
+    "Drake Pulse Ring"
+   ],
+   [
+    18,
+    "Flame Paw"
+   ],
+   [
+    24,
+    "Lava Burst"
+   ],
+   [
+    29,
+    "Scorching Haze"
+   ],
+   [
+    30,
+    "Elder Flare"
+   ],
+   [
+    36,
+    "Flame Torrent"
+   ],
+   [
+    41,
+    "Blazing Ram"
+   ],
+   [
+    44,
+    "Wyrm Torrent"
+   ],
+   [
+    48,
+    "Solar Eruption"
+   ],
+   [
+    52,
+    "Primordial Nova"
+   ],
+   [
+    55,
+    "Kindle Spirit"
+   ]
+  ]
+ },
+ "167": {
+  "name": "Thaloryn",
+  "types": [
+   "Water",
+   "Dragon"
+  ],
+  "base": [
+   145,
+   95,
+   110,
+   115,
+   135,
+   70
+  ],
+  "abilities": [
+   "World's Pulse"
+  ],
+  "hidden": "",
+  "catch_rate": 3,
+  "base_exp": 340,
+  "growth": "Slow",
+  "weight": 900.0,
+  "male": -1,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "The Sovereign Tide",
+  "description": "Its Resonance is said to move tides and storms.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Droplet Shot"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Flow State"
+   ],
+   [
+    12,
+    "Bubble Stream"
+   ],
+   [
+    16,
+    "Drake Pulse Ring"
+   ],
+   [
+    18,
+    "Fin Slash"
+   ],
+   [
+    24,
+    "Tidal Pulse"
+   ],
+   [
+    29,
+    "Healing Spring"
+   ],
+   [
+    30,
+    "Elder Flare"
+   ],
+   [
+    36,
+    "Deep Surge"
+   ],
+   [
+    41,
+    "Surf Kick"
+   ],
+   [
+    44,
+    "Wyrm Torrent"
+   ],
+   [
+    48,
+    "Maelstrom"
+   ],
+   [
+    52,
+    "Primordial Nova"
+   ],
+   [
+    55,
+    "Murky Spray"
+   ]
+  ]
+ },
+ "168": {
+  "name": "Terragorn",
+  "types": [
+   "Earth",
+   "Dragon"
+  ],
+  "base": [
+   135,
+   115,
+   150,
+   80,
+   130,
+   60
+  ],
+  "abilities": [
+   "World's Pulse"
+  ],
+  "hidden": "",
+  "catch_rate": 3,
+  "base_exp": 340,
+  "growth": "Slow",
+  "weight": 1200.0,
+  "male": -1,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "The Worldshaper",
+  "description": "Said to have carved mountains and valleys.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Pebble Kick"
+   ],
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Dig In"
+   ],
+   [
+    12,
+    "Mud Claw"
+   ],
+   [
+    16,
+    "Drake Talon"
+   ],
+   [
+    18,
+    "Mud Surge"
+   ],
+   [
+    24,
+    "Burrow Strike"
+   ],
+   [
+    29,
+    "Sand Veil Kick"
+   ],
+   [
+    30,
+    "Wyrm Tail"
+   ],
+   [
+    36,
+    "Fault Breaker"
+   ],
+   [
+    41,
+    "Sand Vortex"
+   ],
+   [
+    44,
+    "Scale Crusher"
+   ],
+   [
+    48,
+    "Continental Crash"
+   ],
+   [
+    52,
+    "Ancient Rampage"
+   ],
+   [
+    55,
+    "Fertile Ground"
+   ]
+  ]
+ },
+ "169": {
+  "name": "Somnira",
+  "types": [
+   "Psychic",
+   "Spirit"
+  ],
+  "base": [
+   95,
+   60,
+   85,
+   130,
+   110,
+   120
+  ],
+  "abilities": [
+   "Ancient Resonance"
+  ],
+  "hidden": "",
+  "catch_rate": 3,
+  "base_exp": 300,
+  "growth": "Slow",
+  "weight": 2.0,
+  "male": -1,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "The Dreamwalker",
+  "description": "Enters dreams and links living minds.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Brain Ping"
+   ],
+   [
+    1,
+    "Chirp Burst"
+   ],
+   [
+    7,
+    "Meditate Deep"
+   ],
+   [
+    12,
+    "Dream Ripple"
+   ],
+   [
+    16,
+    "Eerie Whisper"
+   ],
+   [
+    18,
+    "Mind Edge"
+   ],
+   [
+    24,
+    "Prism Thought"
+   ],
+   [
+    29,
+    "Hypnotic Gaze"
+   ],
+   [
+    30,
+    "Soul Drain"
+   ],
+   [
+    36,
+    "Mindstorm"
+   ],
+   [
+    41,
+    "Psi Headbutt"
+   ],
+   [
+    44,
+    "Spectral Orb"
+   ],
+   [
+    48,
+    "Cosmic Insight"
+   ],
+   [
+    52,
+    "Requiem Surge"
+   ],
+   [
+    55,
+    "Mirror Ward"
+   ]
+  ]
+ },
+ "170": {
+  "name": "Aevoryx",
+  "types": [
+   "Neutral",
+   "Dragon"
+  ],
+  "base": [
+   100,
+   105,
+   95,
+   105,
+   90,
+   105
+  ],
+  "abilities": [
+   "Ancient Resonance"
+  ],
+  "hidden": "",
+  "catch_rate": 3,
+  "base_exp": 300,
+  "growth": "Slow",
+  "weight": 150.0,
+  "male": -1,
+  "stage": "Single stage",
+  "evolves_to": [],
+  "evo_method": "",
+  "evo_level": 0,
+  "evo_item": "",
+  "classification": "The First Resonance",
+  "description": "The first creature to master Resonance.",
+  "sprite": "",
+  "learnset": [
+   [
+    1,
+    "Quick Jab"
+   ],
+   [
+    7,
+    "Rally Call"
+   ],
+   [
+    12,
+    "Headlong Rush"
+   ],
+   [
+    16,
+    "Drake Talon"
+   ],
+   [
+    18,
+    "Echo Cry"
+   ],
+   [
+    21,
+    "Second Wind"
+   ],
+   [
+    24,
+    "Tail Sweep"
+   ],
+   [
+    29,
+    "Lullaby Hum"
+   ],
+   [
+    30,
+    "Wyrm Tail"
+   ],
+   [
+    36,
+    "Full Tackle"
+   ],
+   [
+    41,
+    "Pulse Wave"
+   ],
+   [
+    44,
+    "Scale Crusher"
+   ],
+   [
+    48,
+    "Reckless Charge"
+   ],
+   [
+    52,
+    "Ancient Rampage"
+   ]
+  ]
+ }
+}

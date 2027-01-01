@@ -152,11 +152,13 @@ func _show_menu(entries: Array, x: float = MENU_X) -> void:
 		button.icon_name = entry[1]
 		button.disabled = not entry[3]
 		button.add_theme_font_override("font", _font)
+		button.clip_text = true
 		button.custom_minimum_size = Vector2(640.0 - x, 27)
-		button.size = button.custom_minimum_size
 		button.position = Vector2(660, y + i * 29.0)
 		button.pressed.connect(entry[2])
 		_root.add_child(button)
+		# Sized once in the tree, so long move names are measured with the small font.
+		button.size = button.custom_minimum_size
 		_menu.append(button)
 		var slide := button.create_tween()
 		slide.tween_interval(i * 0.05)

@@ -40,7 +40,7 @@ func _refresh() -> void:
 		if i == selected:
 			row.add_theme_stylebox_override("normal", Style.box(Style.BLUE_DARK, Style.BLUE, 1))
 			current = row
-		Style.picture(row, Database.sprite(int(aevon["dex"]), "front"), Rect2(1, 0, 36, 36))
+		Style.picture(row, Database.face(int(aevon["dex"])), Rect2(3, 3, 32, 31))
 		Style.label(row, Aevon.display_name(aevon), Rect2(39, 3, 64, 13), 8)
 		Style.label(row, "Lv%d" % int(aevon["level"]), Rect2(39, 16, 40, 12), 7, Style.MUTED)
 		Style.hp_bar(row, Rect2(39, 30, 58, 3), float(int(aevon["hp"])) / float(Aevon.max_hp(aevon)))
@@ -115,7 +115,11 @@ func _picture_card(aevon: Dictionary) -> void:
 		Style.chip(body, str(type), Vector2(x, 154))
 		x += 52.0
 	var status := str(aevon["status"]).to_upper() if int(aevon["hp"]) > 0 else "FAINTED"
-	Style.label(body, status, Rect2(326, 172, 114, 14), 8, Color("#f0b429"))
+	Style.label(body, status, Rect2(326, 170, 114, 14), 8, Color("#f0b429"))
+	var full := Aevon.max_hp(aevon)
+	Style.label(body, "HP", Rect2(326, 186, 40, 14), 8, Style.MUTED)
+	Style.label(body, "%d/%d" % [int(aevon["hp"]), full], Rect2(366, 186, 74, 14), 8, Style.TEXT, HORIZONTAL_ALIGNMENT_RIGHT)
+	Style.hp_bar(body, Rect2(326, 202, 114, 4), float(int(aevon["hp"])) / float(full))
 	if selected > 0:
 		Style.button(body, "MOVE TO FRONT", Rect2(326, 214, 114, 22), _front, 8)
 

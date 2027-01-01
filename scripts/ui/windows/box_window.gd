@@ -31,7 +31,7 @@ func open() -> void:
 		tile.tooltip_text = Party.describe(aevon)
 		tile.pressed.connect(finish.bind(i))
 		grid.add_child(tile)
-		Style.picture(tile, Database.sprite(int(aevon["dex"]), "front"), Rect2(4, 0, 48, 48))
+		Style.picture(tile, Database.face(int(aevon["dex"])), Rect2(6, 4, 44, 42))
 		Style.label(tile, "Lv%d" % int(aevon["level"]), Rect2(0, 47, 56, 12), 7, Style.MUTED, HORIZONTAL_ALIGNMENT_CENTER)
 		if i == 0:
 			tile.grab_focus()

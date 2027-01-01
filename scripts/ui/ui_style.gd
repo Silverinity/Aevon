@@ -107,9 +107,11 @@ static func label(parent: Node, text: String, rect: Rect2, font_size: int = 9, c
 	node.vertical_alignment = VERTICAL_ALIGNMENT_CENTER
 	node.clip_text = true
 	node.text = text
+	# Order matters: a size set before the node is in the tree is measured with
+	# the large default font, which makes the box too tall and shifts the text.
+	parent.add_child(node)
 	node.position = rect.position
 	node.size = rect.size
-	parent.add_child(node)
 	return node
 
 
@@ -117,6 +119,7 @@ static func label(parent: Node, text: String, rect: Rect2, font_size: int = 9, c
 static func paragraph(parent: Node, text: String, rect: Rect2, font_size: int = 9, colour: Color = TEXT) -> Label:
 	var node := label(parent, text, rect, font_size, colour)
 	node.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
+	node.add_theme_constant_override("line_spacing", 0)
 	node.vertical_alignment = VERTICAL_ALIGNMENT_TOP
 	node.size = rect.size
 	return node
@@ -141,11 +144,11 @@ static func button(parent: Node, text: String, rect: Rect2, action: Callable, fo
 	style_button(node, font_size)
 	node.clip_text = true
 	node.text = text
-	node.position = rect.position
-	node.size = rect.size
-	node.custom_minimum_size = rect.size
 	node.pressed.connect(action)
 	parent.add_child(node)
+	node.custom_minimum_size = rect.size
+	node.position = rect.position
+	node.size = rect.size
 	return node
 
 

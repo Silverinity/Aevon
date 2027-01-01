@@ -121,7 +121,7 @@ func _team_strip(team: Array) -> void:
 		var aevon: Dictionary = team[i]
 		var slot := Style.button(_root, "", Rect2(600, 76 + i * 34, 34, 32), _bar_pressed.bind("team:%d" % i))
 		slot.focus_mode = Control.FOCUS_NONE
-		var face := Style.picture(slot, Database.sprite(int(aevon["dex"]), "front"), Rect2(3, -1, 28, 28))
+		var face := Style.picture(slot, Database.face(int(aevon["dex"])), Rect2(3, 2, 28, 22))
 		if int(aevon["hp"]) <= 0:
 			face.modulate = Color(0.4, 0.4, 0.4)
 		Style.label(slot, str(int(aevon["level"])), Rect2(2, 19, 30, 10), 6, Style.MUTED, HORIZONTAL_ALIGNMENT_RIGHT)

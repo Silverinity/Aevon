@@ -51,3 +51,15 @@ static func sprite(dex: int, side: String) -> Texture2D:
 		var type := str(data["types"][0]).to_lower()
 		return load("res://assets/sprites/aevons/placeholders/%s_%s.png" % [type, side]) as Texture2D
 	return load("res://assets/sprites/aevons/%s_%s.png" % [art, side]) as Texture2D
+
+
+## The front sprite trimmed to the Aevon itself, for small icons.
+static func face(dex: int) -> Texture2D:
+	var full := sprite(dex, "front")
+	var image := full.get_image()
+	if image.is_compressed():
+		image.decompress()
+	var cropped := AtlasTexture.new()
+	cropped.atlas = full
+	cropped.region = Rect2(image.get_used_rect())
+	return cropped

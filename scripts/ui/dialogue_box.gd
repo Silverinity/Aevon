@@ -24,13 +24,13 @@ func _ready() -> void:
 	_speaker = Style.label(self, "", Rect2(104, 258, 138, 16), 8, Color.WHITE)
 	Style.panel(self, Rect2(96, 274, 448, 70), Style.PANEL, 2)
 
-	_label.position = Vector2(108, 282)
-	_label.size = Vector2(424, 56)
 	_label.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_label.add_theme_font_override("font", Style.font())
 	_label.add_theme_font_size_override("font_size", 11)
 	_label.add_theme_color_override("font_color", Style.TEXT)
 	add_child(_label)
+	_label.position = Vector2(108, 282)
+	_label.size = Vector2(424, 56)
 
 	# A small marker bobs while the box waits for a key press.
 	_next = Icon.add(self, "arrow", Rect2(526, 330, 9, 9), Style.BLUE)
